@@ -2055,7 +2055,7 @@ namespace MyFilmsPlugin.MyFilmsGUI
       }
       catch (Exception ex)
       {
-        LogMyFilms.Error(ex, "GetImdbTop250Movies() - exception = '" + ex.Message + "'");
+        LogMyFilms.Error("GetImdbTop250Movies() - exception = '" + ex.Message + "'" + " " + ex);
       }
 
       LogMyFilms.Debug("GetImdbTop250Movies() - finished loading IMDB Top 250 movie list (" + watch.ElapsedMilliseconds + " ms)");
@@ -2089,7 +2089,7 @@ namespace MyFilmsPlugin.MyFilmsGUI
         }
         catch (Exception ex)
         {
-          LogMyFilms.Error(ex, "GetImdbTop250Movies() - exception = '" + ex.Message + "'");
+          LogMyFilms.Error("GetImdbTop250Movies() - exception = '" + ex.Message + "'" + " " + ex);
         }
       }
       // movies = movies.OrderBy(x => x.release_date).ToList();
@@ -3628,7 +3628,7 @@ namespace MyFilmsPlugin.MyFilmsGUI
       {
         //LogMyFilms.DebugException("GetRandomFanartForGroups(): exception on calling GetMoviesInGroup() - ", ex);
         LogMyFilms.Warn("GetRandomFanartForGroups(): exception on calling GetMoviesInGroup() - " + ex.Message);
-        LogMyFilms.Debug(ex, "GetRandomFanartForGroups() - inner exception: ");
+        LogMyFilms.Debug("GetRandomFanartForGroups() - inner exception: " + " " + ex);
         fanartItems.SafeDispose();
         return false;
       }
@@ -4939,7 +4939,7 @@ namespace MyFilmsPlugin.MyFilmsGUI
           }
           catch (Exception ex)
           {
-            LogMyFilms.Debug(ex, "MyFilmsMenuCountWorker() - error setting counts to facadelist item '" + i + "': " + ex.Message);
+            LogMyFilms.Debug("MyFilmsMenuCountWorker() - error setting counts to facadelist item '" + i + "': " + ex.Message + " " + ex);
           }
         }
         GUIWindowManager.SendThreadCallbackAndWait((p1, p2, data) =>
@@ -5383,7 +5383,7 @@ namespace MyFilmsPlugin.MyFilmsGUI
       }
       catch (Exception ex)
       {
-        LogMyFilms.Error(ex, "MyFilms Sort(): Error comparing GUIListitems - {0}", ex.Message);
+        LogMyFilms.Error("MyFilms Sort(): Error comparing GUIListitems - {0}", ex.Message + " " + ex);
         return 0;
       }
     }
@@ -6387,7 +6387,7 @@ namespace MyFilmsPlugin.MyFilmsGUI
           }
           catch (Exception ex)
           {
-            LogMyFilms.Error(ex, "Error sorting items - {0}", ex.Message);
+            LogMyFilms.Error("Error sorting items - {0}", ex.Message + " " + ex);
           }
           #endregion
 
@@ -6762,7 +6762,7 @@ namespace MyFilmsPlugin.MyFilmsGUI
               catch (Exception ex)
               {
                 LogMyFilms.Debug("GetImagesForTmdbFilmList() - Error: '" + ex.Message + "'");
-                LogMyFilms.Debug(ex, "GetImagesForTmdbFilmList() - Exception: '" + ex.Message + "'");
+                LogMyFilms.Debug("GetImagesForTmdbFilmList() - Exception: '" + ex.Message + "'" + " " + ex);
               }
               #endregion
             }
@@ -6834,12 +6834,12 @@ namespace MyFilmsPlugin.MyFilmsGUI
               }
               catch (Exception ex)
               {
-                LogMyFilms.Debug(ex, "GetImagesForTmdbFilmList() - Error: '" + ex.Message + "'");
+                LogMyFilms.Debug("GetImagesForTmdbFilmList() - Error: '" + ex.Message + "'" + " " + ex);
               }
               #endregion
             }
           }
-          catch (Exception e) { LogMyFilms.Debug(e, "GetImagesforTmdbFilmList()"); }
+          catch (Exception e) { LogMyFilms.Debug("GetImagesforTmdbFilmList()" + " " + e); }
           LogMyFilms.Debug("GetImagesforTmdbFilmList() - Finished Thread for loading TMDB Details");
         })
         {
@@ -7724,7 +7724,7 @@ namespace MyFilmsPlugin.MyFilmsGUI
                 catch (Exception ex)
                 {
                   LogMyFilms.Warn("GetImages() - error setting facadelist item '" + i + "': " + ex.Message);
-                  LogMyFilms.Debug(ex, "GetImages() - error setting facadelist item '" + i + "': " + ex.Message);
+                  LogMyFilms.Debug("GetImages() - error setting facadelist item '" + i + "': " + ex.Message + " " + ex);
                 }
               }
             }
@@ -7774,7 +7774,7 @@ namespace MyFilmsPlugin.MyFilmsGUI
               catch (Exception ex)
               {
                 LogMyFilms.Warn("UpdatePersonsInFacade() - error setting facadelist item '" + i + "': " + ex.Message);
-                LogMyFilms.Debug(ex, "UpdatePersonsInFacade() - error setting facadelist item '" + i + "': " + ex.Message);
+                LogMyFilms.Debug("UpdatePersonsInFacade() - error setting facadelist item '" + i + "': " + ex.Message + " " + ex);
               }
             }
           }
@@ -7782,7 +7782,7 @@ namespace MyFilmsPlugin.MyFilmsGUI
         }
         catch (Exception ex)
         {
-          LogMyFilms.Debug(ex, "Thread 'MyFilmsPersonsUpdater' - exception!");
+          LogMyFilms.Debug("Thread 'MyFilmsPersonsUpdater' - exception!" + " " + ex);
         }
         GUIWindowManager.SendThreadCallbackAndWait((p1, p2, data) =>
         {
@@ -7817,7 +7817,7 @@ namespace MyFilmsPlugin.MyFilmsGUI
             catch (Exception ex)
             {
               LogMyFilms.Warn("AddAllMoviesToCollection() - error setting facadelist item '" + i + "': " + ex.Message);
-              LogMyFilms.Debug(ex, "AddAllMoviesToCollection() - error setting facadelist item '" + i + "': " + ex.Message);
+              LogMyFilms.Debug("AddAllMoviesToCollection() - error setting facadelist item '" + i + "': " + ex.Message + " " + ex);
             }
           }
           MyFilmsDetail.Update_XML_database();
@@ -7825,7 +7825,7 @@ namespace MyFilmsPlugin.MyFilmsGUI
       }
       catch (Exception ex)
       {
-        LogMyFilms.Debug(ex, "Thread 'AddAllMoviesToCollection' - exception!");
+        LogMyFilms.Debug("Thread 'AddAllMoviesToCollection' - exception!" + " " + ex);
       }
     }
 
@@ -7854,7 +7854,7 @@ namespace MyFilmsPlugin.MyFilmsGUI
             catch (Exception ex)
             {
               LogMyFilms.Warn("RemoveAllMoviesFromCollection() - error setting facadelist item '" + i + "': " + ex.Message);
-              LogMyFilms.Debug(ex, "RemoveAllMoviesFromCollection() - error setting facadelist item '" + i + "': " + ex.Message);
+              LogMyFilms.Debug("RemoveAllMoviesFromCollection() - error setting facadelist item '" + i + "': " + ex.Message + " " + ex);
             }
           }
           MyFilmsDetail.Update_XML_database();
@@ -7862,7 +7862,7 @@ namespace MyFilmsPlugin.MyFilmsGUI
       }
       catch (Exception ex)
       {
-        LogMyFilms.Debug(ex, "Thread 'RemoveAllMoviesFromCollection' - exception!");
+        LogMyFilms.Debug("Thread 'RemoveAllMoviesFromCollection' - exception!" + " " + ex);
       }
     }
 
@@ -7902,7 +7902,7 @@ namespace MyFilmsPlugin.MyFilmsGUI
         }
         catch (Exception ex)
         {
-          LogMyFilms.Debug(ex, "Thread 'MyFilmsPersonsUpdater' - exception!");
+          LogMyFilms.Debug("Thread 'MyFilmsPersonsUpdater' - exception!" + " " + ex);
         }
         GUIWindowManager.SendThreadCallbackAndWait((p1, p2, data) => 0, 0, 0, null);
       }) { Name = "MyFilmsPersonsUpdater", IsBackground = true }.Start(persons);
@@ -9241,7 +9241,7 @@ namespace MyFilmsPlugin.MyFilmsGUI
 
     #endregion
 
-    private static bool Load_Config(string currentConfig, bool createTemp, LoadParameterInfo loadParams)
+    public static bool Load_Config(string currentConfig, bool createTemp, LoadParameterInfo loadParams)
     {
       Stopwatch stopwatch = new Stopwatch(); stopwatch.Reset(); stopwatch.Start();
       string oldXmlDb = conf != null ? conf.StrFileXml : "";
@@ -13201,7 +13201,7 @@ namespace MyFilmsPlugin.MyFilmsGUI
               }
               catch (Exception ex)
               {
-                LogMyFilms.Debug(ex, "Thread 'MyFilmsPersonUpdater' - exception!");
+                LogMyFilms.Debug("Thread 'MyFilmsPersonUpdater' - exception!" + " " + ex);
               }
               GUIWindowManager.SendThreadCallbackAndWait((p1, p2, data) =>
               {
@@ -16665,7 +16665,7 @@ namespace MyFilmsPlugin.MyFilmsGUI
         }
         catch (Exception ex)
         {
-          LogMyFilms.Debug(ex, "FSwatcherChanged()- FSwatcher - problem enabling Raisingevents - Message: '" + ex.Message + "'");
+          LogMyFilms.Debug("FSwatcherChanged()- FSwatcher - problem enabling Raisingevents - Message: '" + ex.Message + "'" + " " + ex);
         }
 
         if (SendTraktUpdateMessage)

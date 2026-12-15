@@ -50,7 +50,7 @@ using MyFilmsPlugin.Utils;
 using WatTmdb.V3;
 using GrabberScript = Grabber.GrabberScript;
 using GUILocalizeStrings = MyFilmsPlugin.Utils.GUILocalizeStrings;
-using MediaInfo = Grabber.Util.MediaInfo;
+using GrabberMediaInfo = Grabber.Util.MediaInfo;
 using Thumbs = MediaPortal.Util.Thumbs;
 using WakeOnLanManager = MyFilmsPlugin.Utils.WakeOnLanManager;
 
@@ -58,8 +58,7 @@ namespace MyFilmsPlugin.MyFilmsGUI
 {
   extern alias ExternalPlugins;
   using Action = MediaPortal.GUI.Library.Action;
-  using GUILocalizeStrings = GUILocalizeStrings;
-  using MediaInfo = MediaInfo;
+  using GUILocalizeStrings = GUILocalizeStrings;
   using Utils = MediaPortal.Util.Utils;
   using WakeOnLanManager = WakeOnLanManager;
 
@@ -475,7 +474,7 @@ namespace MyFilmsPlugin.MyFilmsGUI
           if (bDownloadSuccess) downloadingWorker.ReportProgress(0, f.Name);
           #endregion
         }
-        catch (Exception ex) { LogMyFilms.Debug(ex, "Error loading person updates: '" + ex.Message + "'"); }
+        catch (Exception ex) { LogMyFilms.Debug("Error loading person updates: '" + ex.Message + "' " + ex); }
       }
       while (PersonstoDownloadQueue.Count > 0 && !downloadingWorker.CancellationPending);
     }
@@ -1957,7 +1956,7 @@ namespace MyFilmsPlugin.MyFilmsGUI
                 TotalSize += fi.Length;
 
                 // ReadMediaInfo(file, ref mediainfo);
-                MediaInfo mediainfo = MediaInfo.GetInstance();
+                GrabberMediaInfo mediainfo = GrabberMediaInfo.GetInstance();
 
                 // MediaInfo Object could not be created
                 if (null == mediainfo)
@@ -2770,7 +2769,7 @@ namespace MyFilmsPlugin.MyFilmsGUI
           catch (Exception ex)
           {
             LogMyFilms.Info("unable to delete file : " + t);
-            LogMyFilms.Info(ex, "Manual_Delete() - delete file exception: ");
+            LogMyFilms.Info("Manual_Delete() - delete file exception: " + " " + ex);
           }
         }
       }
@@ -2944,7 +2943,7 @@ namespace MyFilmsPlugin.MyFilmsGUI
         }
         catch (Exception ex)
         {
-          LogMyFilms.Fatal(ex, "SetGlobalLock() - Error creating Lockfile - check if file system rights properly set! - Lockfile: '" + strLockFileName + "', exception: " + ex.Message);
+          LogMyFilms.Fatal("SetGlobalLock() - Error creating Lockfile - check if file system rights properly set! - Lockfile: '" + strLockFileName + "', exception: " + ex.Message + " " + ex);
           // throw;
         }
       }
@@ -3271,7 +3270,7 @@ namespace MyFilmsPlugin.MyFilmsGUI
           }
           catch (Exception ex)
           {
-            LogMyFilms.Error(ex, "grabb_Internet_Details_Search() - exception = '" + ex.Message + "'");
+            LogMyFilms.Error("grabb_Internet_Details_Search() - exception = '" + ex.Message + "'" + " " + ex);
           }
           SetProcessAnimationStatus(false, searchanimation); // GUIWaitCursor.Hide();
 
@@ -3453,7 +3452,7 @@ namespace MyFilmsPlugin.MyFilmsGUI
             {
               Result = Grab.GetDetail(url, downLoadPath, wscript, true, MyFilms.conf.GrabberOverrideLanguage, MyFilms.conf.GrabberOverridePersonLimit, MyFilms.conf.GrabberOverrideTitleLimit, MyFilms.conf.GrabberOverrideGetRoles, null);
             }
-            catch (Exception ex) { LogMyFilms.Error(ex, "grabb_Internet_Details_Information() - exception = '" + ex.Message + "'"); }
+            catch (Exception ex) { LogMyFilms.Error("grabb_Internet_Details_Information() - exception = '" + ex.Message + "'" + " " + ex); }
 
             if (interactive)
             {
@@ -4317,7 +4316,7 @@ namespace MyFilmsPlugin.MyFilmsGUI
                   }
                 }
               }
-              catch (Exception ex) { LogMyFilms.Debug(ex, "Thread 'MyFilmsCoverLoader' - exception!"); }
+              catch (Exception ex) { LogMyFilms.Debug("Thread 'MyFilmsCoverLoader' - exception!" + " " + ex); }
               if (dlgPrgrs != null)
                 dlgPrgrs.Percentage = 100; dlgPrgrs.ShowWaitCursor = false; dlgPrgrs.SetLine(1, GUILocalizeStrings.Get(1079846)); dlgPrgrs.SetLine(2, ""); Thread.Sleep(50); dlgPrgrs.Close(); // Done...
               GUIWindowManager.SendThreadCallbackAndWait((p1, p2, data) =>
@@ -4512,7 +4511,7 @@ namespace MyFilmsPlugin.MyFilmsGUI
       }
       catch (Exception ex)
       {
-        LogMyFilms.Error(ex, "FindActor() - exception = '" + ex.Message + "'");
+        LogMyFilms.Error("FindActor() - exception = '" + ex.Message + "'" + " " + ex);
       }
       return listUrl;
     }
@@ -4537,7 +4536,7 @@ namespace MyFilmsPlugin.MyFilmsGUI
       }
       catch (Exception ex)
       {
-        LogMyFilms.Error(ex, "GrabActorDetails() - exception = '" + ex.Message + "'");
+        LogMyFilms.Error("GrabActorDetails() - exception = '" + ex.Message + "'" + " " + ex);
         return false;
       }
       #endregion
@@ -4725,7 +4724,7 @@ namespace MyFilmsPlugin.MyFilmsGUI
     {
       try
       {
-        var minfo = new MediaInfoWrapper(FileName);
+        var minfo = new global::MediaInfo.MediaInfoWrapper(FileName);
 
         LogMyFilms.Debug("Mediainfo width: " + minfo.Width);
         LogMyFilms.Debug("Mediainfo height: " + minfo.Height);
@@ -5005,7 +5004,7 @@ namespace MyFilmsPlugin.MyFilmsGUI
           }
           catch (Exception ex)
           {
-            LogMyFilms.Debug(ex, "Thread 'MyFilmsTMDBLoader' - exception!");
+            LogMyFilms.Debug("Thread 'MyFilmsTMDBLoader' - exception!" + " " + ex);
           }
           GUIWindowManager.SendThreadCallbackAndWait((p1, p2, data) =>
             {
@@ -5560,7 +5559,7 @@ namespace MyFilmsPlugin.MyFilmsGUI
         }
         catch (Exception ex)
         {
-          LogMyFilms.Debug(ex, "Thread 'MyFilmsTMDBLoader' - exception!");
+          LogMyFilms.Debug("Thread 'MyFilmsTMDBLoader' - exception!" + " " + ex);
         }
         GUIWindowManager.SendThreadCallbackAndWait((p1, p2, data) =>
         {
@@ -6094,7 +6093,7 @@ namespace MyFilmsPlugin.MyFilmsGUI
           }
           catch (Exception ex)
           {
-            LogMyFilms.Debug(ex, "afficher_detail() - error: " + ex.Message);
+            LogMyFilms.Debug("afficher_detail() - error: " + ex.Message + " " + ex);
           }
         }
         GUIWindowManager.SendThreadCallbackAndWait((p1, p2, data) =>
@@ -7375,7 +7374,7 @@ namespace MyFilmsPlugin.MyFilmsGUI
       }
       catch (Exception ex)
       {
-        LogMyFilms.Debug(ex, "PlayMovie() : Exception !");
+        LogMyFilms.Debug("PlayMovie() : Exception !" + " " + ex);
         // throw;
       }
     }
@@ -8524,7 +8523,7 @@ namespace MyFilmsPlugin.MyFilmsGUI
         }
         catch (Exception ex)
         {
-          LogMyFilms.Warn(ex, "Error setting playing video properties: {0}", ex.Message);
+          LogMyFilms.Warn("Error setting playing video properties: " + ex);
         }
       }) { IsBackground = true, Name = "MyFilmsSetNowPlayingProperties" }.Start(rowPlaying);
     }
@@ -8708,7 +8707,7 @@ namespace MyFilmsPlugin.MyFilmsGUI
         }
         catch (Exception ex)
         {
-          LogMyFilms.Debug(ex, "Error updating MyVideos DB!");
+          LogMyFilms.Debug("Error updating MyVideos DB!" + " " + ex);
         }
         movieDetails.Director = row["Director"].ToString();
         wzone = null;
@@ -10244,11 +10243,11 @@ namespace MyFilmsPlugin.MyFilmsGUI
         }
         else
         {
-          var mInfo = new MediaInfoWrapper(file);
+          var mInfo = new global::MediaInfo.MediaInfoWrapper(file);
 
           if (fileId > -1)
-            VideoDatabase.SetMovieDuration(fileId, mInfo.VideoDuration / 1000);
-          totalMovieDuration += mInfo.VideoDuration / 1000;
+            VideoDatabase.SetMovieDuration(fileId, mInfo.Duration / 1000);
+          totalMovieDuration += mInfo.Duration / 1000;
         }
       }
       return totalMovieDuration;
@@ -10259,9 +10258,9 @@ namespace MyFilmsPlugin.MyFilmsGUI
       return MyFilms.currentMovie;
     }
 
-    public bool ReadMediaInfo(string file, ref MediaInfo mediainfo)
+    public bool ReadMediaInfo(string file, ref GrabberMediaInfo mediainfo)
     {
-      var MI = MediaInfo.GetInstance();
+      var MI = GrabberMediaInfo.GetInstance();
 
       // MediaInfo Object could not be created
       if (null == MI) return false;
@@ -10520,7 +10519,7 @@ namespace MyFilmsPlugin.MyFilmsGUI
       }
       catch (Exception e)
       {
-        LogMyFilms.Error(e, "HD Playback: Could not start the external player process.");
+        LogMyFilms.Error("HD Playback: Could not start the external player process." + " " + e);
         ResetPlayer();
       }
     }
@@ -10603,7 +10602,7 @@ namespace MyFilmsPlugin.MyFilmsGUI
       string bdFramerate;
       try
       {
-        MediaInfo mi = new MediaInfo();
+        GrabberMediaInfo mi = new GrabberMediaInfo();
         mi.Open(file);
         bdFramerate = mi.Get(Grabber.Util.StreamKind.Video, 0, "FrameRate");
 
@@ -10642,7 +10641,7 @@ namespace MyFilmsPlugin.MyFilmsGUI
       }
       catch (Exception e)
       {
-        LogMyFilms.Error(e, "GetFPS() - failed to get refresh rate from disk! Exception {0}", e.Message);
+        LogMyFilms.Error("GetFPS() - failed to get refresh rate from disk! Exception " + e);
         return -1;
       }
       LogMyFilms.Debug("GetFPS - bdFramerate = '" + bdFramerate + "', -> fps = '" + fps + "'");
@@ -10898,7 +10897,7 @@ namespace MyFilmsPlugin.MyFilmsGUI
         }
         catch (Exception tex)
         {
-          LogMyFilms.Debug(tex, "UpdatePersonDetails() - error in TMDB grabbing person '" + personname + "': " + tex.Message);
+          LogMyFilms.Debug("UpdatePersonDetails() - error in TMDB grabbing person '" + personname + "': " + tex.Message + " " + tex);
         }
         if (stopLoadingViewDetails && item != null && !forceupdate) return false; // stop download if we have exited window
         #endregion
@@ -11378,13 +11377,13 @@ namespace MyFilmsPlugin.MyFilmsGUI
           }
           catch (Exception tex)
           {
-            LogMyFilms.Debug(tex, "CollectionArtwork() - error in TMDB grabbing movie '" + titlename + "': " + tex.Message);
+            LogMyFilms.Debug("CollectionArtwork() - error in TMDB grabbing movie '" + titlename + "': " + tex.Message + " " + tex);
             SetProcessAnimationStatus(false, animation);
           }
         }
         catch (Exception ex)
         {
-          LogMyFilms.Debug(ex, "Thread 'LoadCollectionImages' - exception!");
+          LogMyFilms.Debug("Thread 'LoadCollectionImages' - exception!" + " " + ex);
         }
         finally
         {

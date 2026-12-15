@@ -1,4 +1,4 @@
-#region GNU license
+﻿#region GNU license
 // MyFilms - Plugin for Mediaportal
 // http://www.team-mediaportal.com
 // Copyright (C) 2006-2007
@@ -681,7 +681,7 @@ namespace MyFilmsPlugin.Utils
       }
       catch (Exception e)
       {
-        LogMyFilms.Error(e, "Error while retrieving disc id for: " + path);
+        LogMyFilms.Error("Error while retrieving disc id for: " + path + " " + e);
       }
       return discID;
     }
@@ -720,7 +720,7 @@ namespace MyFilmsPlugin.Utils
               if (e.GetType() == typeof(ThreadAbortException))
                 throw e;
 
-              LogMyFilms.Debug(e, "Disc ID: Failed, Path='" + vtsPath + "', Format='" + self.ToString() + "' ");
+              LogMyFilms.Debug("Disc ID: Failed, Path='" + vtsPath + "', Format='" + self.ToString() + "' " + " " + e);
             }
           }
           break;

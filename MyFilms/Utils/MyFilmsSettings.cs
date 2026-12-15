@@ -1,4 +1,4 @@
-#region GNU license
+﻿#region GNU license
 // MyFilms - Plugin for Mediaportal
 // http://www.team-mediaportal.com
 // Copyright (C) 2006-2007
@@ -239,7 +239,7 @@ namespace MyFilmsPlugin.Utils
       }
       catch (Exception ex)
       {
-        LogMyFilms.Error(ex, "Error initiating Paths: " + ex.Message);
+        LogMyFilms.Error("Error initiating Paths: " + ex.Message + " " + ex);
       }
     }
 

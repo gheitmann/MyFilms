@@ -700,7 +700,7 @@ namespace MyFilmsPlugin.MyFilmsGUI
 
         AlwaysDefaultView = xmlConfig.ReadXmlConfig("MyFilms", currentConfig, "AlwaysDefaultView", false);
         
-        if (AlwaysDefaultView || MyFilms.InitialStart || (loadParams != null && (!string.IsNullOrEmpty(loadParams.View) || !string.IsNullOrEmpty(loadParams.MovieId))))
+        if (AlwaysDefaultView || MyFilms.InitialStart || (loadParams != null && (!string.IsNullOrEmpty(loadParams.View) || !string.IsNullOrEmpty(loadParams.MovieID))))
         {
           #region overrides for "AlwaysDefaultView"
           ViewContext = MyFilms.ViewContext.StartView;

@@ -200,7 +200,7 @@ namespace Grabber.Util
         catch (Exception e)
         {
           // If this fails default to the system's default encoding
-          LogMyFilms.Debug(e, "Encoding could not be determined, using default.");
+          LogMyFilms.Debug("Encoding could not be determined, using default. " + e.Message);
           Encoding = Encoding.Default;
         }
       }
@@ -228,7 +228,7 @@ namespace Grabber.Util
 
         // There was an error reading the stream
         // todo: might have to retry
-        LogMyFilms.Error(e, "Error while trying to read stream data: ");
+        LogMyFilms.Error("Error while trying to read stream data: " + e);
       }
 
       // return nothing.
@@ -257,7 +257,7 @@ namespace Grabber.Util
       }
       catch (XmlException e)
       {
-        LogMyFilms.Error(e, "XML Parse error: URL=" + requestUrl);
+        LogMyFilms.Error("XML Parse error: URL=" + requestUrl + " " + e);
         return null;
       }
 

@@ -462,7 +462,7 @@ namespace Grabber.Util
       }
       catch (Exception ex)
       {
-        LogMyFilms.Error(ex, "VideoThumbCreator: Thumbnail generation failed - {0}!", ex.Message);
+        LogMyFilms.Error("VideoThumbCreator: Thumbnail generation failed - {0}! {1}", ex.Message, ex);
       }
       if (File.Exists(aThumbPath))
       {

@@ -36,7 +36,7 @@ using System.Threading;
 using System.Windows.Forms;
 using System.Xml;
 using Grabber;
-using IWshRuntimeLibrary;
+using System.Reflection;
 using MediaPortal.Configuration;
 using MyFilmsPlugin.CatalogConverter;
 using MyFilmsPlugin.DataBase;
@@ -4416,21 +4416,22 @@ namespace MyFilmsPlugin.Configuration
       if (String.IsNullOrEmpty(shortcutFile))
         throw new ArgumentNullException("shortcutFile");
 
-      // Create WshShellClass instance:
-      WshShellClass wshShell = new WshShellClass();
-
-      // Create shortcut object:
-      IWshRuntimeLibrary.IWshShortcut shorcut = (IWshRuntimeLibrary.IWshShortcut)wshShell.CreateShortcut(shortcutFile);
-
-      // Assign shortcut properties:
-      shorcut.TargetPath = sourceFile;
-      shorcut.Description = description;
-      if (!String.IsNullOrEmpty(arguments))         shorcut.Arguments = arguments;
-      if (!String.IsNullOrEmpty(hotKey))            shorcut.Hotkey = hotKey;
-      if (!String.IsNullOrEmpty(workingDirectory))  shorcut.WorkingDirectory = workingDirectory;
-
-      // Save the shortcut:
-      shorcut.Save();
+      // MediaPortal 1.39 port: late-bound WScript.Shell (COMReference IWshRuntimeLibrary removed)
+      Type shellType = Type.GetTypeFromProgID("WScript.Shell");
+      if (shellType == null)
+        throw new InvalidOperationException("WScript.Shell is not registered");
+      object wshShell = Activator.CreateInstance(shellType);
+      object shortcut = shellType.InvokeMember("CreateShortcut", BindingFlags.InvokeMethod, null, wshShell, new object[] { shortcutFile });
+      Type st = shortcut.GetType();
+      st.InvokeMember("TargetPath", BindingFlags.SetProperty, null, shortcut, new object[] { sourceFile });
+      st.InvokeMember("Description", BindingFlags.SetProperty, null, shortcut, new object[] { description });
+      if (!String.IsNullOrEmpty(arguments))
+        st.InvokeMember("Arguments", BindingFlags.SetProperty, null, shortcut, new object[] { arguments });
+      if (!String.IsNullOrEmpty(hotKey))
+        st.InvokeMember("Hotkey", BindingFlags.SetProperty, null, shortcut, new object[] { hotKey });
+      if (!String.IsNullOrEmpty(workingDirectory))
+        st.InvokeMember("WorkingDirectory", BindingFlags.SetProperty, null, shortcut, new object[] { workingDirectory });
+      st.InvokeMember("Save", BindingFlags.InvokeMethod, null, shortcut, null);
     }
 
     private void btnAMCMovieScanPathAdd_Click(object sender, EventArgs e)

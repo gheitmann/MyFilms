@@ -35,7 +35,7 @@ namespace MyFilmsPlugin.Utils
       }
       catch (Exception ex)
       {
-        LogMyFilms.Debug(ex, "OnlineVideos is not ready!");
+        LogMyFilms.Debug("OnlineVideos is not ready!" + " " + ex);
         return false;
         // throw;
       }

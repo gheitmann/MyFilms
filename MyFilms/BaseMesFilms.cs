@@ -1,4 +1,4 @@
-#region GNU license
+﻿#region GNU license
 // MyFilms - Plugin for Mediaportal
 // http://www.team-mediaportal.com
 // Copyright (C) 2006-2007
@@ -410,7 +410,7 @@ namespace MyFilmsPlugin
           }
           catch (Exception ex)
           {
-            LogMyFilms.Debug(ex, "SaveMyFilmsToDisk()- error saving '" + catalogfile + "' as FileStream with FileMode.OpenOrCreate, FileAccess.Write, FileShare.None");
+            LogMyFilms.Debug("SaveMyFilmsToDisk()- error saving '" + catalogfile + "' as FileStream with FileMode.OpenOrCreate, FileAccess.Write, FileShare.None" + " " + ex);
             success = false;
           }
           finally
@@ -947,7 +947,7 @@ namespace MyFilmsPlugin
       }
       catch (Exception ex)
       {
-        LogMyFilms.Debug(ex, "GetMovieArtworkDetails() - Error: " + ex.Message);
+        LogMyFilms.Debug("GetMovieArtworkDetails() - Error: " + ex.Message + " " + ex);
       }
     }
 
@@ -1332,7 +1332,7 @@ namespace MyFilmsPlugin
                   }
                   catch (Exception ex)
                   {
-                    LogMyFilms.Debug(ex, "Commit()- FSwatcher - problem enabling Raisingevents - Message: '" + ex.Message + "'");
+                    LogMyFilms.Debug("Commit()- FSwatcher - problem enabling Raisingevents - Message: '" + ex.Message + "'" + " " + ex);
                   }
                   #endregion
 

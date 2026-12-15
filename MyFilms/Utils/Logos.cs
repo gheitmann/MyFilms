@@ -1,4 +1,4 @@
-#region GNU license
+﻿#region GNU license
 // MyFilms - Plugin for Mediaportal
 // http://www.team-mediaportal.com
 // Copyright (C) 2006-2007
@@ -250,7 +250,7 @@ namespace MyFilmsPlugin.Utils
         }
         catch (Exception ex)
         {
-          LogMyFilms.Debug(ex, "BuildLogos error: " + ex.Message);
+          LogMyFilms.Debug("BuildLogos error: " + ex.Message + " " + ex);
         }
 
         if (!File.Exists(LogosPathThumbs + fileLogoName) || wHeight != imgHeight || wWidth != imgWidth)
@@ -267,7 +267,7 @@ namespace MyFilmsPlugin.Utils
           }
           catch (Exception e)
           {
-            LogMyFilms.Error(e, "Unable to save Logo file ! error : " + e.Message);
+            LogMyFilms.Error("Unable to save Logo file ! error : " + e.Message + " " + e);
           }
         }
         return LogosPathThumbs + fileLogoName;
