@@ -1,1 +1,1 @@
-﻿[assembly: System.Reflection.AssemblyVersion("6.1.2.999")]
+﻿[assembly: System.Reflection.AssemblyVersion("6.1.3.0")]

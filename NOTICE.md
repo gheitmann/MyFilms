@@ -16,7 +16,7 @@ My Films for MediaPortal 1.39 is an unofficial community port of My Films 6.1.2
 1. Build infrastructure (all csproj): NuGet restore from 2017 (`NuGet.targets`)
    disabled (`RestorePackages=false`, import removed), `subwcrev` PreBuildEvent
    replaced, target framework raised from .NET 4.0 to .NET 4.7.2, missing
-   `Properties\VersionInfo.cs` files created (AssemblyVersion 6.1.2.999).
+   `Properties\VersionInfo.cs` files created (AssemblyVersion 6.1.3.0).
    NuGet packages restored into `packages\` (HtmlAgilityPack 1.4.9, NLog 4.2.3,
    RestSharp 105.2.3, TMDbLib 0.7.7 from nuget.org; MediaInfo 0.7.72 from the
    MyGet feed `mediaportal`).
@@ -39,7 +39,8 @@ My Films for MediaPortal 1.39 is an unofficial community port of My Films 6.1.2
    `tools/build_template.py`, `MpeIndex`, `tools/package.py`. Ships the plugin
    (`MyFilms.dll`, `Grabber.dll`, `RestSharp.dll`, `TaskScheduler.dll` + config
    files) to `%Plugins%\Windows` and the 8 language files to
-   `%Language%\MyFilms`.
+   `%Language%\MyFilms`. 6.1.3.0 also installs `GoogleTranslateAPI.dll`
+   (0.3.0.100, from `Externals`) to `%Plugins%\Windows`.
 
 MediaPortal is a trademark of its respective owners. This port is not affiliated
 with or endorsed by the MediaPortal team.

@@ -12,10 +12,10 @@ This repository is an **unofficial MediaPortal 1.39 port** of My Films 6.1.2
 
 | Item | Value |
 |---|---|
-| Version | **6.1.2.999** |
-| Package | `dist/MyFilms-6.1.2.999-MP139.mpe1` - 14 payload files, 1.030.129 B |
+| Version | **6.1.3.0** |
+| Package | `dist/MyFilms-6.1.3.0-MP139.mpe1` - 15 payload files, 1,046,042 B |
 | Plugin | `%Plugins%\Windows\MyFilms.dll` - AnyCPU, 1.843.712 B, .NET 4.7.2 (+ `Grabber.dll` 423.936 B) |
-| More | `%Plugins%\Windows\RestSharp.dll`, `TaskScheduler.dll`, `MyFilms.dll.config`, `Grabber.dll.config` |
+| More | `%Plugins%\Windows\RestSharp.dll`, `TaskScheduler.dll`, `GoogleTranslateAPI.dll` (0.3.0.100), `MyFilms.dll.config`, `Grabber.dll.config` |
 | Languages | `%Language%\MyFilms\strings_{cs,de,en,es,...}.xml` (8 files) |
 
 ## Port changes (short)
@@ -34,23 +34,31 @@ This repository is an **unofficial MediaPortal 1.39 port** of My Films 6.1.2
 - Installer trimmed from `Installer/MyFilms-12.xmp2` (no old default/DefaultWide
   skins, no Thumbs/MTN tools, no AMCUpdater/Base tools): plugin files, language
   files.
+- 6.1.3.0: `Grabber.dll` references strong-named `GoogleTranslateAPI 0.3.0.100`,
+  which the 6.1.2.999 package did not contain; the DLL from `Externals` is now
+  installed to `%Plugins%\Windows`. `Grabber.dll` still references
+  `HtmlAgilityPack 1.4.9.0`; MediaPortal 1.39 ships 1.12.4.0 and its
+  `MediaPortal.exe.config` redirects 0.0.0.0-1.11.999.0 to 1.12.4.0.
 
 ## Verification
 
 | Check | Result |
 |---|---|
-| Build x64 / x86 (MSBuild, Build Tools 18) | **0 errors** (44-46 warnings), `MyFilms.dll` AnyCPU 1.843.712 B |
-| Client x64 | `MyFilms.dll file version: 6.1.2.999`, `End loading` 85 ms; `MyFilms.log`: `MyFilms Version: 'V6.1.2.999'`, `MediaPortal Version: 'V1.39.0.0'`, `MyFilms.Init() completed` |
-| Client x86 | same, `End loading` 100 ms |
-| Package install (x64) | 28 files written; plugin loads from the package (447 ms) |
+| Build (MSBuild, Build Tools 18, Release AnyCPU) | **0 errors** (44 warnings), `MyFilms.dll` AnyCPU 1,844,736 B, `Grabber.dll` 423,936 B, both 6.1.3.0 |
+| Client x64 (clean 1.39) | PluginManager loads `GoogleTranslateAPI.dll` 0.3.0.100, `Grabber.dll` 6.1.3.0, `MyFilms.dll` 6.1.3.0; `MyFilms.log`: `MyFilms Version: 'V6.1.3.0'`, `MediaPortal Version: 'V1.39.0.0'`, `MyFilms.Init() completed`; 0 log errors |
+| Client x86 (clean 1.39) | same; only baseline FilterChecker/SQLiteClient log lines |
+| Package install probe | 15 files written (7 plugin files + 8 language files), uninstall clean |
 
 Notes:
 - `data\language\MyFilms\` is required (the package installs it); without it the
   window init fails with "Ein Teil des Pfades ... konnte nicht gefunden werden".
 - The optional trailer downloader logs once
   `InitializeQueuedTrailerDownloader() - Error starting trailer download threads:
-  NullReferenceException` when OnlineVideos is not fully available; the plugin
-  otherwise works.
+  NullReferenceException` when no MyFilms configuration is loaded (`conf == null`)
+  or OnlineVideos is not fully available; the plugin otherwise works.
+- Without a MyFilms configuration/catalog the plugin opens a modal OK dialog right
+  after `MyFilms.Init()` and MediaPortal never shows the main window. Configure
+  MyFilms first (or provide `data\MyFilms.xml` + a catalog) before opening it.
 - Skin files (MyFilms window XMLs) are not part of the package - use the files a
   1.39 skin ships for My Films, or the old skin files in `Installer/Skin.12/`.
 - AMCUpdater.exe, MyFilms_Grabber_Interface.exe, MTN tools and the old-skin

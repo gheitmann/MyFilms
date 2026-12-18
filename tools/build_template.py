@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""Builds the MediaPortalExtension.xml template for the My Films 6.1.2.999 (MP 1.39) port."""
+"""Builds the MediaPortalExtension.xml template for the My Films 6.1.3.0 (MP 1.39) port."""
 from __future__ import annotations
 
 import copy
@@ -12,7 +12,7 @@ OTHER = os.path.join(ROOT, "_other")
 SECTIONS = os.path.join(ROOT, "packaging", "sections.xml")
 OUT = os.path.join(ROOT, "packaging", "template.xml")
 NS = uuid.UUID("c4f1a7d2-5b3e-4a9c-8d6f-2e1b0a9c8d7e")
-VERSION = (6, 1, 2, 999)
+VERSION = (6, 1, 3, 0)
 
 
 def relpath(path):
@@ -50,14 +50,14 @@ def main():
     ET.SubElement(root, "Version").text = "2.0"
 
     deps = ET.SubElement(ET.SubElement(root, "Dependencies"), "Items")
-    msg = "My Films 6.1.2.999 targets MediaPortal 1.39. Other MP1 releases are unverified."
+    msg = "My Films 6.1.3.0 targets MediaPortal 1.39. Other MP1 releases are unverified."
     dependency(deps, "MediaPortal", (1, 4, 0, 0), (1, 999, 999, 999), True, msg)
     dependency(deps, "Installer", (1, 4, 0, 0), (1, 999, 999, 999), True, msg)
 
     root.append(copy.deepcopy(ET.parse(SECTIONS).getroot()))
 
     general = ET.SubElement(root, "GeneralInfo")
-    ET.SubElement(general, "Name").text = "My Films 6.1.2.999 (MP 1.39)"
+    ET.SubElement(general, "Name").text = "My Films 6.1.3.0 (MP 1.39)"
     ET.SubElement(general, "Id").text = str(NS)
     ET.SubElement(general, "Author").text = "Guzzi; 1.39 port by gheitmann"
     ET.SubElement(general, "HomePage").text = "https://github.com/gheitmann/MyFilms"
@@ -69,14 +69,16 @@ def main():
         "covers, fanart, trailers, subtitles, Trakt/OnlineVideos/SubCentral integration, database "
         "backends). Unofficial MediaPortal 1.39 port of My Films 6.1.2 (Guzzi).")
     ET.SubElement(general, "VersionDescription").text = (
-        "6.1.2.999: MediaPortal 1.39 port of My Films 6.1.2 (GuzziMP/my-films, 2017). "
+        "6.1.3.0: MediaPortal 1.39 port of My Films 6.1.2 (GuzziMP/my-films, 2017). "
         "Build fixes: .NET 4.7.2, NLog 1.0 (1.39) instead of NLog 4.2.3, 1.39 MediaInfoWrapper "
         "(Duration), WScript.Shell late binding instead of IWshRuntimeLibrary COMReference, "
-        "CompatibleVersion 1.39.0.0. AnyCPU. Verified in the 1.39 x86 and x64 clients: MyFilms.dll "
-        "6.1.2.999 loads, MyFilms.log reports MediaPortal V1.39.0.0 and MyFilms.Init() completed.")
+        "CompatibleVersion 1.39.0.0. AnyCPU. 6.1.3.0 ships GoogleTranslateAPI.dll 0.3.0.100 in "
+        "%Plugins%\\Windows (Grabber.dll referenced it but the package did not contain it). "
+        "Verified in the 1.39 x86 and x64 clients: MyFilms.dll 6.1.3.0 loads, MyFilms.log reports "
+        "MediaPortal V1.39.0.0 and MyFilms.Init() completed.")
     ET.SubElement(general, "DevelopmentStatus").text = "Stable"
     ET.SubElement(general, "OnlineLocation")
-    ET.SubElement(general, "ReleaseDate").text = "2026-12-15T00:00:00"
+    ET.SubElement(general, "ReleaseDate").text = "2026-12-18T00:00:00"
     ET.SubElement(general, "Tags").text = "myfilms,movies,catalog,amc"
     ET.SubElement(general, "Location")
     ET.SubElement(general, "PlatformCompatibility").text = "AnyCPU"
