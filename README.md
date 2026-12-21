@@ -12,9 +12,9 @@ This repository is an **unofficial MediaPortal 1.39 port** of My Films 6.1.2
 
 | Item | Value |
 |---|---|
-| Version | **6.1.3.0** |
-| Package | `dist/MyFilms-6.1.3.0-MP139.mpe1` - 15 payload files, 1,046,042 B |
-| Plugin | `%Plugins%\Windows\MyFilms.dll` - AnyCPU, 1.843.712 B, .NET 4.7.2 (+ `Grabber.dll` 423.936 B) |
+| Version | **6.1.4.0** |
+| Package | `dist/MyFilms-6.1.4.0-MP139.mpe1` - 15 payload files, 1,046,269 B |
+| Plugin | `%Plugins%\Windows\MyFilms.dll` - AnyCPU, 1.845.248 B, .NET 4.7.2 (+ `Grabber.dll` 423.936 B) |
 | More | `%Plugins%\Windows\RestSharp.dll`, `TaskScheduler.dll`, `GoogleTranslateAPI.dll` (0.3.0.100), `MyFilms.dll.config`, `Grabber.dll.config` |
 | Languages | `%Language%\MyFilms\strings_{cs,de,en,es,...}.xml` (8 files) |
 
@@ -39,13 +39,16 @@ This repository is an **unofficial MediaPortal 1.39 port** of My Films 6.1.2
   installed to `%Plugins%\Windows`. `Grabber.dll` still references
   `HtmlAgilityPack 1.4.9.0`; MediaPortal 1.39 ships 1.12.4.0 and its
   `MediaPortal.exe.config` redirects 0.0.0.0-1.11.999.0 to 1.12.4.0.
+- 6.1.4.0: `GetUserOnlineStatus` reads the Trakt account state via reflection,
+  so MyFilms initializes with the Trakt 6.x plugin (its `ConnectionState` enum
+  lives in `TraktAPI.Enums` instead of the old `TraktPlugin.TraktAPI.Enums`).
 
 ## Verification
 
 | Check | Result |
 |---|---|
-| Build (MSBuild, Build Tools 18, Release AnyCPU) | **0 errors** (44 warnings), `MyFilms.dll` AnyCPU 1,844,736 B, `Grabber.dll` 423,936 B, both 6.1.3.0 |
-| Client x64 (clean 1.39) | PluginManager loads `GoogleTranslateAPI.dll` 0.3.0.100, `Grabber.dll` 6.1.3.0, `MyFilms.dll` 6.1.3.0; `MyFilms.log`: `MyFilms Version: 'V6.1.3.0'`, `MediaPortal Version: 'V1.39.0.0'`, `MyFilms.Init() completed`; 0 log errors |
+| Build (MSBuild, Build Tools 18, Release AnyCPU) | **0 errors** (MyFilms project, Release AnyCPU), `MyFilms.dll` 1,845,248 B 6.1.4.0, `Grabber.dll` 423,936 B 6.1.3.0 |
+| Client x64 (clean 1.39) | PluginManager loads `GoogleTranslateAPI.dll` 0.3.0.100, `Grabber.dll` 6.1.3.0, `MyFilms.dll` 6.1.4.0; `MyFilms.log`: `MyFilms.Init() completed`, 1 fixture movie loaded, no MyFilms/Trakt initialization error 0 log errors |
 | Client x86 (clean 1.39) | same; only baseline FilterChecker/SQLiteClient log lines |
 | Package install probe | 15 files written (7 plugin files + 8 language files), uninstall clean |
 

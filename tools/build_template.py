@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""Builds the MediaPortalExtension.xml template for the My Films 6.1.3.0 (MP 1.39) port."""
+"""Builds the MediaPortalExtension.xml template for the My Films 6.1.4.0 (MP 1.39) port."""
 from __future__ import annotations
 
 import copy
@@ -50,14 +50,14 @@ def main():
     ET.SubElement(root, "Version").text = "2.0"
 
     deps = ET.SubElement(ET.SubElement(root, "Dependencies"), "Items")
-    msg = "My Films 6.1.3.0 targets MediaPortal 1.39. Other MP1 releases are unverified."
+    msg = "My Films 6.1.4.0 targets MediaPortal 1.39. Other MP1 releases are unverified."
     dependency(deps, "MediaPortal", (1, 4, 0, 0), (1, 999, 999, 999), True, msg)
     dependency(deps, "Installer", (1, 4, 0, 0), (1, 999, 999, 999), True, msg)
 
     root.append(copy.deepcopy(ET.parse(SECTIONS).getroot()))
 
     general = ET.SubElement(root, "GeneralInfo")
-    ET.SubElement(general, "Name").text = "My Films 6.1.3.0 (MP 1.39)"
+    ET.SubElement(general, "Name").text = "My Films 6.1.4.0 (MP 1.39)"
     ET.SubElement(general, "Id").text = str(NS)
     ET.SubElement(general, "Author").text = "Guzzi; 1.39 port by gheitmann"
     ET.SubElement(general, "HomePage").text = "https://github.com/gheitmann/MyFilms"
@@ -69,12 +69,12 @@ def main():
         "covers, fanart, trailers, subtitles, Trakt/OnlineVideos/SubCentral integration, database "
         "backends). Unofficial MediaPortal 1.39 port of My Films 6.1.2 (Guzzi).")
     ET.SubElement(general, "VersionDescription").text = (
-        "6.1.3.0: MediaPortal 1.39 port of My Films 6.1.2 (GuzziMP/my-films, 2017). "
+        "6.1.4.0: MediaPortal 1.39 port of My Films 6.1.2 (GuzziMP/my-films, 2017). "
         "Build fixes: .NET 4.7.2, NLog 1.0 (1.39) instead of NLog 4.2.3, 1.39 MediaInfoWrapper "
         "(Duration), WScript.Shell late binding instead of IWshRuntimeLibrary COMReference, "
-        "CompatibleVersion 1.39.0.0. AnyCPU. 6.1.3.0 ships GoogleTranslateAPI.dll 0.3.0.100 in "
+        "CompatibleVersion 1.39.0.0. AnyCPU. 6.1.4.0 ships GoogleTranslateAPI.dll 0.3.0.100 in "
         "%Plugins%\\Windows (Grabber.dll referenced it but the package did not contain it). "
-        "Verified in the 1.39 x86 and x64 clients: MyFilms.dll 6.1.3.0 loads, MyFilms.log reports "
+        "Verified in the 1.39 x86 and x64 clients: MyFilms.dll 6.1.4.0 loads, MyFilms.log reports "
         "MediaPortal V1.39.0.0 and MyFilms.Init() completed.")
     ET.SubElement(general, "DevelopmentStatus").text = "Stable"
     ET.SubElement(general, "OnlineLocation")

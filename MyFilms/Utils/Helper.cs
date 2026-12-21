@@ -980,6 +980,31 @@ namespace MyFilmsPlugin.Utils
       return false;
     }
 
+    private static string GetTraktSetting(string propertyName)
+    {
+      try
+      {
+        Assembly traktAssembly = AppDomain.CurrentDomain.GetAssemblies()
+          .FirstOrDefault(a => a.GetName().Name == "TraktPlugin");
+        if (traktAssembly == null)
+          traktAssembly = Assembly.Load("TraktPlugin");
+        if (traktAssembly == null)
+          return string.Empty;
+        Type settingsType = traktAssembly.GetType("TraktPlugin.TraktSettings");
+        if (settingsType == null)
+          return string.Empty;
+        PropertyInfo property = settingsType.GetProperty(propertyName, BindingFlags.Public | BindingFlags.Static);
+        if (property == null)
+          return string.Empty;
+        object value = property.GetValue(null, null);
+        return value == null ? string.Empty : value.ToString();
+      }
+      catch
+      {
+        return string.Empty;
+      }
+    }
+
     internal static string GetUserOnlineStatus(string username)
     {
       string status = "local";
@@ -992,9 +1017,10 @@ namespace MyFilmsPlugin.Utils
         {
           try
           {
-            if (ExternalPlugins::TraktPlugin.TraktSettings.Username == username)
+            string traktUser = GetTraktSetting("Username");
+            if (traktUser == username)
             {
-              status = ExternalPlugins::TraktPlugin.TraktSettings.AccountStatus == ConnectionState.Connected ? "online" : "offline";
+              status = GetTraktSetting("AccountStatus") == "Connected" ? "online" : "offline";
             }
           }
           catch (Exception ex)
