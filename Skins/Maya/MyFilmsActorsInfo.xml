@@ -1,0 +1,316 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+	<id>7991</id>
+	<defaultcontrol>3</defaultcontrol>
+	<allowoverlay>control.isvisible(13371337)</allowoverlay>
+	<define>#header.label:</define>
+	<define>#header.background:hover_my videos.png</define>
+	<animation effect="fade" time="250" start="100" end="100">WindowClose</animation>
+	<controls>
+		<import>common.window.background.xml</import>
+		<control>
+			<type>image</type>
+			<id>0</id>
+			<posX>28</posX>
+			<posY>11</posY>
+			<width>854</width>
+			<height>491</height>
+			<texture>bg_dialog_big.png</texture>
+			<animation effect="fade" time="250">WindowClose</animation>
+			<animation effect="fade" time="250">WindowOpen</animation>
+		</control>
+		<control>
+			<type>image</type>
+			<id>0</id>
+			<posX>48</posX>
+			<posY>60</posY>
+			<width>813</width>
+			<height>38</height>
+			<texture>bg_facade_line_nofocus.png</texture>
+			<colordiffuse>77ffffff</colordiffuse>
+			<animation effect="fade" time="250">WindowClose</animation>
+			<animation effect="fade" time="250">WindowOpen</animation>
+		</control>
+
+		<control>
+			<type>image</type>
+			<id>0</id>
+			<posX>323</posX>
+			<posY>97</posY>
+			<width>1</width>
+			<height>348</height>
+			<texture>bg_button_vertical.png</texture>
+			<animation effect="fade" time="250">WindowClose</animation>
+			<animation effect="fade" time="250">WindowOpen</animation>
+		</control>
+
+		<!-- 		<control>
+			<description>Actor Name Label</description>
+			<type>label</type>
+			<id>1</id>
+			<posX>126</posX>
+			<posY>89</posY>
+			<label>493</label>
+			<font>font13</font>
+			<textcolor>FFB2D4F5</textcolor>
+		<animation effect="fade" time="250">WindowClose</animation><animation effect="fade" time="250">WindowOpen</animation></control> -->
+
+		<control>
+			<description>Actor Name value</description>
+			<type>fadelabel</type>
+			<id>1</id>
+			<posX>337</posX>
+			<posY>46</posY>
+			<width>498</width>
+			<label>#Actor.Name</label>
+			<font>font22</font>
+			<textcolor>FFFFFFFF</textcolor>
+			<animation effect="fade" time="250">WindowClose</animation>
+			<animation effect="fade" time="250">WindowOpen</animation>
+		</control>
+
+
+		<!-- 		<control>
+			<description>Born</description>
+			<type>label</type>
+			<id>1</id>
+			<posX>126</posX>
+			<posY>107</posY>
+			<label>686</label>
+			<font>font13</font>
+			<textcolor>FFB2D4F5</textcolor>
+		<animation effect="fade" time="250">WindowClose</animation><animation effect="fade" time="250">WindowOpen</animation></control> -->
+		<control>
+			<description>Date of Birth</description>
+			<type>fadelabel</type>
+			<id>1</id>
+			<posX>337</posX>
+			<posY>75</posY>
+			<width>506</width>
+			<label>#Actor.DateOfBirth - #Actor.PlaceOfBirth</label>
+			<font>font12</font>
+			<textcolor>90FFFFFF</textcolor>
+			<animation effect="fade" time="250">WindowClose</animation>
+			<animation effect="fade" time="250">WindowOpen</animation>
+		</control>
+		<control>
+			<description>group element</description>
+			<type>group</type>
+			<posX>49</posX>
+			<posY>370</posY>
+			<layout>StackLayout</layout>
+			<control>
+				<description>Biography</description>
+				<type>togglebutton</type>
+				<id>3</id>
+				<label>1011</label>
+				<onleft>2</onleft>
+				<onright>50</onright>
+				<onup>4</onup>
+				<ondown>4</ondown>
+				<animation effect="fade" time="250">WindowClose</animation>
+				<animation effect="fade" time="250">WindowOpen</animation>
+			</control>
+			<control>
+				<description>Movies</description>
+				<type>togglebutton</type>
+				<id>4</id>
+				<label>342</label>
+				<onleft>2</onleft>
+				<onright>50</onright>
+				<onup>3</onup>
+				<ondown>3</ondown>
+				<animation effect="fade" time="250">WindowClose</animation>
+				<animation effect="fade" time="250">WindowOpen</animation>
+			</control>
+			<animation effect="fade" time="250">WindowClose</animation>
+			<animation effect="fade" time="250">WindowOpen</animation>
+		</control>
+		<control>
+			<id>21</id>
+			<description>Image logo</description>
+			<type>image</type>
+			<posX>64</posX>
+			<posY>112</posY>
+			<width>246</width>
+			<height>185</height>
+			<keepaspectratio>yes</keepaspectratio>
+			<texture flipY="true" diffuse="Thumb_Mask.png">#thumb</texture>
+			<centered>yes</centered>
+			<animation effect="fade" time="250">WindowClose</animation>
+			<animation effect="fade" time="250">WindowOpen</animation>
+		</control>
+		<control>
+			<type>image</type>
+			<description>Image logo</description>
+			<id>1</id>
+			<posX>57</posX>
+			<posY>107</posY>
+			<width>260</width>
+			<height>196</height>
+			<texture flipY="true" diffuse="Thumb_Mask.png">PictureCase.png</texture>
+			<animation effect="fade" time="250">WindowClose</animation>
+			<animation effect="fade" time="250">WindowOpen</animation>
+		</control>
+		<control>
+			<type>image</type>
+			<id>0</id>
+			<posX>48</posX>
+			<posY>407</posY>
+			<width>813</width>
+			<height>38</height>
+			<texture>bg_facade_line_nofocus.png</texture>
+			<colordiffuse>77ffffff</colordiffuse>
+			<animation effect="fade" time="250">WindowClose</animation>
+			<animation effect="fade" time="250">WindowOpen</animation>
+		</control>
+		<control>
+			<type>image</type>
+			<id>0</id>
+			<posX>49</posX>
+			<posY>332</posY>
+			<width>274</width>
+			<height>38</height>
+			<texture>bg_button_nofocus.png</texture>
+			<visible>control.isvisible(3)</visible>
+			<animation effect="fade" time="250">WindowClose</animation>
+			<animation effect="fade" time="250">WindowOpen</animation>
+		</control>
+		<control>
+			<description>Biography value</description>
+			<type>textboxscrollup</type>
+			<id>20</id>
+			<posX>337</posX>
+			<posY>107</posY>
+			<width>498</width>
+			<height>313</height>
+			<label>#Actor.Biography</label>
+			<font>font13</font>
+			<seperator>: : :</seperator>
+			<textcolor>6fffffff</textcolor>
+			<animation effect="fade" time="250">WindowClose</animation>
+			<animation effect="fade" time="250">WindowOpen</animation>
+		</control>
+
+		<control>
+			<description>textarea</description>
+			<type>textbox</type>
+			<id>22</id>
+			<posX>1760</posX>
+			<posY>107</posY>
+			<width>498</width>
+			<height>320</height>
+			<onleft>4</onleft>
+			<onright>50</onright>
+			<onup>4</onup>
+			<ondown>4</ondown>
+			<spinPosX>2166</spinPosX>
+			<spinPosY>452</spinPosY>
+			<textcolor>03FFFFFF</textcolor>
+			<label>#Actor.Movies</label>
+			<visible>control.hasfocus(3)</visible>
+			<animation effect="fade" time="250">WindowClose</animation>
+			<animation effect="fade" time="250">WindowOpen</animation>
+		</control>
+
+		<control>
+			<type>group</type>
+			<description>group element</description>
+			<control>
+				<description>composite control consisting of a list control and a thumbnail panel</description>
+				<type>facadeview</type>
+				<id>50</id>
+				<animation effect="slide" tween="circle" easing="out" time="200" start="800,0" reversible="false">WindowOpen</animation>
+				<animation effect="slide" tween="circle" easing="out" time="200" end="800,0" reversible="false">WindowClose</animation>
+      				<visible>!Control.IsVisible(20)</visible>
+				<control>
+					<description>Thumbnail Panel</description>
+					<type>thumbnailpanel</type>
+					<posX>7</posX>
+					<posY>107</posY>
+					<width>925</width>
+					<height>384</height>
+					<onleft>4</onleft>
+					<scrollOffset>0</scrollOffset>
+					<itemWidth>113</itemWidth>
+					<itemHeight>149</itemHeight>
+					<textureWidth>105</textureWidth>
+					<textureHeight>133</textureHeight>
+					<thumbWidth>91</thumbWidth>
+					<thumbHeight>129</thumbHeight>
+					<thumbPosX>12</thumbPosX>
+					<thumbPosY>2</thumbPosY>
+					<itemWidthBig>184</itemWidthBig>
+					<itemHeightBig>223</itemHeightBig>
+					<thumbWidthBig>139</thumbWidthBig>
+					<thumbHeightBig>196</thumbHeightBig>
+					<textureWidthBig>160</textureWidthBig>
+					<textureHeightBig>203</textureHeightBig>
+					<thumbPosXBig>18</thumbPosXBig>
+					<thumbPosYBig>4</thumbPosYBig>
+					<thumbZoom>yes</thumbZoom>
+					<enableFocusZoom>no</enableFocusZoom>
+          				<zoomXPixels>0</zoomXPixels>
+          				<zoomYPixels>0</zoomYPixels>
+					<hideUnfocusTexture>no</hideUnfocusTexture>
+					<renderFocusText>yes</renderFocusText>
+					<renderUnfocusText>yes</renderUnfocusText>
+					<imageFolder>DVDCase.png</imageFolder>
+					<imageFolderFocus>DVDCase.png</imageFolderFocus>
+					<textXOff>1</textXOff>
+					<textYOff>1</textYOff>
+					<spinCanFocus>no</spinCanFocus>
+    					<spinWidth>6</spinWidth>
+    					<spinHeight>6</spinHeight>
+    					<spinPosX>876</spinPosX>
+    					<spinPosY>487</spinPosY>
+    					<spinAlign>Right</spinAlign>
+    					<spinColor>6fffffff</spinColor>
+					<unfocusedAlpha>120</unfocusedAlpha>
+					<!-- <playedColor>ffffffff</playedColor>
+					<playedColor>ff77ccff</playedColor>
+    					<remoteColor>ffFFA075</remoteColor>
+    					<downloadColor>ff80ff80</downloadColor> -->
+					<showFrame>true</showFrame>
+					<frameNoFocus>DVDCase.png</frameNoFocus> 
+					<frameFocus>DVDCase.png</frameFocus> 	
+				</control>
+				<control>
+					<type>listcontrol</type>
+					<description>listcontrol</description>
+					<onleft>4</onleft>
+					<playedColor>ff77ccff</playedColor>
+					<!-- <playedColor>ffffffff</playedColor> -->
+					<textYOff>6</textYOff>
+					<textXOff>-10</textXOff>
+					<posX>346</posX>
+					<posY>105</posY>
+					<width>493</width>
+					<height>377</height>
+					<textYOff>2</textYOff>
+					<textXOff>-10</textXOff>
+					<textXOff2>448</textXOff2>
+					<textYOff2>23</textYOff2>
+					<textXOff3>462</textXOff3>
+					<textYOff3>24</textYOff3>
+					<font2>font11</font2>
+					<font3>font11</font3>
+					<textureHeight>43</textureHeight>
+					<textureFocus>bg_facade_line_focus.png</textureFocus>
+					<textureNoFocus>bg_facade_line_nofocus.png</textureNoFocus>
+					<IconXOff>7</IconXOff>
+					<IconYOff>7</IconYOff>
+					<spinCanFocus>no</spinCanFocus>
+    					<spinWidth>16</spinWidth>
+    					<spinHeight>14</spinHeight>
+    					<spinPosX>822</spinPosX>
+    					<spinPosY>459</spinPosY>
+    					<spinAlign>Right</spinAlign>
+    					<spinColor>6fffffff</spinColor>
+      					<visible>!Control.IsVisible(20)</visible>
+				</control>
+			</control>
+		</control>
+
+	</controls>
+</window>

@@ -1,5 +1,7 @@
 # My Films for MediaPortal 1.39
 
+
+Per-skin MyFilms layouts (MyFilms.xml, MyFilmsActors.xml, MyFilmsActorsInfo.xml, MyFilmsDetail.xml, MyFilmsDialogRating.xml, MyFilmsThumbs.xml) for all 26 selectable MediaPortal 1.39 skins are included; package 6.1.5.0.
 My Films (MyFilms) is a movie catalog plugin for MediaPortal: it manages a movie
 database (Ant Movie Catalog XML / AMCUpdater), shows details, covers, fanart,
 trailers and subtitles, and integrates with Trakt, OnlineVideos and SubCentral.

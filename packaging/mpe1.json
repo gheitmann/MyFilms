@@ -1,0 +1,4642 @@
+{
+  "name": "MyFilms",
+  "id": "c4f1a7d2-5b3e-4a9c-8d6f-2e1b0a9c8d7e",
+  "version": [
+    6,
+    1,
+    5,
+    0
+  ],
+  "author": "Guzzi; 1.39 port by gheitmann",
+  "homepage": "https://github.com/gheitmann/MyFilms",
+  "forum_page": "https://github.com/gheitmann/MyFilms",
+  "description": "My Films movie catalog plugin for MediaPortal 1.39.",
+  "release_date": "2026-12-23T00:00:00",
+  "files": [
+    {
+      "local": "_other/%Language%/MyFilms/strings_cs.xml",
+      "dest": "%Language%\\MyFilms\\strings_cs.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "_other/%Language%/MyFilms/strings_de.xml",
+      "dest": "%Language%\\MyFilms\\strings_de.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "_other/%Language%/MyFilms/strings_en.xml",
+      "dest": "%Language%\\MyFilms\\strings_en.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "_other/%Language%/MyFilms/strings_es.xml",
+      "dest": "%Language%\\MyFilms\\strings_es.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "_other/%Language%/MyFilms/strings_fr.xml",
+      "dest": "%Language%\\MyFilms\\strings_fr.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "_other/%Language%/MyFilms/strings_hu.xml",
+      "dest": "%Language%\\MyFilms\\strings_hu.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "_other/%Language%/MyFilms/strings_it.xml",
+      "dest": "%Language%\\MyFilms\\strings_it.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "_other/%Language%/MyFilms/strings_sk.xml",
+      "dest": "%Language%\\MyFilms\\strings_sk.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "_other/%Plugins%/Windows/GoogleTranslateAPI.dll",
+      "dest": "%Plugins%\\Windows\\GoogleTranslateAPI.dll",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "_other/%Plugins%/Windows/Grabber.dll",
+      "dest": "%Plugins%\\Windows\\Grabber.dll",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "_other/%Plugins%/Windows/Grabber.dll.config",
+      "dest": "%Plugins%\\Windows\\Grabber.dll.config",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "_other/%Plugins%/Windows/MyFilms.dll",
+      "dest": "%Plugins%\\Windows\\MyFilms.dll",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "_other/%Plugins%/Windows/MyFilms.dll.config",
+      "dest": "%Plugins%\\Windows\\MyFilms.dll.config",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "_other/%Plugins%/Windows/RestSharp.dll",
+      "dest": "%Plugins%\\Windows\\RestSharp.dll",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "_other/%Plugins%/Windows/TaskScheduler.dll",
+      "dest": "%Plugins%\\Windows\\TaskScheduler.dll",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/aMPed/MyFilms.xml",
+      "dest": "%Skin%\\aMPed\\MyFilms.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/aMPed/MyFilmsActors.xml",
+      "dest": "%Skin%\\aMPed\\MyFilmsActors.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/aMPed/MyFilmsActorsInfo.xml",
+      "dest": "%Skin%\\aMPed\\MyFilmsActorsInfo.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/aMPed/MyFilmsDetail.xml",
+      "dest": "%Skin%\\aMPed\\MyFilmsDetail.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/aMPed/MyFilmsDialogRating.xml",
+      "dest": "%Skin%\\aMPed\\MyFilmsDialogRating.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/aMPed/MyFilmsThumbs.xml",
+      "dest": "%Skin%\\aMPed\\MyFilmsThumbs.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/aMPed/Media/MyFilms/fanart_overlay_bottom.png",
+      "dest": "%Skin%\\aMPed\\Media\\MyFilms\\fanart_overlay_bottom.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/aMPed/Media/MyFilms/fanart_overlay_overall.png",
+      "dest": "%Skin%\\aMPed\\Media\\MyFilms\\fanart_overlay_overall.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/aMPed/Media/MyFilms/fanart_overlay_top.png",
+      "dest": "%Skin%\\aMPed\\Media\\MyFilms\\fanart_overlay_top.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/aMPed/Media/MyFilms/filmstrip.png",
+      "dest": "%Skin%\\aMPed\\Media\\MyFilms\\filmstrip.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/aMPed/Media/MyFilms/ledoff.png",
+      "dest": "%Skin%\\aMPed\\Media\\MyFilms\\ledoff.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/aMPed/Media/MyFilms/ledon.png",
+      "dest": "%Skin%\\aMPed\\Media\\MyFilms\\ledon.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/aMPed/Media/MyFilms/overlayunwatched.png",
+      "dest": "%Skin%\\aMPed\\Media\\MyFilms\\overlayunwatched.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/aMPed/Media/MyFilms/overlaywatched.png",
+      "dest": "%Skin%\\aMPed\\Media\\MyFilms\\overlaywatched.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/aMPed/Media/MyFilms/overlaywubg.png",
+      "dest": "%Skin%\\aMPed\\Media\\MyFilms\\overlaywubg.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/aMPed/Media/MyFilms/trailer_led_green.png",
+      "dest": "%Skin%\\aMPed\\Media\\MyFilms\\trailer_led_green.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/aMPed/Media/MyFilms/trailer_led_red.png",
+      "dest": "%Skin%\\aMPed\\Media\\MyFilms\\trailer_led_red.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/aMPed/Media/MyFilms/trailer_led_yellow.png",
+      "dest": "%Skin%\\aMPed\\Media\\MyFilms\\trailer_led_yellow.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/aMPed/Media/MyFilms/UserRatingStarOff.png",
+      "dest": "%Skin%\\aMPed\\Media\\MyFilms\\UserRatingStarOff.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/aMPed/Media/MyFilms/UserRatingStarOn.png",
+      "dest": "%Skin%\\aMPed\\Media\\MyFilms\\UserRatingStarOn.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/aMPed/Media/MyFilms/LED-big/LED_big_Black.png",
+      "dest": "%Skin%\\aMPed\\Media\\MyFilms\\LED-big\\LED_big_Black.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/aMPed/Media/MyFilms/LED-big/LED_big_Blue.png",
+      "dest": "%Skin%\\aMPed\\Media\\MyFilms\\LED-big\\LED_big_Blue.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/aMPed/Media/MyFilms/LED-big/LED_big_Green.png",
+      "dest": "%Skin%\\aMPed\\Media\\MyFilms\\LED-big\\LED_big_Green.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/aMPed/Media/MyFilms/LED-big/LED_big_Red.png",
+      "dest": "%Skin%\\aMPed\\Media\\MyFilms\\LED-big\\LED_big_Red.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/aMPed/Media/MyFilms/LED-big/LED_big_Yellow.png",
+      "dest": "%Skin%\\aMPed\\Media\\MyFilms\\LED-big\\LED_big_Yellow.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/aMPed/Media/MyFilms/LED-Fidelity/led_frame_green.png",
+      "dest": "%Skin%\\aMPed\\Media\\MyFilms\\LED-Fidelity\\led_frame_green.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/aMPed/Media/MyFilms/LED-Fidelity/led_frame_red.png",
+      "dest": "%Skin%\\aMPed\\Media\\MyFilms\\LED-Fidelity\\led_frame_red.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/aMPed/Media/MyFilms/LED-Fidelity/led_frame_red_r.png",
+      "dest": "%Skin%\\aMPed\\Media\\MyFilms\\LED-Fidelity\\led_frame_red_r.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/aMPed/Media/MyFilms/LED-Fidelity/led_frame_yellow.png",
+      "dest": "%Skin%\\aMPed\\Media\\MyFilms\\LED-Fidelity\\led_frame_yellow.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/aMPed/Media/MyFilms/lED-small/led_small_blue.png",
+      "dest": "%Skin%\\aMPed\\Media\\MyFilms\\lED-small\\led_small_blue.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/aMPed/Media/MyFilms/lED-small/led_small_green.png",
+      "dest": "%Skin%\\aMPed\\Media\\MyFilms\\lED-small\\led_small_green.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/aMPed/Media/MyFilms/lED-small/led_small_red.png",
+      "dest": "%Skin%\\aMPed\\Media\\MyFilms\\lED-small\\led_small_red.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/aMPed/Media/MyFilms/lED-small/led_small_yellow.png",
+      "dest": "%Skin%\\aMPed\\Media\\MyFilms\\lED-small\\led_small_yellow.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/aMPed/Media/MyFilms/Others/trailer_is_available.png",
+      "dest": "%Skin%\\aMPed\\Media\\MyFilms\\Others\\trailer_is_available.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/aMPed/Media/MyFilms/Others/trailer_is_unavailable.png",
+      "dest": "%Skin%\\aMPed\\Media\\MyFilms\\Others\\trailer_is_unavailable.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Apollo/MyFilms.xml",
+      "dest": "%Skin%\\Apollo\\MyFilms.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Apollo/MyFilmsActors.xml",
+      "dest": "%Skin%\\Apollo\\MyFilmsActors.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Apollo/MyFilmsActorsInfo.xml",
+      "dest": "%Skin%\\Apollo\\MyFilmsActorsInfo.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Apollo/MyFilmsDetail.xml",
+      "dest": "%Skin%\\Apollo\\MyFilmsDetail.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Apollo/MyFilmsDialogRating.xml",
+      "dest": "%Skin%\\Apollo\\MyFilmsDialogRating.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Apollo/MyFilmsThumbs.xml",
+      "dest": "%Skin%\\Apollo\\MyFilmsThumbs.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Apollo/Media/MyFilms/fanart_overlay_bottom.png",
+      "dest": "%Skin%\\Apollo\\Media\\MyFilms\\fanart_overlay_bottom.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Apollo/Media/MyFilms/fanart_overlay_overall.png",
+      "dest": "%Skin%\\Apollo\\Media\\MyFilms\\fanart_overlay_overall.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Apollo/Media/MyFilms/fanart_overlay_top.png",
+      "dest": "%Skin%\\Apollo\\Media\\MyFilms\\fanart_overlay_top.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Apollo/Media/MyFilms/filmstrip.png",
+      "dest": "%Skin%\\Apollo\\Media\\MyFilms\\filmstrip.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Apollo/Media/MyFilms/ledoff.png",
+      "dest": "%Skin%\\Apollo\\Media\\MyFilms\\ledoff.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Apollo/Media/MyFilms/ledon.png",
+      "dest": "%Skin%\\Apollo\\Media\\MyFilms\\ledon.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Apollo/Media/MyFilms/overlayunwatched.png",
+      "dest": "%Skin%\\Apollo\\Media\\MyFilms\\overlayunwatched.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Apollo/Media/MyFilms/overlaywatched.png",
+      "dest": "%Skin%\\Apollo\\Media\\MyFilms\\overlaywatched.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Apollo/Media/MyFilms/overlaywubg.png",
+      "dest": "%Skin%\\Apollo\\Media\\MyFilms\\overlaywubg.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Apollo/Media/MyFilms/trailer_led_green.png",
+      "dest": "%Skin%\\Apollo\\Media\\MyFilms\\trailer_led_green.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Apollo/Media/MyFilms/trailer_led_red.png",
+      "dest": "%Skin%\\Apollo\\Media\\MyFilms\\trailer_led_red.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Apollo/Media/MyFilms/trailer_led_yellow.png",
+      "dest": "%Skin%\\Apollo\\Media\\MyFilms\\trailer_led_yellow.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Apollo/Media/MyFilms/UserRatingStarOff.png",
+      "dest": "%Skin%\\Apollo\\Media\\MyFilms\\UserRatingStarOff.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Apollo/Media/MyFilms/UserRatingStarOn.png",
+      "dest": "%Skin%\\Apollo\\Media\\MyFilms\\UserRatingStarOn.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Apollo/Media/MyFilms/LED-big/LED_big_Black.png",
+      "dest": "%Skin%\\Apollo\\Media\\MyFilms\\LED-big\\LED_big_Black.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Apollo/Media/MyFilms/LED-big/LED_big_Blue.png",
+      "dest": "%Skin%\\Apollo\\Media\\MyFilms\\LED-big\\LED_big_Blue.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Apollo/Media/MyFilms/LED-big/LED_big_Green.png",
+      "dest": "%Skin%\\Apollo\\Media\\MyFilms\\LED-big\\LED_big_Green.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Apollo/Media/MyFilms/LED-big/LED_big_Red.png",
+      "dest": "%Skin%\\Apollo\\Media\\MyFilms\\LED-big\\LED_big_Red.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Apollo/Media/MyFilms/LED-big/LED_big_Yellow.png",
+      "dest": "%Skin%\\Apollo\\Media\\MyFilms\\LED-big\\LED_big_Yellow.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Apollo/Media/MyFilms/LED-Fidelity/led_frame_green.png",
+      "dest": "%Skin%\\Apollo\\Media\\MyFilms\\LED-Fidelity\\led_frame_green.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Apollo/Media/MyFilms/LED-Fidelity/led_frame_red.png",
+      "dest": "%Skin%\\Apollo\\Media\\MyFilms\\LED-Fidelity\\led_frame_red.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Apollo/Media/MyFilms/LED-Fidelity/led_frame_red_r.png",
+      "dest": "%Skin%\\Apollo\\Media\\MyFilms\\LED-Fidelity\\led_frame_red_r.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Apollo/Media/MyFilms/LED-Fidelity/led_frame_yellow.png",
+      "dest": "%Skin%\\Apollo\\Media\\MyFilms\\LED-Fidelity\\led_frame_yellow.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Apollo/Media/MyFilms/lED-small/led_small_blue.png",
+      "dest": "%Skin%\\Apollo\\Media\\MyFilms\\lED-small\\led_small_blue.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Apollo/Media/MyFilms/lED-small/led_small_green.png",
+      "dest": "%Skin%\\Apollo\\Media\\MyFilms\\lED-small\\led_small_green.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Apollo/Media/MyFilms/lED-small/led_small_red.png",
+      "dest": "%Skin%\\Apollo\\Media\\MyFilms\\lED-small\\led_small_red.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Apollo/Media/MyFilms/lED-small/led_small_yellow.png",
+      "dest": "%Skin%\\Apollo\\Media\\MyFilms\\lED-small\\led_small_yellow.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Apollo/Media/MyFilms/Others/trailer_is_available.png",
+      "dest": "%Skin%\\Apollo\\Media\\MyFilms\\Others\\trailer_is_available.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Apollo/Media/MyFilms/Others/trailer_is_unavailable.png",
+      "dest": "%Skin%\\Apollo\\Media\\MyFilms\\Others\\trailer_is_unavailable.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Ares/MyFilms.xml",
+      "dest": "%Skin%\\Ares\\MyFilms.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Ares/MyFilmsActors.xml",
+      "dest": "%Skin%\\Ares\\MyFilmsActors.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Ares/MyFilmsActorsInfo.xml",
+      "dest": "%Skin%\\Ares\\MyFilmsActorsInfo.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Ares/MyFilmsDetail.xml",
+      "dest": "%Skin%\\Ares\\MyFilmsDetail.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Ares/MyFilmsDialogRating.xml",
+      "dest": "%Skin%\\Ares\\MyFilmsDialogRating.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Ares/MyFilmsThumbs.xml",
+      "dest": "%Skin%\\Ares\\MyFilmsThumbs.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Ares/Media/MyFilms/fanart_overlay_bottom.png",
+      "dest": "%Skin%\\Ares\\Media\\MyFilms\\fanart_overlay_bottom.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Ares/Media/MyFilms/fanart_overlay_overall.png",
+      "dest": "%Skin%\\Ares\\Media\\MyFilms\\fanart_overlay_overall.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Ares/Media/MyFilms/fanart_overlay_top.png",
+      "dest": "%Skin%\\Ares\\Media\\MyFilms\\fanart_overlay_top.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Ares/Media/MyFilms/filmstrip.png",
+      "dest": "%Skin%\\Ares\\Media\\MyFilms\\filmstrip.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Ares/Media/MyFilms/ledoff.png",
+      "dest": "%Skin%\\Ares\\Media\\MyFilms\\ledoff.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Ares/Media/MyFilms/ledon.png",
+      "dest": "%Skin%\\Ares\\Media\\MyFilms\\ledon.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Ares/Media/MyFilms/overlayunwatched.png",
+      "dest": "%Skin%\\Ares\\Media\\MyFilms\\overlayunwatched.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Ares/Media/MyFilms/overlaywatched.png",
+      "dest": "%Skin%\\Ares\\Media\\MyFilms\\overlaywatched.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Ares/Media/MyFilms/overlaywubg.png",
+      "dest": "%Skin%\\Ares\\Media\\MyFilms\\overlaywubg.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Ares/Media/MyFilms/trailer_led_green.png",
+      "dest": "%Skin%\\Ares\\Media\\MyFilms\\trailer_led_green.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Ares/Media/MyFilms/trailer_led_red.png",
+      "dest": "%Skin%\\Ares\\Media\\MyFilms\\trailer_led_red.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Ares/Media/MyFilms/trailer_led_yellow.png",
+      "dest": "%Skin%\\Ares\\Media\\MyFilms\\trailer_led_yellow.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Ares/Media/MyFilms/UserRatingStarOff.png",
+      "dest": "%Skin%\\Ares\\Media\\MyFilms\\UserRatingStarOff.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Ares/Media/MyFilms/UserRatingStarOn.png",
+      "dest": "%Skin%\\Ares\\Media\\MyFilms\\UserRatingStarOn.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Ares/Media/MyFilms/LED-big/LED_big_Black.png",
+      "dest": "%Skin%\\Ares\\Media\\MyFilms\\LED-big\\LED_big_Black.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Ares/Media/MyFilms/LED-big/LED_big_Blue.png",
+      "dest": "%Skin%\\Ares\\Media\\MyFilms\\LED-big\\LED_big_Blue.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Ares/Media/MyFilms/LED-big/LED_big_Green.png",
+      "dest": "%Skin%\\Ares\\Media\\MyFilms\\LED-big\\LED_big_Green.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Ares/Media/MyFilms/LED-big/LED_big_Red.png",
+      "dest": "%Skin%\\Ares\\Media\\MyFilms\\LED-big\\LED_big_Red.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Ares/Media/MyFilms/LED-big/LED_big_Yellow.png",
+      "dest": "%Skin%\\Ares\\Media\\MyFilms\\LED-big\\LED_big_Yellow.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Ares/Media/MyFilms/LED-Fidelity/led_frame_green.png",
+      "dest": "%Skin%\\Ares\\Media\\MyFilms\\LED-Fidelity\\led_frame_green.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Ares/Media/MyFilms/LED-Fidelity/led_frame_red.png",
+      "dest": "%Skin%\\Ares\\Media\\MyFilms\\LED-Fidelity\\led_frame_red.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Ares/Media/MyFilms/LED-Fidelity/led_frame_red_r.png",
+      "dest": "%Skin%\\Ares\\Media\\MyFilms\\LED-Fidelity\\led_frame_red_r.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Ares/Media/MyFilms/LED-Fidelity/led_frame_yellow.png",
+      "dest": "%Skin%\\Ares\\Media\\MyFilms\\LED-Fidelity\\led_frame_yellow.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Ares/Media/MyFilms/lED-small/led_small_blue.png",
+      "dest": "%Skin%\\Ares\\Media\\MyFilms\\lED-small\\led_small_blue.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Ares/Media/MyFilms/lED-small/led_small_green.png",
+      "dest": "%Skin%\\Ares\\Media\\MyFilms\\lED-small\\led_small_green.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Ares/Media/MyFilms/lED-small/led_small_red.png",
+      "dest": "%Skin%\\Ares\\Media\\MyFilms\\lED-small\\led_small_red.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Ares/Media/MyFilms/lED-small/led_small_yellow.png",
+      "dest": "%Skin%\\Ares\\Media\\MyFilms\\lED-small\\led_small_yellow.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Ares/Media/MyFilms/Others/trailer_is_available.png",
+      "dest": "%Skin%\\Ares\\Media\\MyFilms\\Others\\trailer_is_available.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Ares/Media/MyFilms/Others/trailer_is_unavailable.png",
+      "dest": "%Skin%\\Ares\\Media\\MyFilms\\Others\\trailer_is_unavailable.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Athena/MyFilms.xml",
+      "dest": "%Skin%\\Athena\\MyFilms.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Athena/MyFilmsActors.xml",
+      "dest": "%Skin%\\Athena\\MyFilmsActors.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Athena/MyFilmsActorsInfo.xml",
+      "dest": "%Skin%\\Athena\\MyFilmsActorsInfo.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Athena/MyFilmsDetail.xml",
+      "dest": "%Skin%\\Athena\\MyFilmsDetail.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Athena/MyFilmsDialogRating.xml",
+      "dest": "%Skin%\\Athena\\MyFilmsDialogRating.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Athena/MyFilmsThumbs.xml",
+      "dest": "%Skin%\\Athena\\MyFilmsThumbs.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Athena/Media/MyFilms/fanart_overlay_bottom.png",
+      "dest": "%Skin%\\Athena\\Media\\MyFilms\\fanart_overlay_bottom.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Athena/Media/MyFilms/fanart_overlay_overall.png",
+      "dest": "%Skin%\\Athena\\Media\\MyFilms\\fanart_overlay_overall.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Athena/Media/MyFilms/fanart_overlay_top.png",
+      "dest": "%Skin%\\Athena\\Media\\MyFilms\\fanart_overlay_top.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Athena/Media/MyFilms/filmstrip.png",
+      "dest": "%Skin%\\Athena\\Media\\MyFilms\\filmstrip.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Athena/Media/MyFilms/ledoff.png",
+      "dest": "%Skin%\\Athena\\Media\\MyFilms\\ledoff.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Athena/Media/MyFilms/ledon.png",
+      "dest": "%Skin%\\Athena\\Media\\MyFilms\\ledon.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Athena/Media/MyFilms/overlayunwatched.png",
+      "dest": "%Skin%\\Athena\\Media\\MyFilms\\overlayunwatched.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Athena/Media/MyFilms/overlaywatched.png",
+      "dest": "%Skin%\\Athena\\Media\\MyFilms\\overlaywatched.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Athena/Media/MyFilms/overlaywubg.png",
+      "dest": "%Skin%\\Athena\\Media\\MyFilms\\overlaywubg.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Athena/Media/MyFilms/trailer_led_green.png",
+      "dest": "%Skin%\\Athena\\Media\\MyFilms\\trailer_led_green.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Athena/Media/MyFilms/trailer_led_red.png",
+      "dest": "%Skin%\\Athena\\Media\\MyFilms\\trailer_led_red.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Athena/Media/MyFilms/trailer_led_yellow.png",
+      "dest": "%Skin%\\Athena\\Media\\MyFilms\\trailer_led_yellow.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Athena/Media/MyFilms/UserRatingStarOff.png",
+      "dest": "%Skin%\\Athena\\Media\\MyFilms\\UserRatingStarOff.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Athena/Media/MyFilms/UserRatingStarOn.png",
+      "dest": "%Skin%\\Athena\\Media\\MyFilms\\UserRatingStarOn.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Athena/Media/MyFilms/LED-big/LED_big_Black.png",
+      "dest": "%Skin%\\Athena\\Media\\MyFilms\\LED-big\\LED_big_Black.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Athena/Media/MyFilms/LED-big/LED_big_Blue.png",
+      "dest": "%Skin%\\Athena\\Media\\MyFilms\\LED-big\\LED_big_Blue.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Athena/Media/MyFilms/LED-big/LED_big_Green.png",
+      "dest": "%Skin%\\Athena\\Media\\MyFilms\\LED-big\\LED_big_Green.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Athena/Media/MyFilms/LED-big/LED_big_Red.png",
+      "dest": "%Skin%\\Athena\\Media\\MyFilms\\LED-big\\LED_big_Red.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Athena/Media/MyFilms/LED-big/LED_big_Yellow.png",
+      "dest": "%Skin%\\Athena\\Media\\MyFilms\\LED-big\\LED_big_Yellow.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Athena/Media/MyFilms/LED-Fidelity/led_frame_green.png",
+      "dest": "%Skin%\\Athena\\Media\\MyFilms\\LED-Fidelity\\led_frame_green.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Athena/Media/MyFilms/LED-Fidelity/led_frame_red.png",
+      "dest": "%Skin%\\Athena\\Media\\MyFilms\\LED-Fidelity\\led_frame_red.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Athena/Media/MyFilms/LED-Fidelity/led_frame_red_r.png",
+      "dest": "%Skin%\\Athena\\Media\\MyFilms\\LED-Fidelity\\led_frame_red_r.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Athena/Media/MyFilms/LED-Fidelity/led_frame_yellow.png",
+      "dest": "%Skin%\\Athena\\Media\\MyFilms\\LED-Fidelity\\led_frame_yellow.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Athena/Media/MyFilms/lED-small/led_small_blue.png",
+      "dest": "%Skin%\\Athena\\Media\\MyFilms\\lED-small\\led_small_blue.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Athena/Media/MyFilms/lED-small/led_small_green.png",
+      "dest": "%Skin%\\Athena\\Media\\MyFilms\\lED-small\\led_small_green.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Athena/Media/MyFilms/lED-small/led_small_red.png",
+      "dest": "%Skin%\\Athena\\Media\\MyFilms\\lED-small\\led_small_red.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Athena/Media/MyFilms/lED-small/led_small_yellow.png",
+      "dest": "%Skin%\\Athena\\Media\\MyFilms\\lED-small\\led_small_yellow.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Athena/Media/MyFilms/Others/trailer_is_available.png",
+      "dest": "%Skin%\\Athena\\Media\\MyFilms\\Others\\trailer_is_available.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Athena/Media/MyFilms/Others/trailer_is_unavailable.png",
+      "dest": "%Skin%\\Athena\\Media\\MyFilms\\Others\\trailer_is_unavailable.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Avallanche/MyFilms.xml",
+      "dest": "%Skin%\\Avallanche\\MyFilms.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Avallanche/MyFilmsActors.xml",
+      "dest": "%Skin%\\Avallanche\\MyFilmsActors.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Avallanche/MyFilmsActorsInfo.xml",
+      "dest": "%Skin%\\Avallanche\\MyFilmsActorsInfo.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Avallanche/MyFilmsDetail.xml",
+      "dest": "%Skin%\\Avallanche\\MyFilmsDetail.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Avallanche/MyFilmsDialogRating.xml",
+      "dest": "%Skin%\\Avallanche\\MyFilmsDialogRating.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Avallanche/MyFilmsThumbs.xml",
+      "dest": "%Skin%\\Avallanche\\MyFilmsThumbs.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Avallanche/Media/MyFilms/fanart_overlay_bottom.png",
+      "dest": "%Skin%\\Avallanche\\Media\\MyFilms\\fanart_overlay_bottom.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Avallanche/Media/MyFilms/fanart_overlay_overall.png",
+      "dest": "%Skin%\\Avallanche\\Media\\MyFilms\\fanart_overlay_overall.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Avallanche/Media/MyFilms/fanart_overlay_top.png",
+      "dest": "%Skin%\\Avallanche\\Media\\MyFilms\\fanart_overlay_top.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Avallanche/Media/MyFilms/filmstrip.png",
+      "dest": "%Skin%\\Avallanche\\Media\\MyFilms\\filmstrip.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Avallanche/Media/MyFilms/ledoff.png",
+      "dest": "%Skin%\\Avallanche\\Media\\MyFilms\\ledoff.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Avallanche/Media/MyFilms/ledon.png",
+      "dest": "%Skin%\\Avallanche\\Media\\MyFilms\\ledon.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Avallanche/Media/MyFilms/overlayunwatched.png",
+      "dest": "%Skin%\\Avallanche\\Media\\MyFilms\\overlayunwatched.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Avallanche/Media/MyFilms/overlaywatched.png",
+      "dest": "%Skin%\\Avallanche\\Media\\MyFilms\\overlaywatched.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Avallanche/Media/MyFilms/overlaywubg.png",
+      "dest": "%Skin%\\Avallanche\\Media\\MyFilms\\overlaywubg.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Avallanche/Media/MyFilms/trailer_led_green.png",
+      "dest": "%Skin%\\Avallanche\\Media\\MyFilms\\trailer_led_green.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Avallanche/Media/MyFilms/trailer_led_red.png",
+      "dest": "%Skin%\\Avallanche\\Media\\MyFilms\\trailer_led_red.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Avallanche/Media/MyFilms/trailer_led_yellow.png",
+      "dest": "%Skin%\\Avallanche\\Media\\MyFilms\\trailer_led_yellow.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Avallanche/Media/MyFilms/UserRatingStarOff.png",
+      "dest": "%Skin%\\Avallanche\\Media\\MyFilms\\UserRatingStarOff.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Avallanche/Media/MyFilms/UserRatingStarOn.png",
+      "dest": "%Skin%\\Avallanche\\Media\\MyFilms\\UserRatingStarOn.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Avallanche/Media/MyFilms/LED-big/LED_big_Black.png",
+      "dest": "%Skin%\\Avallanche\\Media\\MyFilms\\LED-big\\LED_big_Black.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Avallanche/Media/MyFilms/LED-big/LED_big_Blue.png",
+      "dest": "%Skin%\\Avallanche\\Media\\MyFilms\\LED-big\\LED_big_Blue.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Avallanche/Media/MyFilms/LED-big/LED_big_Green.png",
+      "dest": "%Skin%\\Avallanche\\Media\\MyFilms\\LED-big\\LED_big_Green.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Avallanche/Media/MyFilms/LED-big/LED_big_Red.png",
+      "dest": "%Skin%\\Avallanche\\Media\\MyFilms\\LED-big\\LED_big_Red.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Avallanche/Media/MyFilms/LED-big/LED_big_Yellow.png",
+      "dest": "%Skin%\\Avallanche\\Media\\MyFilms\\LED-big\\LED_big_Yellow.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Avallanche/Media/MyFilms/LED-Fidelity/led_frame_green.png",
+      "dest": "%Skin%\\Avallanche\\Media\\MyFilms\\LED-Fidelity\\led_frame_green.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Avallanche/Media/MyFilms/LED-Fidelity/led_frame_red.png",
+      "dest": "%Skin%\\Avallanche\\Media\\MyFilms\\LED-Fidelity\\led_frame_red.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Avallanche/Media/MyFilms/LED-Fidelity/led_frame_red_r.png",
+      "dest": "%Skin%\\Avallanche\\Media\\MyFilms\\LED-Fidelity\\led_frame_red_r.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Avallanche/Media/MyFilms/LED-Fidelity/led_frame_yellow.png",
+      "dest": "%Skin%\\Avallanche\\Media\\MyFilms\\LED-Fidelity\\led_frame_yellow.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Avallanche/Media/MyFilms/lED-small/led_small_blue.png",
+      "dest": "%Skin%\\Avallanche\\Media\\MyFilms\\lED-small\\led_small_blue.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Avallanche/Media/MyFilms/lED-small/led_small_green.png",
+      "dest": "%Skin%\\Avallanche\\Media\\MyFilms\\lED-small\\led_small_green.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Avallanche/Media/MyFilms/lED-small/led_small_red.png",
+      "dest": "%Skin%\\Avallanche\\Media\\MyFilms\\lED-small\\led_small_red.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Avallanche/Media/MyFilms/lED-small/led_small_yellow.png",
+      "dest": "%Skin%\\Avallanche\\Media\\MyFilms\\lED-small\\led_small_yellow.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Avallanche/Media/MyFilms/Others/trailer_is_available.png",
+      "dest": "%Skin%\\Avallanche\\Media\\MyFilms\\Others\\trailer_is_available.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Avallanche/Media/MyFilms/Others/trailer_is_unavailable.png",
+      "dest": "%Skin%\\Avallanche\\Media\\MyFilms\\Others\\trailer_is_unavailable.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Avalon/MyFilms.xml",
+      "dest": "%Skin%\\Avalon\\MyFilms.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Avalon/MyFilmsActors.xml",
+      "dest": "%Skin%\\Avalon\\MyFilmsActors.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Avalon/MyFilmsActorsInfo.xml",
+      "dest": "%Skin%\\Avalon\\MyFilmsActorsInfo.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Avalon/MyFilmsDetail.xml",
+      "dest": "%Skin%\\Avalon\\MyFilmsDetail.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Avalon/MyFilmsDialogRating.xml",
+      "dest": "%Skin%\\Avalon\\MyFilmsDialogRating.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Avalon/MyFilmsThumbs.xml",
+      "dest": "%Skin%\\Avalon\\MyFilmsThumbs.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Avalon/Media/MyFilms/fanart_overlay_bottom.png",
+      "dest": "%Skin%\\Avalon\\Media\\MyFilms\\fanart_overlay_bottom.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Avalon/Media/MyFilms/fanart_overlay_overall.png",
+      "dest": "%Skin%\\Avalon\\Media\\MyFilms\\fanart_overlay_overall.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Avalon/Media/MyFilms/fanart_overlay_top.png",
+      "dest": "%Skin%\\Avalon\\Media\\MyFilms\\fanart_overlay_top.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Avalon/Media/MyFilms/filmstrip.png",
+      "dest": "%Skin%\\Avalon\\Media\\MyFilms\\filmstrip.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Avalon/Media/MyFilms/ledoff.png",
+      "dest": "%Skin%\\Avalon\\Media\\MyFilms\\ledoff.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Avalon/Media/MyFilms/ledon.png",
+      "dest": "%Skin%\\Avalon\\Media\\MyFilms\\ledon.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Avalon/Media/MyFilms/overlayunwatched.png",
+      "dest": "%Skin%\\Avalon\\Media\\MyFilms\\overlayunwatched.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Avalon/Media/MyFilms/overlaywatched.png",
+      "dest": "%Skin%\\Avalon\\Media\\MyFilms\\overlaywatched.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Avalon/Media/MyFilms/overlaywubg.png",
+      "dest": "%Skin%\\Avalon\\Media\\MyFilms\\overlaywubg.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Avalon/Media/MyFilms/trailer_led_green.png",
+      "dest": "%Skin%\\Avalon\\Media\\MyFilms\\trailer_led_green.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Avalon/Media/MyFilms/trailer_led_red.png",
+      "dest": "%Skin%\\Avalon\\Media\\MyFilms\\trailer_led_red.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Avalon/Media/MyFilms/trailer_led_yellow.png",
+      "dest": "%Skin%\\Avalon\\Media\\MyFilms\\trailer_led_yellow.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Avalon/Media/MyFilms/UserRatingStarOff.png",
+      "dest": "%Skin%\\Avalon\\Media\\MyFilms\\UserRatingStarOff.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Avalon/Media/MyFilms/UserRatingStarOn.png",
+      "dest": "%Skin%\\Avalon\\Media\\MyFilms\\UserRatingStarOn.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Avalon/Media/MyFilms/LED-big/LED_big_Black.png",
+      "dest": "%Skin%\\Avalon\\Media\\MyFilms\\LED-big\\LED_big_Black.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Avalon/Media/MyFilms/LED-big/LED_big_Blue.png",
+      "dest": "%Skin%\\Avalon\\Media\\MyFilms\\LED-big\\LED_big_Blue.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Avalon/Media/MyFilms/LED-big/LED_big_Green.png",
+      "dest": "%Skin%\\Avalon\\Media\\MyFilms\\LED-big\\LED_big_Green.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Avalon/Media/MyFilms/LED-big/LED_big_Red.png",
+      "dest": "%Skin%\\Avalon\\Media\\MyFilms\\LED-big\\LED_big_Red.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Avalon/Media/MyFilms/LED-big/LED_big_Yellow.png",
+      "dest": "%Skin%\\Avalon\\Media\\MyFilms\\LED-big\\LED_big_Yellow.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Avalon/Media/MyFilms/LED-Fidelity/led_frame_green.png",
+      "dest": "%Skin%\\Avalon\\Media\\MyFilms\\LED-Fidelity\\led_frame_green.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Avalon/Media/MyFilms/LED-Fidelity/led_frame_red.png",
+      "dest": "%Skin%\\Avalon\\Media\\MyFilms\\LED-Fidelity\\led_frame_red.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Avalon/Media/MyFilms/LED-Fidelity/led_frame_red_r.png",
+      "dest": "%Skin%\\Avalon\\Media\\MyFilms\\LED-Fidelity\\led_frame_red_r.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Avalon/Media/MyFilms/LED-Fidelity/led_frame_yellow.png",
+      "dest": "%Skin%\\Avalon\\Media\\MyFilms\\LED-Fidelity\\led_frame_yellow.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Avalon/Media/MyFilms/lED-small/led_small_blue.png",
+      "dest": "%Skin%\\Avalon\\Media\\MyFilms\\lED-small\\led_small_blue.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Avalon/Media/MyFilms/lED-small/led_small_green.png",
+      "dest": "%Skin%\\Avalon\\Media\\MyFilms\\lED-small\\led_small_green.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Avalon/Media/MyFilms/lED-small/led_small_red.png",
+      "dest": "%Skin%\\Avalon\\Media\\MyFilms\\lED-small\\led_small_red.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Avalon/Media/MyFilms/lED-small/led_small_yellow.png",
+      "dest": "%Skin%\\Avalon\\Media\\MyFilms\\lED-small\\led_small_yellow.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Avalon/Media/MyFilms/Others/trailer_is_available.png",
+      "dest": "%Skin%\\Avalon\\Media\\MyFilms\\Others\\trailer_is_available.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Avalon/Media/MyFilms/Others/trailer_is_unavailable.png",
+      "dest": "%Skin%\\Avalon\\Media\\MyFilms\\Others\\trailer_is_unavailable.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Backdrop/MyFilms.xml",
+      "dest": "%Skin%\\Backdrop\\MyFilms.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Backdrop/MyFilmsActors.xml",
+      "dest": "%Skin%\\Backdrop\\MyFilmsActors.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Backdrop/MyFilmsActorsInfo.xml",
+      "dest": "%Skin%\\Backdrop\\MyFilmsActorsInfo.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Backdrop/MyFilmsDetail.xml",
+      "dest": "%Skin%\\Backdrop\\MyFilmsDetail.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Backdrop/MyFilmsDialogRating.xml",
+      "dest": "%Skin%\\Backdrop\\MyFilmsDialogRating.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Backdrop/MyFilmsThumbs.xml",
+      "dest": "%Skin%\\Backdrop\\MyFilmsThumbs.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Backdrop/Media/MyFilms/fanart_overlay_bottom.png",
+      "dest": "%Skin%\\Backdrop\\Media\\MyFilms\\fanart_overlay_bottom.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Backdrop/Media/MyFilms/fanart_overlay_overall.png",
+      "dest": "%Skin%\\Backdrop\\Media\\MyFilms\\fanart_overlay_overall.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Backdrop/Media/MyFilms/fanart_overlay_top.png",
+      "dest": "%Skin%\\Backdrop\\Media\\MyFilms\\fanart_overlay_top.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Backdrop/Media/MyFilms/filmstrip.png",
+      "dest": "%Skin%\\Backdrop\\Media\\MyFilms\\filmstrip.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Backdrop/Media/MyFilms/ledoff.png",
+      "dest": "%Skin%\\Backdrop\\Media\\MyFilms\\ledoff.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Backdrop/Media/MyFilms/ledon.png",
+      "dest": "%Skin%\\Backdrop\\Media\\MyFilms\\ledon.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Backdrop/Media/MyFilms/overlayunwatched.png",
+      "dest": "%Skin%\\Backdrop\\Media\\MyFilms\\overlayunwatched.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Backdrop/Media/MyFilms/overlaywatched.png",
+      "dest": "%Skin%\\Backdrop\\Media\\MyFilms\\overlaywatched.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Backdrop/Media/MyFilms/overlaywubg.png",
+      "dest": "%Skin%\\Backdrop\\Media\\MyFilms\\overlaywubg.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Backdrop/Media/MyFilms/trailer_led_green.png",
+      "dest": "%Skin%\\Backdrop\\Media\\MyFilms\\trailer_led_green.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Backdrop/Media/MyFilms/trailer_led_red.png",
+      "dest": "%Skin%\\Backdrop\\Media\\MyFilms\\trailer_led_red.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Backdrop/Media/MyFilms/trailer_led_yellow.png",
+      "dest": "%Skin%\\Backdrop\\Media\\MyFilms\\trailer_led_yellow.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Backdrop/Media/MyFilms/UserRatingStarOff.png",
+      "dest": "%Skin%\\Backdrop\\Media\\MyFilms\\UserRatingStarOff.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Backdrop/Media/MyFilms/UserRatingStarOn.png",
+      "dest": "%Skin%\\Backdrop\\Media\\MyFilms\\UserRatingStarOn.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Backdrop/Media/MyFilms/LED-big/LED_big_Black.png",
+      "dest": "%Skin%\\Backdrop\\Media\\MyFilms\\LED-big\\LED_big_Black.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Backdrop/Media/MyFilms/LED-big/LED_big_Blue.png",
+      "dest": "%Skin%\\Backdrop\\Media\\MyFilms\\LED-big\\LED_big_Blue.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Backdrop/Media/MyFilms/LED-big/LED_big_Green.png",
+      "dest": "%Skin%\\Backdrop\\Media\\MyFilms\\LED-big\\LED_big_Green.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Backdrop/Media/MyFilms/LED-big/LED_big_Red.png",
+      "dest": "%Skin%\\Backdrop\\Media\\MyFilms\\LED-big\\LED_big_Red.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Backdrop/Media/MyFilms/LED-big/LED_big_Yellow.png",
+      "dest": "%Skin%\\Backdrop\\Media\\MyFilms\\LED-big\\LED_big_Yellow.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Backdrop/Media/MyFilms/LED-Fidelity/led_frame_green.png",
+      "dest": "%Skin%\\Backdrop\\Media\\MyFilms\\LED-Fidelity\\led_frame_green.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Backdrop/Media/MyFilms/LED-Fidelity/led_frame_red.png",
+      "dest": "%Skin%\\Backdrop\\Media\\MyFilms\\LED-Fidelity\\led_frame_red.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Backdrop/Media/MyFilms/LED-Fidelity/led_frame_red_r.png",
+      "dest": "%Skin%\\Backdrop\\Media\\MyFilms\\LED-Fidelity\\led_frame_red_r.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Backdrop/Media/MyFilms/LED-Fidelity/led_frame_yellow.png",
+      "dest": "%Skin%\\Backdrop\\Media\\MyFilms\\LED-Fidelity\\led_frame_yellow.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Backdrop/Media/MyFilms/lED-small/led_small_blue.png",
+      "dest": "%Skin%\\Backdrop\\Media\\MyFilms\\lED-small\\led_small_blue.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Backdrop/Media/MyFilms/lED-small/led_small_green.png",
+      "dest": "%Skin%\\Backdrop\\Media\\MyFilms\\lED-small\\led_small_green.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Backdrop/Media/MyFilms/lED-small/led_small_red.png",
+      "dest": "%Skin%\\Backdrop\\Media\\MyFilms\\lED-small\\led_small_red.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Backdrop/Media/MyFilms/lED-small/led_small_yellow.png",
+      "dest": "%Skin%\\Backdrop\\Media\\MyFilms\\lED-small\\led_small_yellow.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Backdrop/Media/MyFilms/Others/trailer_is_available.png",
+      "dest": "%Skin%\\Backdrop\\Media\\MyFilms\\Others\\trailer_is_available.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Backdrop/Media/MyFilms/Others/trailer_is_unavailable.png",
+      "dest": "%Skin%\\Backdrop\\Media\\MyFilms\\Others\\trailer_is_unavailable.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Black & White 1080/MyFilms.xml",
+      "dest": "%Skin%\\Black & White 1080\\MyFilms.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Black & White 1080/MyFilmsActors.xml",
+      "dest": "%Skin%\\Black & White 1080\\MyFilmsActors.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Black & White 1080/MyFilmsActorsInfo.xml",
+      "dest": "%Skin%\\Black & White 1080\\MyFilmsActorsInfo.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Black & White 1080/MyFilmsDetail.xml",
+      "dest": "%Skin%\\Black & White 1080\\MyFilmsDetail.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Black & White 1080/MyFilmsDialogRating.xml",
+      "dest": "%Skin%\\Black & White 1080\\MyFilmsDialogRating.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Black & White 1080/MyFilmsThumbs.xml",
+      "dest": "%Skin%\\Black & White 1080\\MyFilmsThumbs.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Black & White 1080/Media/MyFilms/fanart_overlay_bottom.png",
+      "dest": "%Skin%\\Black & White 1080\\Media\\MyFilms\\fanart_overlay_bottom.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Black & White 1080/Media/MyFilms/fanart_overlay_overall.png",
+      "dest": "%Skin%\\Black & White 1080\\Media\\MyFilms\\fanart_overlay_overall.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Black & White 1080/Media/MyFilms/fanart_overlay_top.png",
+      "dest": "%Skin%\\Black & White 1080\\Media\\MyFilms\\fanart_overlay_top.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Black & White 1080/Media/MyFilms/filmstrip.png",
+      "dest": "%Skin%\\Black & White 1080\\Media\\MyFilms\\filmstrip.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Black & White 1080/Media/MyFilms/ledoff.png",
+      "dest": "%Skin%\\Black & White 1080\\Media\\MyFilms\\ledoff.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Black & White 1080/Media/MyFilms/ledon.png",
+      "dest": "%Skin%\\Black & White 1080\\Media\\MyFilms\\ledon.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Black & White 1080/Media/MyFilms/overlayunwatched.png",
+      "dest": "%Skin%\\Black & White 1080\\Media\\MyFilms\\overlayunwatched.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Black & White 1080/Media/MyFilms/overlaywatched.png",
+      "dest": "%Skin%\\Black & White 1080\\Media\\MyFilms\\overlaywatched.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Black & White 1080/Media/MyFilms/overlaywubg.png",
+      "dest": "%Skin%\\Black & White 1080\\Media\\MyFilms\\overlaywubg.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Black & White 1080/Media/MyFilms/trailer_led_green.png",
+      "dest": "%Skin%\\Black & White 1080\\Media\\MyFilms\\trailer_led_green.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Black & White 1080/Media/MyFilms/trailer_led_red.png",
+      "dest": "%Skin%\\Black & White 1080\\Media\\MyFilms\\trailer_led_red.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Black & White 1080/Media/MyFilms/trailer_led_yellow.png",
+      "dest": "%Skin%\\Black & White 1080\\Media\\MyFilms\\trailer_led_yellow.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Black & White 1080/Media/MyFilms/UserRatingStarOff.png",
+      "dest": "%Skin%\\Black & White 1080\\Media\\MyFilms\\UserRatingStarOff.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Black & White 1080/Media/MyFilms/UserRatingStarOn.png",
+      "dest": "%Skin%\\Black & White 1080\\Media\\MyFilms\\UserRatingStarOn.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Black & White 1080/Media/MyFilms/LED-big/LED_big_Black.png",
+      "dest": "%Skin%\\Black & White 1080\\Media\\MyFilms\\LED-big\\LED_big_Black.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Black & White 1080/Media/MyFilms/LED-big/LED_big_Blue.png",
+      "dest": "%Skin%\\Black & White 1080\\Media\\MyFilms\\LED-big\\LED_big_Blue.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Black & White 1080/Media/MyFilms/LED-big/LED_big_Green.png",
+      "dest": "%Skin%\\Black & White 1080\\Media\\MyFilms\\LED-big\\LED_big_Green.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Black & White 1080/Media/MyFilms/LED-big/LED_big_Red.png",
+      "dest": "%Skin%\\Black & White 1080\\Media\\MyFilms\\LED-big\\LED_big_Red.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Black & White 1080/Media/MyFilms/LED-big/LED_big_Yellow.png",
+      "dest": "%Skin%\\Black & White 1080\\Media\\MyFilms\\LED-big\\LED_big_Yellow.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Black & White 1080/Media/MyFilms/LED-Fidelity/led_frame_green.png",
+      "dest": "%Skin%\\Black & White 1080\\Media\\MyFilms\\LED-Fidelity\\led_frame_green.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Black & White 1080/Media/MyFilms/LED-Fidelity/led_frame_red.png",
+      "dest": "%Skin%\\Black & White 1080\\Media\\MyFilms\\LED-Fidelity\\led_frame_red.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Black & White 1080/Media/MyFilms/LED-Fidelity/led_frame_red_r.png",
+      "dest": "%Skin%\\Black & White 1080\\Media\\MyFilms\\LED-Fidelity\\led_frame_red_r.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Black & White 1080/Media/MyFilms/LED-Fidelity/led_frame_yellow.png",
+      "dest": "%Skin%\\Black & White 1080\\Media\\MyFilms\\LED-Fidelity\\led_frame_yellow.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Black & White 1080/Media/MyFilms/lED-small/led_small_blue.png",
+      "dest": "%Skin%\\Black & White 1080\\Media\\MyFilms\\lED-small\\led_small_blue.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Black & White 1080/Media/MyFilms/lED-small/led_small_green.png",
+      "dest": "%Skin%\\Black & White 1080\\Media\\MyFilms\\lED-small\\led_small_green.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Black & White 1080/Media/MyFilms/lED-small/led_small_red.png",
+      "dest": "%Skin%\\Black & White 1080\\Media\\MyFilms\\lED-small\\led_small_red.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Black & White 1080/Media/MyFilms/lED-small/led_small_yellow.png",
+      "dest": "%Skin%\\Black & White 1080\\Media\\MyFilms\\lED-small\\led_small_yellow.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Black & White 1080/Media/MyFilms/Others/trailer_is_available.png",
+      "dest": "%Skin%\\Black & White 1080\\Media\\MyFilms\\Others\\trailer_is_available.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Black & White 1080/Media/MyFilms/Others/trailer_is_unavailable.png",
+      "dest": "%Skin%\\Black & White 1080\\Media\\MyFilms\\Others\\trailer_is_unavailable.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Black Glass/MyFilms.xml",
+      "dest": "%Skin%\\Black Glass\\MyFilms.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Black Glass/MyFilmsActors.xml",
+      "dest": "%Skin%\\Black Glass\\MyFilmsActors.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Black Glass/MyFilmsActorsInfo.xml",
+      "dest": "%Skin%\\Black Glass\\MyFilmsActorsInfo.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Black Glass/MyFilmsDetail.xml",
+      "dest": "%Skin%\\Black Glass\\MyFilmsDetail.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Black Glass/MyFilmsDialogRating.xml",
+      "dest": "%Skin%\\Black Glass\\MyFilmsDialogRating.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Black Glass/MyFilmsThumbs.xml",
+      "dest": "%Skin%\\Black Glass\\MyFilmsThumbs.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Black Glass/Media/MyFilms/fanart_overlay_bottom.png",
+      "dest": "%Skin%\\Black Glass\\Media\\MyFilms\\fanart_overlay_bottom.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Black Glass/Media/MyFilms/fanart_overlay_overall.png",
+      "dest": "%Skin%\\Black Glass\\Media\\MyFilms\\fanart_overlay_overall.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Black Glass/Media/MyFilms/fanart_overlay_top.png",
+      "dest": "%Skin%\\Black Glass\\Media\\MyFilms\\fanart_overlay_top.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Black Glass/Media/MyFilms/filmstrip.png",
+      "dest": "%Skin%\\Black Glass\\Media\\MyFilms\\filmstrip.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Black Glass/Media/MyFilms/ledoff.png",
+      "dest": "%Skin%\\Black Glass\\Media\\MyFilms\\ledoff.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Black Glass/Media/MyFilms/ledon.png",
+      "dest": "%Skin%\\Black Glass\\Media\\MyFilms\\ledon.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Black Glass/Media/MyFilms/overlayunwatched.png",
+      "dest": "%Skin%\\Black Glass\\Media\\MyFilms\\overlayunwatched.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Black Glass/Media/MyFilms/overlaywatched.png",
+      "dest": "%Skin%\\Black Glass\\Media\\MyFilms\\overlaywatched.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Black Glass/Media/MyFilms/overlaywubg.png",
+      "dest": "%Skin%\\Black Glass\\Media\\MyFilms\\overlaywubg.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Black Glass/Media/MyFilms/trailer_led_green.png",
+      "dest": "%Skin%\\Black Glass\\Media\\MyFilms\\trailer_led_green.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Black Glass/Media/MyFilms/trailer_led_red.png",
+      "dest": "%Skin%\\Black Glass\\Media\\MyFilms\\trailer_led_red.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Black Glass/Media/MyFilms/trailer_led_yellow.png",
+      "dest": "%Skin%\\Black Glass\\Media\\MyFilms\\trailer_led_yellow.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Black Glass/Media/MyFilms/UserRatingStarOff.png",
+      "dest": "%Skin%\\Black Glass\\Media\\MyFilms\\UserRatingStarOff.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Black Glass/Media/MyFilms/UserRatingStarOn.png",
+      "dest": "%Skin%\\Black Glass\\Media\\MyFilms\\UserRatingStarOn.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Black Glass/Media/MyFilms/LED-big/LED_big_Black.png",
+      "dest": "%Skin%\\Black Glass\\Media\\MyFilms\\LED-big\\LED_big_Black.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Black Glass/Media/MyFilms/LED-big/LED_big_Blue.png",
+      "dest": "%Skin%\\Black Glass\\Media\\MyFilms\\LED-big\\LED_big_Blue.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Black Glass/Media/MyFilms/LED-big/LED_big_Green.png",
+      "dest": "%Skin%\\Black Glass\\Media\\MyFilms\\LED-big\\LED_big_Green.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Black Glass/Media/MyFilms/LED-big/LED_big_Red.png",
+      "dest": "%Skin%\\Black Glass\\Media\\MyFilms\\LED-big\\LED_big_Red.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Black Glass/Media/MyFilms/LED-big/LED_big_Yellow.png",
+      "dest": "%Skin%\\Black Glass\\Media\\MyFilms\\LED-big\\LED_big_Yellow.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Black Glass/Media/MyFilms/LED-Fidelity/led_frame_green.png",
+      "dest": "%Skin%\\Black Glass\\Media\\MyFilms\\LED-Fidelity\\led_frame_green.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Black Glass/Media/MyFilms/LED-Fidelity/led_frame_red.png",
+      "dest": "%Skin%\\Black Glass\\Media\\MyFilms\\LED-Fidelity\\led_frame_red.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Black Glass/Media/MyFilms/LED-Fidelity/led_frame_red_r.png",
+      "dest": "%Skin%\\Black Glass\\Media\\MyFilms\\LED-Fidelity\\led_frame_red_r.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Black Glass/Media/MyFilms/LED-Fidelity/led_frame_yellow.png",
+      "dest": "%Skin%\\Black Glass\\Media\\MyFilms\\LED-Fidelity\\led_frame_yellow.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Black Glass/Media/MyFilms/lED-small/led_small_blue.png",
+      "dest": "%Skin%\\Black Glass\\Media\\MyFilms\\lED-small\\led_small_blue.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Black Glass/Media/MyFilms/lED-small/led_small_green.png",
+      "dest": "%Skin%\\Black Glass\\Media\\MyFilms\\lED-small\\led_small_green.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Black Glass/Media/MyFilms/lED-small/led_small_red.png",
+      "dest": "%Skin%\\Black Glass\\Media\\MyFilms\\lED-small\\led_small_red.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Black Glass/Media/MyFilms/lED-small/led_small_yellow.png",
+      "dest": "%Skin%\\Black Glass\\Media\\MyFilms\\lED-small\\led_small_yellow.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Black Glass/Media/MyFilms/Others/trailer_is_available.png",
+      "dest": "%Skin%\\Black Glass\\Media\\MyFilms\\Others\\trailer_is_available.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Black Glass/Media/MyFilms/Others/trailer_is_unavailable.png",
+      "dest": "%Skin%\\Black Glass\\Media\\MyFilms\\Others\\trailer_is_unavailable.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/CLR/MyFilms.xml",
+      "dest": "%Skin%\\CLR\\MyFilms.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/CLR/MyFilmsActors.xml",
+      "dest": "%Skin%\\CLR\\MyFilmsActors.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/CLR/MyFilmsActorsInfo.xml",
+      "dest": "%Skin%\\CLR\\MyFilmsActorsInfo.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/CLR/MyFilmsDetail.xml",
+      "dest": "%Skin%\\CLR\\MyFilmsDetail.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/CLR/MyFilmsDialogRating.xml",
+      "dest": "%Skin%\\CLR\\MyFilmsDialogRating.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/CLR/MyFilmsThumbs.xml",
+      "dest": "%Skin%\\CLR\\MyFilmsThumbs.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/CLR/Media/MyFilms/fanart_overlay_bottom.png",
+      "dest": "%Skin%\\CLR\\Media\\MyFilms\\fanart_overlay_bottom.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/CLR/Media/MyFilms/fanart_overlay_overall.png",
+      "dest": "%Skin%\\CLR\\Media\\MyFilms\\fanart_overlay_overall.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/CLR/Media/MyFilms/fanart_overlay_top.png",
+      "dest": "%Skin%\\CLR\\Media\\MyFilms\\fanart_overlay_top.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/CLR/Media/MyFilms/filmstrip.png",
+      "dest": "%Skin%\\CLR\\Media\\MyFilms\\filmstrip.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/CLR/Media/MyFilms/ledoff.png",
+      "dest": "%Skin%\\CLR\\Media\\MyFilms\\ledoff.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/CLR/Media/MyFilms/ledon.png",
+      "dest": "%Skin%\\CLR\\Media\\MyFilms\\ledon.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/CLR/Media/MyFilms/overlayunwatched.png",
+      "dest": "%Skin%\\CLR\\Media\\MyFilms\\overlayunwatched.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/CLR/Media/MyFilms/overlaywatched.png",
+      "dest": "%Skin%\\CLR\\Media\\MyFilms\\overlaywatched.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/CLR/Media/MyFilms/overlaywubg.png",
+      "dest": "%Skin%\\CLR\\Media\\MyFilms\\overlaywubg.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/CLR/Media/MyFilms/trailer_led_green.png",
+      "dest": "%Skin%\\CLR\\Media\\MyFilms\\trailer_led_green.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/CLR/Media/MyFilms/trailer_led_red.png",
+      "dest": "%Skin%\\CLR\\Media\\MyFilms\\trailer_led_red.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/CLR/Media/MyFilms/trailer_led_yellow.png",
+      "dest": "%Skin%\\CLR\\Media\\MyFilms\\trailer_led_yellow.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/CLR/Media/MyFilms/UserRatingStarOff.png",
+      "dest": "%Skin%\\CLR\\Media\\MyFilms\\UserRatingStarOff.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/CLR/Media/MyFilms/UserRatingStarOn.png",
+      "dest": "%Skin%\\CLR\\Media\\MyFilms\\UserRatingStarOn.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/CLR/Media/MyFilms/LED-big/LED_big_Black.png",
+      "dest": "%Skin%\\CLR\\Media\\MyFilms\\LED-big\\LED_big_Black.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/CLR/Media/MyFilms/LED-big/LED_big_Blue.png",
+      "dest": "%Skin%\\CLR\\Media\\MyFilms\\LED-big\\LED_big_Blue.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/CLR/Media/MyFilms/LED-big/LED_big_Green.png",
+      "dest": "%Skin%\\CLR\\Media\\MyFilms\\LED-big\\LED_big_Green.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/CLR/Media/MyFilms/LED-big/LED_big_Red.png",
+      "dest": "%Skin%\\CLR\\Media\\MyFilms\\LED-big\\LED_big_Red.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/CLR/Media/MyFilms/LED-big/LED_big_Yellow.png",
+      "dest": "%Skin%\\CLR\\Media\\MyFilms\\LED-big\\LED_big_Yellow.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/CLR/Media/MyFilms/LED-Fidelity/led_frame_green.png",
+      "dest": "%Skin%\\CLR\\Media\\MyFilms\\LED-Fidelity\\led_frame_green.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/CLR/Media/MyFilms/LED-Fidelity/led_frame_red.png",
+      "dest": "%Skin%\\CLR\\Media\\MyFilms\\LED-Fidelity\\led_frame_red.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/CLR/Media/MyFilms/LED-Fidelity/led_frame_red_r.png",
+      "dest": "%Skin%\\CLR\\Media\\MyFilms\\LED-Fidelity\\led_frame_red_r.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/CLR/Media/MyFilms/LED-Fidelity/led_frame_yellow.png",
+      "dest": "%Skin%\\CLR\\Media\\MyFilms\\LED-Fidelity\\led_frame_yellow.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/CLR/Media/MyFilms/lED-small/led_small_blue.png",
+      "dest": "%Skin%\\CLR\\Media\\MyFilms\\lED-small\\led_small_blue.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/CLR/Media/MyFilms/lED-small/led_small_green.png",
+      "dest": "%Skin%\\CLR\\Media\\MyFilms\\lED-small\\led_small_green.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/CLR/Media/MyFilms/lED-small/led_small_red.png",
+      "dest": "%Skin%\\CLR\\Media\\MyFilms\\lED-small\\led_small_red.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/CLR/Media/MyFilms/lED-small/led_small_yellow.png",
+      "dest": "%Skin%\\CLR\\Media\\MyFilms\\lED-small\\led_small_yellow.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/CLR/Media/MyFilms/Others/trailer_is_available.png",
+      "dest": "%Skin%\\CLR\\Media\\MyFilms\\Others\\trailer_is_available.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/CLR/Media/MyFilms/Others/trailer_is_unavailable.png",
+      "dest": "%Skin%\\CLR\\Media\\MyFilms\\Others\\trailer_is_unavailable.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/DefaultWideHD/MyFilms.xml",
+      "dest": "%Skin%\\DefaultWideHD\\MyFilms.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/DefaultWideHD/MyFilmsActors.xml",
+      "dest": "%Skin%\\DefaultWideHD\\MyFilmsActors.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/DefaultWideHD/MyFilmsActorsInfo.xml",
+      "dest": "%Skin%\\DefaultWideHD\\MyFilmsActorsInfo.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/DefaultWideHD/MyFilmsDetail.xml",
+      "dest": "%Skin%\\DefaultWideHD\\MyFilmsDetail.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/DefaultWideHD/MyFilmsDialogRating.xml",
+      "dest": "%Skin%\\DefaultWideHD\\MyFilmsDialogRating.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/DefaultWideHD/MyFilmsThumbs.xml",
+      "dest": "%Skin%\\DefaultWideHD\\MyFilmsThumbs.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/DefaultWideHD/Media/MyFilms/fanart_overlay_bottom.png",
+      "dest": "%Skin%\\DefaultWideHD\\Media\\MyFilms\\fanart_overlay_bottom.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/DefaultWideHD/Media/MyFilms/fanart_overlay_overall.png",
+      "dest": "%Skin%\\DefaultWideHD\\Media\\MyFilms\\fanart_overlay_overall.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/DefaultWideHD/Media/MyFilms/fanart_overlay_top.png",
+      "dest": "%Skin%\\DefaultWideHD\\Media\\MyFilms\\fanart_overlay_top.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/DefaultWideHD/Media/MyFilms/filmstrip.png",
+      "dest": "%Skin%\\DefaultWideHD\\Media\\MyFilms\\filmstrip.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/DefaultWideHD/Media/MyFilms/ledoff.png",
+      "dest": "%Skin%\\DefaultWideHD\\Media\\MyFilms\\ledoff.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/DefaultWideHD/Media/MyFilms/ledon.png",
+      "dest": "%Skin%\\DefaultWideHD\\Media\\MyFilms\\ledon.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/DefaultWideHD/Media/MyFilms/overlayunwatched.png",
+      "dest": "%Skin%\\DefaultWideHD\\Media\\MyFilms\\overlayunwatched.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/DefaultWideHD/Media/MyFilms/overlaywatched.png",
+      "dest": "%Skin%\\DefaultWideHD\\Media\\MyFilms\\overlaywatched.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/DefaultWideHD/Media/MyFilms/overlaywubg.png",
+      "dest": "%Skin%\\DefaultWideHD\\Media\\MyFilms\\overlaywubg.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/DefaultWideHD/Media/MyFilms/trailer_led_green.png",
+      "dest": "%Skin%\\DefaultWideHD\\Media\\MyFilms\\trailer_led_green.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/DefaultWideHD/Media/MyFilms/trailer_led_red.png",
+      "dest": "%Skin%\\DefaultWideHD\\Media\\MyFilms\\trailer_led_red.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/DefaultWideHD/Media/MyFilms/trailer_led_yellow.png",
+      "dest": "%Skin%\\DefaultWideHD\\Media\\MyFilms\\trailer_led_yellow.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/DefaultWideHD/Media/MyFilms/UserRatingStarOff.png",
+      "dest": "%Skin%\\DefaultWideHD\\Media\\MyFilms\\UserRatingStarOff.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/DefaultWideHD/Media/MyFilms/UserRatingStarOn.png",
+      "dest": "%Skin%\\DefaultWideHD\\Media\\MyFilms\\UserRatingStarOn.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/DefaultWideHD/Media/MyFilms/LED-big/LED_big_Black.png",
+      "dest": "%Skin%\\DefaultWideHD\\Media\\MyFilms\\LED-big\\LED_big_Black.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/DefaultWideHD/Media/MyFilms/LED-big/LED_big_Blue.png",
+      "dest": "%Skin%\\DefaultWideHD\\Media\\MyFilms\\LED-big\\LED_big_Blue.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/DefaultWideHD/Media/MyFilms/LED-big/LED_big_Green.png",
+      "dest": "%Skin%\\DefaultWideHD\\Media\\MyFilms\\LED-big\\LED_big_Green.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/DefaultWideHD/Media/MyFilms/LED-big/LED_big_Red.png",
+      "dest": "%Skin%\\DefaultWideHD\\Media\\MyFilms\\LED-big\\LED_big_Red.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/DefaultWideHD/Media/MyFilms/LED-big/LED_big_Yellow.png",
+      "dest": "%Skin%\\DefaultWideHD\\Media\\MyFilms\\LED-big\\LED_big_Yellow.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/DefaultWideHD/Media/MyFilms/LED-Fidelity/led_frame_green.png",
+      "dest": "%Skin%\\DefaultWideHD\\Media\\MyFilms\\LED-Fidelity\\led_frame_green.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/DefaultWideHD/Media/MyFilms/LED-Fidelity/led_frame_red.png",
+      "dest": "%Skin%\\DefaultWideHD\\Media\\MyFilms\\LED-Fidelity\\led_frame_red.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/DefaultWideHD/Media/MyFilms/LED-Fidelity/led_frame_red_r.png",
+      "dest": "%Skin%\\DefaultWideHD\\Media\\MyFilms\\LED-Fidelity\\led_frame_red_r.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/DefaultWideHD/Media/MyFilms/LED-Fidelity/led_frame_yellow.png",
+      "dest": "%Skin%\\DefaultWideHD\\Media\\MyFilms\\LED-Fidelity\\led_frame_yellow.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/DefaultWideHD/Media/MyFilms/lED-small/led_small_blue.png",
+      "dest": "%Skin%\\DefaultWideHD\\Media\\MyFilms\\lED-small\\led_small_blue.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/DefaultWideHD/Media/MyFilms/lED-small/led_small_green.png",
+      "dest": "%Skin%\\DefaultWideHD\\Media\\MyFilms\\lED-small\\led_small_green.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/DefaultWideHD/Media/MyFilms/lED-small/led_small_red.png",
+      "dest": "%Skin%\\DefaultWideHD\\Media\\MyFilms\\lED-small\\led_small_red.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/DefaultWideHD/Media/MyFilms/lED-small/led_small_yellow.png",
+      "dest": "%Skin%\\DefaultWideHD\\Media\\MyFilms\\lED-small\\led_small_yellow.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/DefaultWideHD/Media/MyFilms/Others/trailer_is_available.png",
+      "dest": "%Skin%\\DefaultWideHD\\Media\\MyFilms\\Others\\trailer_is_available.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/DefaultWideHD/Media/MyFilms/Others/trailer_is_unavailable.png",
+      "dest": "%Skin%\\DefaultWideHD\\Media\\MyFilms\\Others\\trailer_is_unavailable.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Fidelity 1.4/MyFilms.xml",
+      "dest": "%Skin%\\Fidelity 1.4\\MyFilms.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Fidelity 1.4/MyFilmsActors.xml",
+      "dest": "%Skin%\\Fidelity 1.4\\MyFilmsActors.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Fidelity 1.4/MyFilmsActorsInfo.xml",
+      "dest": "%Skin%\\Fidelity 1.4\\MyFilmsActorsInfo.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Fidelity 1.4/MyFilmsDetail.xml",
+      "dest": "%Skin%\\Fidelity 1.4\\MyFilmsDetail.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Fidelity 1.4/MyFilmsDialogRating.xml",
+      "dest": "%Skin%\\Fidelity 1.4\\MyFilmsDialogRating.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Fidelity 1.4/MyFilmsThumbs.xml",
+      "dest": "%Skin%\\Fidelity 1.4\\MyFilmsThumbs.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Fidelity 1.4/Media/MyFilms/fanart_overlay_bottom.png",
+      "dest": "%Skin%\\Fidelity 1.4\\Media\\MyFilms\\fanart_overlay_bottom.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Fidelity 1.4/Media/MyFilms/fanart_overlay_overall.png",
+      "dest": "%Skin%\\Fidelity 1.4\\Media\\MyFilms\\fanart_overlay_overall.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Fidelity 1.4/Media/MyFilms/fanart_overlay_top.png",
+      "dest": "%Skin%\\Fidelity 1.4\\Media\\MyFilms\\fanart_overlay_top.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Fidelity 1.4/Media/MyFilms/filmstrip.png",
+      "dest": "%Skin%\\Fidelity 1.4\\Media\\MyFilms\\filmstrip.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Fidelity 1.4/Media/MyFilms/ledoff.png",
+      "dest": "%Skin%\\Fidelity 1.4\\Media\\MyFilms\\ledoff.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Fidelity 1.4/Media/MyFilms/ledon.png",
+      "dest": "%Skin%\\Fidelity 1.4\\Media\\MyFilms\\ledon.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Fidelity 1.4/Media/MyFilms/overlayunwatched.png",
+      "dest": "%Skin%\\Fidelity 1.4\\Media\\MyFilms\\overlayunwatched.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Fidelity 1.4/Media/MyFilms/overlaywatched.png",
+      "dest": "%Skin%\\Fidelity 1.4\\Media\\MyFilms\\overlaywatched.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Fidelity 1.4/Media/MyFilms/overlaywubg.png",
+      "dest": "%Skin%\\Fidelity 1.4\\Media\\MyFilms\\overlaywubg.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Fidelity 1.4/Media/MyFilms/trailer_led_green.png",
+      "dest": "%Skin%\\Fidelity 1.4\\Media\\MyFilms\\trailer_led_green.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Fidelity 1.4/Media/MyFilms/trailer_led_red.png",
+      "dest": "%Skin%\\Fidelity 1.4\\Media\\MyFilms\\trailer_led_red.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Fidelity 1.4/Media/MyFilms/trailer_led_yellow.png",
+      "dest": "%Skin%\\Fidelity 1.4\\Media\\MyFilms\\trailer_led_yellow.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Fidelity 1.4/Media/MyFilms/UserRatingStarOff.png",
+      "dest": "%Skin%\\Fidelity 1.4\\Media\\MyFilms\\UserRatingStarOff.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Fidelity 1.4/Media/MyFilms/UserRatingStarOn.png",
+      "dest": "%Skin%\\Fidelity 1.4\\Media\\MyFilms\\UserRatingStarOn.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Fidelity 1.4/Media/MyFilms/LED-big/LED_big_Black.png",
+      "dest": "%Skin%\\Fidelity 1.4\\Media\\MyFilms\\LED-big\\LED_big_Black.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Fidelity 1.4/Media/MyFilms/LED-big/LED_big_Blue.png",
+      "dest": "%Skin%\\Fidelity 1.4\\Media\\MyFilms\\LED-big\\LED_big_Blue.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Fidelity 1.4/Media/MyFilms/LED-big/LED_big_Green.png",
+      "dest": "%Skin%\\Fidelity 1.4\\Media\\MyFilms\\LED-big\\LED_big_Green.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Fidelity 1.4/Media/MyFilms/LED-big/LED_big_Red.png",
+      "dest": "%Skin%\\Fidelity 1.4\\Media\\MyFilms\\LED-big\\LED_big_Red.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Fidelity 1.4/Media/MyFilms/LED-big/LED_big_Yellow.png",
+      "dest": "%Skin%\\Fidelity 1.4\\Media\\MyFilms\\LED-big\\LED_big_Yellow.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Fidelity 1.4/Media/MyFilms/LED-Fidelity/led_frame_green.png",
+      "dest": "%Skin%\\Fidelity 1.4\\Media\\MyFilms\\LED-Fidelity\\led_frame_green.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Fidelity 1.4/Media/MyFilms/LED-Fidelity/led_frame_red.png",
+      "dest": "%Skin%\\Fidelity 1.4\\Media\\MyFilms\\LED-Fidelity\\led_frame_red.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Fidelity 1.4/Media/MyFilms/LED-Fidelity/led_frame_red_r.png",
+      "dest": "%Skin%\\Fidelity 1.4\\Media\\MyFilms\\LED-Fidelity\\led_frame_red_r.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Fidelity 1.4/Media/MyFilms/LED-Fidelity/led_frame_yellow.png",
+      "dest": "%Skin%\\Fidelity 1.4\\Media\\MyFilms\\LED-Fidelity\\led_frame_yellow.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Fidelity 1.4/Media/MyFilms/lED-small/led_small_blue.png",
+      "dest": "%Skin%\\Fidelity 1.4\\Media\\MyFilms\\lED-small\\led_small_blue.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Fidelity 1.4/Media/MyFilms/lED-small/led_small_green.png",
+      "dest": "%Skin%\\Fidelity 1.4\\Media\\MyFilms\\lED-small\\led_small_green.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Fidelity 1.4/Media/MyFilms/lED-small/led_small_red.png",
+      "dest": "%Skin%\\Fidelity 1.4\\Media\\MyFilms\\lED-small\\led_small_red.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Fidelity 1.4/Media/MyFilms/lED-small/led_small_yellow.png",
+      "dest": "%Skin%\\Fidelity 1.4\\Media\\MyFilms\\lED-small\\led_small_yellow.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Fidelity 1.4/Media/MyFilms/Others/trailer_is_available.png",
+      "dest": "%Skin%\\Fidelity 1.4\\Media\\MyFilms\\Others\\trailer_is_available.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Fidelity 1.4/Media/MyFilms/Others/trailer_is_unavailable.png",
+      "dest": "%Skin%\\Fidelity 1.4\\Media\\MyFilms\\Others\\trailer_is_unavailable.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Frames/MyFilms.xml",
+      "dest": "%Skin%\\Frames\\MyFilms.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Frames/MyFilmsActors.xml",
+      "dest": "%Skin%\\Frames\\MyFilmsActors.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Frames/MyFilmsActorsInfo.xml",
+      "dest": "%Skin%\\Frames\\MyFilmsActorsInfo.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Frames/MyFilmsDetail.xml",
+      "dest": "%Skin%\\Frames\\MyFilmsDetail.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Frames/MyFilmsDialogRating.xml",
+      "dest": "%Skin%\\Frames\\MyFilmsDialogRating.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Frames/MyFilmsThumbs.xml",
+      "dest": "%Skin%\\Frames\\MyFilmsThumbs.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Frames/Media/MyFilms/fanart_overlay_bottom.png",
+      "dest": "%Skin%\\Frames\\Media\\MyFilms\\fanart_overlay_bottom.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Frames/Media/MyFilms/fanart_overlay_overall.png",
+      "dest": "%Skin%\\Frames\\Media\\MyFilms\\fanart_overlay_overall.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Frames/Media/MyFilms/fanart_overlay_top.png",
+      "dest": "%Skin%\\Frames\\Media\\MyFilms\\fanart_overlay_top.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Frames/Media/MyFilms/filmstrip.png",
+      "dest": "%Skin%\\Frames\\Media\\MyFilms\\filmstrip.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Frames/Media/MyFilms/ledoff.png",
+      "dest": "%Skin%\\Frames\\Media\\MyFilms\\ledoff.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Frames/Media/MyFilms/ledon.png",
+      "dest": "%Skin%\\Frames\\Media\\MyFilms\\ledon.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Frames/Media/MyFilms/overlayunwatched.png",
+      "dest": "%Skin%\\Frames\\Media\\MyFilms\\overlayunwatched.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Frames/Media/MyFilms/overlaywatched.png",
+      "dest": "%Skin%\\Frames\\Media\\MyFilms\\overlaywatched.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Frames/Media/MyFilms/overlaywubg.png",
+      "dest": "%Skin%\\Frames\\Media\\MyFilms\\overlaywubg.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Frames/Media/MyFilms/trailer_led_green.png",
+      "dest": "%Skin%\\Frames\\Media\\MyFilms\\trailer_led_green.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Frames/Media/MyFilms/trailer_led_red.png",
+      "dest": "%Skin%\\Frames\\Media\\MyFilms\\trailer_led_red.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Frames/Media/MyFilms/trailer_led_yellow.png",
+      "dest": "%Skin%\\Frames\\Media\\MyFilms\\trailer_led_yellow.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Frames/Media/MyFilms/UserRatingStarOff.png",
+      "dest": "%Skin%\\Frames\\Media\\MyFilms\\UserRatingStarOff.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Frames/Media/MyFilms/UserRatingStarOn.png",
+      "dest": "%Skin%\\Frames\\Media\\MyFilms\\UserRatingStarOn.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Frames/Media/MyFilms/LED-big/LED_big_Black.png",
+      "dest": "%Skin%\\Frames\\Media\\MyFilms\\LED-big\\LED_big_Black.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Frames/Media/MyFilms/LED-big/LED_big_Blue.png",
+      "dest": "%Skin%\\Frames\\Media\\MyFilms\\LED-big\\LED_big_Blue.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Frames/Media/MyFilms/LED-big/LED_big_Green.png",
+      "dest": "%Skin%\\Frames\\Media\\MyFilms\\LED-big\\LED_big_Green.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Frames/Media/MyFilms/LED-big/LED_big_Red.png",
+      "dest": "%Skin%\\Frames\\Media\\MyFilms\\LED-big\\LED_big_Red.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Frames/Media/MyFilms/LED-big/LED_big_Yellow.png",
+      "dest": "%Skin%\\Frames\\Media\\MyFilms\\LED-big\\LED_big_Yellow.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Frames/Media/MyFilms/LED-Fidelity/led_frame_green.png",
+      "dest": "%Skin%\\Frames\\Media\\MyFilms\\LED-Fidelity\\led_frame_green.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Frames/Media/MyFilms/LED-Fidelity/led_frame_red.png",
+      "dest": "%Skin%\\Frames\\Media\\MyFilms\\LED-Fidelity\\led_frame_red.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Frames/Media/MyFilms/LED-Fidelity/led_frame_red_r.png",
+      "dest": "%Skin%\\Frames\\Media\\MyFilms\\LED-Fidelity\\led_frame_red_r.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Frames/Media/MyFilms/LED-Fidelity/led_frame_yellow.png",
+      "dest": "%Skin%\\Frames\\Media\\MyFilms\\LED-Fidelity\\led_frame_yellow.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Frames/Media/MyFilms/lED-small/led_small_blue.png",
+      "dest": "%Skin%\\Frames\\Media\\MyFilms\\lED-small\\led_small_blue.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Frames/Media/MyFilms/lED-small/led_small_green.png",
+      "dest": "%Skin%\\Frames\\Media\\MyFilms\\lED-small\\led_small_green.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Frames/Media/MyFilms/lED-small/led_small_red.png",
+      "dest": "%Skin%\\Frames\\Media\\MyFilms\\lED-small\\led_small_red.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Frames/Media/MyFilms/lED-small/led_small_yellow.png",
+      "dest": "%Skin%\\Frames\\Media\\MyFilms\\lED-small\\led_small_yellow.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Frames/Media/MyFilms/Others/trailer_is_available.png",
+      "dest": "%Skin%\\Frames\\Media\\MyFilms\\Others\\trailer_is_available.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Frames/Media/MyFilms/Others/trailer_is_unavailable.png",
+      "dest": "%Skin%\\Frames\\Media\\MyFilms\\Others\\trailer_is_unavailable.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/LCARS/MyFilms.xml",
+      "dest": "%Skin%\\LCARS\\MyFilms.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/LCARS/MyFilmsActors.xml",
+      "dest": "%Skin%\\LCARS\\MyFilmsActors.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/LCARS/MyFilmsActorsInfo.xml",
+      "dest": "%Skin%\\LCARS\\MyFilmsActorsInfo.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/LCARS/MyFilmsDetail.xml",
+      "dest": "%Skin%\\LCARS\\MyFilmsDetail.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/LCARS/MyFilmsDialogRating.xml",
+      "dest": "%Skin%\\LCARS\\MyFilmsDialogRating.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/LCARS/MyFilmsThumbs.xml",
+      "dest": "%Skin%\\LCARS\\MyFilmsThumbs.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/LCARS/Media/MyFilms/fanart_overlay_bottom.png",
+      "dest": "%Skin%\\LCARS\\Media\\MyFilms\\fanart_overlay_bottom.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/LCARS/Media/MyFilms/fanart_overlay_overall.png",
+      "dest": "%Skin%\\LCARS\\Media\\MyFilms\\fanart_overlay_overall.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/LCARS/Media/MyFilms/fanart_overlay_top.png",
+      "dest": "%Skin%\\LCARS\\Media\\MyFilms\\fanart_overlay_top.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/LCARS/Media/MyFilms/filmstrip.png",
+      "dest": "%Skin%\\LCARS\\Media\\MyFilms\\filmstrip.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/LCARS/Media/MyFilms/ledoff.png",
+      "dest": "%Skin%\\LCARS\\Media\\MyFilms\\ledoff.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/LCARS/Media/MyFilms/ledon.png",
+      "dest": "%Skin%\\LCARS\\Media\\MyFilms\\ledon.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/LCARS/Media/MyFilms/overlayunwatched.png",
+      "dest": "%Skin%\\LCARS\\Media\\MyFilms\\overlayunwatched.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/LCARS/Media/MyFilms/overlaywatched.png",
+      "dest": "%Skin%\\LCARS\\Media\\MyFilms\\overlaywatched.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/LCARS/Media/MyFilms/overlaywubg.png",
+      "dest": "%Skin%\\LCARS\\Media\\MyFilms\\overlaywubg.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/LCARS/Media/MyFilms/trailer_led_green.png",
+      "dest": "%Skin%\\LCARS\\Media\\MyFilms\\trailer_led_green.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/LCARS/Media/MyFilms/trailer_led_red.png",
+      "dest": "%Skin%\\LCARS\\Media\\MyFilms\\trailer_led_red.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/LCARS/Media/MyFilms/trailer_led_yellow.png",
+      "dest": "%Skin%\\LCARS\\Media\\MyFilms\\trailer_led_yellow.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/LCARS/Media/MyFilms/UserRatingStarOff.png",
+      "dest": "%Skin%\\LCARS\\Media\\MyFilms\\UserRatingStarOff.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/LCARS/Media/MyFilms/UserRatingStarOn.png",
+      "dest": "%Skin%\\LCARS\\Media\\MyFilms\\UserRatingStarOn.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/LCARS/Media/MyFilms/LED-big/LED_big_Black.png",
+      "dest": "%Skin%\\LCARS\\Media\\MyFilms\\LED-big\\LED_big_Black.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/LCARS/Media/MyFilms/LED-big/LED_big_Blue.png",
+      "dest": "%Skin%\\LCARS\\Media\\MyFilms\\LED-big\\LED_big_Blue.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/LCARS/Media/MyFilms/LED-big/LED_big_Green.png",
+      "dest": "%Skin%\\LCARS\\Media\\MyFilms\\LED-big\\LED_big_Green.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/LCARS/Media/MyFilms/LED-big/LED_big_Red.png",
+      "dest": "%Skin%\\LCARS\\Media\\MyFilms\\LED-big\\LED_big_Red.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/LCARS/Media/MyFilms/LED-big/LED_big_Yellow.png",
+      "dest": "%Skin%\\LCARS\\Media\\MyFilms\\LED-big\\LED_big_Yellow.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/LCARS/Media/MyFilms/LED-Fidelity/led_frame_green.png",
+      "dest": "%Skin%\\LCARS\\Media\\MyFilms\\LED-Fidelity\\led_frame_green.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/LCARS/Media/MyFilms/LED-Fidelity/led_frame_red.png",
+      "dest": "%Skin%\\LCARS\\Media\\MyFilms\\LED-Fidelity\\led_frame_red.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/LCARS/Media/MyFilms/LED-Fidelity/led_frame_red_r.png",
+      "dest": "%Skin%\\LCARS\\Media\\MyFilms\\LED-Fidelity\\led_frame_red_r.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/LCARS/Media/MyFilms/LED-Fidelity/led_frame_yellow.png",
+      "dest": "%Skin%\\LCARS\\Media\\MyFilms\\LED-Fidelity\\led_frame_yellow.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/LCARS/Media/MyFilms/lED-small/led_small_blue.png",
+      "dest": "%Skin%\\LCARS\\Media\\MyFilms\\lED-small\\led_small_blue.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/LCARS/Media/MyFilms/lED-small/led_small_green.png",
+      "dest": "%Skin%\\LCARS\\Media\\MyFilms\\lED-small\\led_small_green.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/LCARS/Media/MyFilms/lED-small/led_small_red.png",
+      "dest": "%Skin%\\LCARS\\Media\\MyFilms\\lED-small\\led_small_red.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/LCARS/Media/MyFilms/lED-small/led_small_yellow.png",
+      "dest": "%Skin%\\LCARS\\Media\\MyFilms\\lED-small\\led_small_yellow.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/LCARS/Media/MyFilms/Others/trailer_is_available.png",
+      "dest": "%Skin%\\LCARS\\Media\\MyFilms\\Others\\trailer_is_available.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/LCARS/Media/MyFilms/Others/trailer_is_unavailable.png",
+      "dest": "%Skin%\\LCARS\\Media\\MyFilms\\Others\\trailer_is_unavailable.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Maya/MyFilms.xml",
+      "dest": "%Skin%\\Maya\\MyFilms.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Maya/MyFilmsActors.xml",
+      "dest": "%Skin%\\Maya\\MyFilmsActors.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Maya/MyFilmsActorsInfo.xml",
+      "dest": "%Skin%\\Maya\\MyFilmsActorsInfo.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Maya/MyFilmsDetail.xml",
+      "dest": "%Skin%\\Maya\\MyFilmsDetail.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Maya/MyFilmsDialogRating.xml",
+      "dest": "%Skin%\\Maya\\MyFilmsDialogRating.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Maya/MyFilmsThumbs.xml",
+      "dest": "%Skin%\\Maya\\MyFilmsThumbs.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Maya/Media/MyFilms/fanart_overlay_bottom.png",
+      "dest": "%Skin%\\Maya\\Media\\MyFilms\\fanart_overlay_bottom.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Maya/Media/MyFilms/fanart_overlay_overall.png",
+      "dest": "%Skin%\\Maya\\Media\\MyFilms\\fanart_overlay_overall.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Maya/Media/MyFilms/fanart_overlay_top.png",
+      "dest": "%Skin%\\Maya\\Media\\MyFilms\\fanart_overlay_top.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Maya/Media/MyFilms/filmstrip.png",
+      "dest": "%Skin%\\Maya\\Media\\MyFilms\\filmstrip.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Maya/Media/MyFilms/ledoff.png",
+      "dest": "%Skin%\\Maya\\Media\\MyFilms\\ledoff.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Maya/Media/MyFilms/ledon.png",
+      "dest": "%Skin%\\Maya\\Media\\MyFilms\\ledon.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Maya/Media/MyFilms/overlayunwatched.png",
+      "dest": "%Skin%\\Maya\\Media\\MyFilms\\overlayunwatched.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Maya/Media/MyFilms/overlaywatched.png",
+      "dest": "%Skin%\\Maya\\Media\\MyFilms\\overlaywatched.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Maya/Media/MyFilms/overlaywubg.png",
+      "dest": "%Skin%\\Maya\\Media\\MyFilms\\overlaywubg.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Maya/Media/MyFilms/trailer_led_green.png",
+      "dest": "%Skin%\\Maya\\Media\\MyFilms\\trailer_led_green.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Maya/Media/MyFilms/trailer_led_red.png",
+      "dest": "%Skin%\\Maya\\Media\\MyFilms\\trailer_led_red.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Maya/Media/MyFilms/trailer_led_yellow.png",
+      "dest": "%Skin%\\Maya\\Media\\MyFilms\\trailer_led_yellow.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Maya/Media/MyFilms/UserRatingStarOff.png",
+      "dest": "%Skin%\\Maya\\Media\\MyFilms\\UserRatingStarOff.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Maya/Media/MyFilms/UserRatingStarOn.png",
+      "dest": "%Skin%\\Maya\\Media\\MyFilms\\UserRatingStarOn.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Maya/Media/MyFilms/LED-big/LED_big_Black.png",
+      "dest": "%Skin%\\Maya\\Media\\MyFilms\\LED-big\\LED_big_Black.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Maya/Media/MyFilms/LED-big/LED_big_Blue.png",
+      "dest": "%Skin%\\Maya\\Media\\MyFilms\\LED-big\\LED_big_Blue.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Maya/Media/MyFilms/LED-big/LED_big_Green.png",
+      "dest": "%Skin%\\Maya\\Media\\MyFilms\\LED-big\\LED_big_Green.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Maya/Media/MyFilms/LED-big/LED_big_Red.png",
+      "dest": "%Skin%\\Maya\\Media\\MyFilms\\LED-big\\LED_big_Red.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Maya/Media/MyFilms/LED-big/LED_big_Yellow.png",
+      "dest": "%Skin%\\Maya\\Media\\MyFilms\\LED-big\\LED_big_Yellow.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Maya/Media/MyFilms/LED-Fidelity/led_frame_green.png",
+      "dest": "%Skin%\\Maya\\Media\\MyFilms\\LED-Fidelity\\led_frame_green.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Maya/Media/MyFilms/LED-Fidelity/led_frame_red.png",
+      "dest": "%Skin%\\Maya\\Media\\MyFilms\\LED-Fidelity\\led_frame_red.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Maya/Media/MyFilms/LED-Fidelity/led_frame_red_r.png",
+      "dest": "%Skin%\\Maya\\Media\\MyFilms\\LED-Fidelity\\led_frame_red_r.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Maya/Media/MyFilms/LED-Fidelity/led_frame_yellow.png",
+      "dest": "%Skin%\\Maya\\Media\\MyFilms\\LED-Fidelity\\led_frame_yellow.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Maya/Media/MyFilms/lED-small/led_small_blue.png",
+      "dest": "%Skin%\\Maya\\Media\\MyFilms\\lED-small\\led_small_blue.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Maya/Media/MyFilms/lED-small/led_small_green.png",
+      "dest": "%Skin%\\Maya\\Media\\MyFilms\\lED-small\\led_small_green.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Maya/Media/MyFilms/lED-small/led_small_red.png",
+      "dest": "%Skin%\\Maya\\Media\\MyFilms\\lED-small\\led_small_red.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Maya/Media/MyFilms/lED-small/led_small_yellow.png",
+      "dest": "%Skin%\\Maya\\Media\\MyFilms\\lED-small\\led_small_yellow.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Maya/Media/MyFilms/Others/trailer_is_available.png",
+      "dest": "%Skin%\\Maya\\Media\\MyFilms\\Others\\trailer_is_available.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Maya/Media/MyFilms/Others/trailer_is_unavailable.png",
+      "dest": "%Skin%\\Maya\\Media\\MyFilms\\Others\\trailer_is_unavailable.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/MayaHD/MyFilms.xml",
+      "dest": "%Skin%\\MayaHD\\MyFilms.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/MayaHD/MyFilmsActors.xml",
+      "dest": "%Skin%\\MayaHD\\MyFilmsActors.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/MayaHD/MyFilmsActorsInfo.xml",
+      "dest": "%Skin%\\MayaHD\\MyFilmsActorsInfo.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/MayaHD/MyFilmsDetail.xml",
+      "dest": "%Skin%\\MayaHD\\MyFilmsDetail.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/MayaHD/MyFilmsDialogRating.xml",
+      "dest": "%Skin%\\MayaHD\\MyFilmsDialogRating.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/MayaHD/MyFilmsThumbs.xml",
+      "dest": "%Skin%\\MayaHD\\MyFilmsThumbs.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/MayaHD/Media/MyFilms/fanart_overlay_bottom.png",
+      "dest": "%Skin%\\MayaHD\\Media\\MyFilms\\fanart_overlay_bottom.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/MayaHD/Media/MyFilms/fanart_overlay_overall.png",
+      "dest": "%Skin%\\MayaHD\\Media\\MyFilms\\fanart_overlay_overall.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/MayaHD/Media/MyFilms/fanart_overlay_top.png",
+      "dest": "%Skin%\\MayaHD\\Media\\MyFilms\\fanart_overlay_top.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/MayaHD/Media/MyFilms/filmstrip.png",
+      "dest": "%Skin%\\MayaHD\\Media\\MyFilms\\filmstrip.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/MayaHD/Media/MyFilms/ledoff.png",
+      "dest": "%Skin%\\MayaHD\\Media\\MyFilms\\ledoff.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/MayaHD/Media/MyFilms/ledon.png",
+      "dest": "%Skin%\\MayaHD\\Media\\MyFilms\\ledon.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/MayaHD/Media/MyFilms/overlayunwatched.png",
+      "dest": "%Skin%\\MayaHD\\Media\\MyFilms\\overlayunwatched.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/MayaHD/Media/MyFilms/overlaywatched.png",
+      "dest": "%Skin%\\MayaHD\\Media\\MyFilms\\overlaywatched.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/MayaHD/Media/MyFilms/overlaywubg.png",
+      "dest": "%Skin%\\MayaHD\\Media\\MyFilms\\overlaywubg.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/MayaHD/Media/MyFilms/trailer_led_green.png",
+      "dest": "%Skin%\\MayaHD\\Media\\MyFilms\\trailer_led_green.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/MayaHD/Media/MyFilms/trailer_led_red.png",
+      "dest": "%Skin%\\MayaHD\\Media\\MyFilms\\trailer_led_red.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/MayaHD/Media/MyFilms/trailer_led_yellow.png",
+      "dest": "%Skin%\\MayaHD\\Media\\MyFilms\\trailer_led_yellow.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/MayaHD/Media/MyFilms/UserRatingStarOff.png",
+      "dest": "%Skin%\\MayaHD\\Media\\MyFilms\\UserRatingStarOff.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/MayaHD/Media/MyFilms/UserRatingStarOn.png",
+      "dest": "%Skin%\\MayaHD\\Media\\MyFilms\\UserRatingStarOn.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/MayaHD/Media/MyFilms/LED-big/LED_big_Black.png",
+      "dest": "%Skin%\\MayaHD\\Media\\MyFilms\\LED-big\\LED_big_Black.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/MayaHD/Media/MyFilms/LED-big/LED_big_Blue.png",
+      "dest": "%Skin%\\MayaHD\\Media\\MyFilms\\LED-big\\LED_big_Blue.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/MayaHD/Media/MyFilms/LED-big/LED_big_Green.png",
+      "dest": "%Skin%\\MayaHD\\Media\\MyFilms\\LED-big\\LED_big_Green.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/MayaHD/Media/MyFilms/LED-big/LED_big_Red.png",
+      "dest": "%Skin%\\MayaHD\\Media\\MyFilms\\LED-big\\LED_big_Red.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/MayaHD/Media/MyFilms/LED-big/LED_big_Yellow.png",
+      "dest": "%Skin%\\MayaHD\\Media\\MyFilms\\LED-big\\LED_big_Yellow.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/MayaHD/Media/MyFilms/LED-Fidelity/led_frame_green.png",
+      "dest": "%Skin%\\MayaHD\\Media\\MyFilms\\LED-Fidelity\\led_frame_green.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/MayaHD/Media/MyFilms/LED-Fidelity/led_frame_red.png",
+      "dest": "%Skin%\\MayaHD\\Media\\MyFilms\\LED-Fidelity\\led_frame_red.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/MayaHD/Media/MyFilms/LED-Fidelity/led_frame_red_r.png",
+      "dest": "%Skin%\\MayaHD\\Media\\MyFilms\\LED-Fidelity\\led_frame_red_r.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/MayaHD/Media/MyFilms/LED-Fidelity/led_frame_yellow.png",
+      "dest": "%Skin%\\MayaHD\\Media\\MyFilms\\LED-Fidelity\\led_frame_yellow.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/MayaHD/Media/MyFilms/lED-small/led_small_blue.png",
+      "dest": "%Skin%\\MayaHD\\Media\\MyFilms\\lED-small\\led_small_blue.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/MayaHD/Media/MyFilms/lED-small/led_small_green.png",
+      "dest": "%Skin%\\MayaHD\\Media\\MyFilms\\lED-small\\led_small_green.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/MayaHD/Media/MyFilms/lED-small/led_small_red.png",
+      "dest": "%Skin%\\MayaHD\\Media\\MyFilms\\lED-small\\led_small_red.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/MayaHD/Media/MyFilms/lED-small/led_small_yellow.png",
+      "dest": "%Skin%\\MayaHD\\Media\\MyFilms\\lED-small\\led_small_yellow.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/MayaHD/Media/MyFilms/Others/trailer_is_available.png",
+      "dest": "%Skin%\\MayaHD\\Media\\MyFilms\\Others\\trailer_is_available.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/MayaHD/Media/MyFilms/Others/trailer_is_unavailable.png",
+      "dest": "%Skin%\\MayaHD\\Media\\MyFilms\\Others\\trailer_is_unavailable.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/mustayaluca/MyFilms.xml",
+      "dest": "%Skin%\\mustayaluca\\MyFilms.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/mustayaluca/MyFilmsActors.xml",
+      "dest": "%Skin%\\mustayaluca\\MyFilmsActors.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/mustayaluca/MyFilmsActorsInfo.xml",
+      "dest": "%Skin%\\mustayaluca\\MyFilmsActorsInfo.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/mustayaluca/MyFilmsDetail.xml",
+      "dest": "%Skin%\\mustayaluca\\MyFilmsDetail.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/mustayaluca/MyFilmsDialogRating.xml",
+      "dest": "%Skin%\\mustayaluca\\MyFilmsDialogRating.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/mustayaluca/MyFilmsThumbs.xml",
+      "dest": "%Skin%\\mustayaluca\\MyFilmsThumbs.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/mustayaluca/Media/MyFilms/fanart_overlay_bottom.png",
+      "dest": "%Skin%\\mustayaluca\\Media\\MyFilms\\fanart_overlay_bottom.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/mustayaluca/Media/MyFilms/fanart_overlay_overall.png",
+      "dest": "%Skin%\\mustayaluca\\Media\\MyFilms\\fanart_overlay_overall.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/mustayaluca/Media/MyFilms/fanart_overlay_top.png",
+      "dest": "%Skin%\\mustayaluca\\Media\\MyFilms\\fanart_overlay_top.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/mustayaluca/Media/MyFilms/filmstrip.png",
+      "dest": "%Skin%\\mustayaluca\\Media\\MyFilms\\filmstrip.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/mustayaluca/Media/MyFilms/ledoff.png",
+      "dest": "%Skin%\\mustayaluca\\Media\\MyFilms\\ledoff.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/mustayaluca/Media/MyFilms/ledon.png",
+      "dest": "%Skin%\\mustayaluca\\Media\\MyFilms\\ledon.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/mustayaluca/Media/MyFilms/overlayunwatched.png",
+      "dest": "%Skin%\\mustayaluca\\Media\\MyFilms\\overlayunwatched.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/mustayaluca/Media/MyFilms/overlaywatched.png",
+      "dest": "%Skin%\\mustayaluca\\Media\\MyFilms\\overlaywatched.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/mustayaluca/Media/MyFilms/overlaywubg.png",
+      "dest": "%Skin%\\mustayaluca\\Media\\MyFilms\\overlaywubg.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/mustayaluca/Media/MyFilms/trailer_led_green.png",
+      "dest": "%Skin%\\mustayaluca\\Media\\MyFilms\\trailer_led_green.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/mustayaluca/Media/MyFilms/trailer_led_red.png",
+      "dest": "%Skin%\\mustayaluca\\Media\\MyFilms\\trailer_led_red.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/mustayaluca/Media/MyFilms/trailer_led_yellow.png",
+      "dest": "%Skin%\\mustayaluca\\Media\\MyFilms\\trailer_led_yellow.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/mustayaluca/Media/MyFilms/UserRatingStarOff.png",
+      "dest": "%Skin%\\mustayaluca\\Media\\MyFilms\\UserRatingStarOff.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/mustayaluca/Media/MyFilms/UserRatingStarOn.png",
+      "dest": "%Skin%\\mustayaluca\\Media\\MyFilms\\UserRatingStarOn.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/mustayaluca/Media/MyFilms/LED-big/LED_big_Black.png",
+      "dest": "%Skin%\\mustayaluca\\Media\\MyFilms\\LED-big\\LED_big_Black.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/mustayaluca/Media/MyFilms/LED-big/LED_big_Blue.png",
+      "dest": "%Skin%\\mustayaluca\\Media\\MyFilms\\LED-big\\LED_big_Blue.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/mustayaluca/Media/MyFilms/LED-big/LED_big_Green.png",
+      "dest": "%Skin%\\mustayaluca\\Media\\MyFilms\\LED-big\\LED_big_Green.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/mustayaluca/Media/MyFilms/LED-big/LED_big_Red.png",
+      "dest": "%Skin%\\mustayaluca\\Media\\MyFilms\\LED-big\\LED_big_Red.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/mustayaluca/Media/MyFilms/LED-big/LED_big_Yellow.png",
+      "dest": "%Skin%\\mustayaluca\\Media\\MyFilms\\LED-big\\LED_big_Yellow.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/mustayaluca/Media/MyFilms/LED-Fidelity/led_frame_green.png",
+      "dest": "%Skin%\\mustayaluca\\Media\\MyFilms\\LED-Fidelity\\led_frame_green.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/mustayaluca/Media/MyFilms/LED-Fidelity/led_frame_red.png",
+      "dest": "%Skin%\\mustayaluca\\Media\\MyFilms\\LED-Fidelity\\led_frame_red.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/mustayaluca/Media/MyFilms/LED-Fidelity/led_frame_red_r.png",
+      "dest": "%Skin%\\mustayaluca\\Media\\MyFilms\\LED-Fidelity\\led_frame_red_r.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/mustayaluca/Media/MyFilms/LED-Fidelity/led_frame_yellow.png",
+      "dest": "%Skin%\\mustayaluca\\Media\\MyFilms\\LED-Fidelity\\led_frame_yellow.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/mustayaluca/Media/MyFilms/lED-small/led_small_blue.png",
+      "dest": "%Skin%\\mustayaluca\\Media\\MyFilms\\lED-small\\led_small_blue.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/mustayaluca/Media/MyFilms/lED-small/led_small_green.png",
+      "dest": "%Skin%\\mustayaluca\\Media\\MyFilms\\lED-small\\led_small_green.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/mustayaluca/Media/MyFilms/lED-small/led_small_red.png",
+      "dest": "%Skin%\\mustayaluca\\Media\\MyFilms\\lED-small\\led_small_red.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/mustayaluca/Media/MyFilms/lED-small/led_small_yellow.png",
+      "dest": "%Skin%\\mustayaluca\\Media\\MyFilms\\lED-small\\led_small_yellow.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/mustayaluca/Media/MyFilms/Others/trailer_is_available.png",
+      "dest": "%Skin%\\mustayaluca\\Media\\MyFilms\\Others\\trailer_is_available.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/mustayaluca/Media/MyFilms/Others/trailer_is_unavailable.png",
+      "dest": "%Skin%\\mustayaluca\\Media\\MyFilms\\Others\\trailer_is_unavailable.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/PureVisionHD 1080 XMAS 2026/MyFilms.xml",
+      "dest": "%Skin%\\PureVisionHD 1080 XMAS 2026\\MyFilms.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/PureVisionHD 1080 XMAS 2026/MyFilmsActors.xml",
+      "dest": "%Skin%\\PureVisionHD 1080 XMAS 2026\\MyFilmsActors.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/PureVisionHD 1080 XMAS 2026/MyFilmsActorsInfo.xml",
+      "dest": "%Skin%\\PureVisionHD 1080 XMAS 2026\\MyFilmsActorsInfo.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/PureVisionHD 1080 XMAS 2026/MyFilmsDetail.xml",
+      "dest": "%Skin%\\PureVisionHD 1080 XMAS 2026\\MyFilmsDetail.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/PureVisionHD 1080 XMAS 2026/MyFilmsDialogRating.xml",
+      "dest": "%Skin%\\PureVisionHD 1080 XMAS 2026\\MyFilmsDialogRating.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/PureVisionHD 1080 XMAS 2026/MyFilmsThumbs.xml",
+      "dest": "%Skin%\\PureVisionHD 1080 XMAS 2026\\MyFilmsThumbs.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/PureVisionHD 1080 XMAS 2026/Media/MyFilms/fanart_overlay_bottom.png",
+      "dest": "%Skin%\\PureVisionHD 1080 XMAS 2026\\Media\\MyFilms\\fanart_overlay_bottom.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/PureVisionHD 1080 XMAS 2026/Media/MyFilms/fanart_overlay_overall.png",
+      "dest": "%Skin%\\PureVisionHD 1080 XMAS 2026\\Media\\MyFilms\\fanart_overlay_overall.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/PureVisionHD 1080 XMAS 2026/Media/MyFilms/fanart_overlay_top.png",
+      "dest": "%Skin%\\PureVisionHD 1080 XMAS 2026\\Media\\MyFilms\\fanart_overlay_top.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/PureVisionHD 1080 XMAS 2026/Media/MyFilms/filmstrip.png",
+      "dest": "%Skin%\\PureVisionHD 1080 XMAS 2026\\Media\\MyFilms\\filmstrip.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/PureVisionHD 1080 XMAS 2026/Media/MyFilms/ledoff.png",
+      "dest": "%Skin%\\PureVisionHD 1080 XMAS 2026\\Media\\MyFilms\\ledoff.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/PureVisionHD 1080 XMAS 2026/Media/MyFilms/ledon.png",
+      "dest": "%Skin%\\PureVisionHD 1080 XMAS 2026\\Media\\MyFilms\\ledon.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/PureVisionHD 1080 XMAS 2026/Media/MyFilms/overlayunwatched.png",
+      "dest": "%Skin%\\PureVisionHD 1080 XMAS 2026\\Media\\MyFilms\\overlayunwatched.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/PureVisionHD 1080 XMAS 2026/Media/MyFilms/overlaywatched.png",
+      "dest": "%Skin%\\PureVisionHD 1080 XMAS 2026\\Media\\MyFilms\\overlaywatched.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/PureVisionHD 1080 XMAS 2026/Media/MyFilms/overlaywubg.png",
+      "dest": "%Skin%\\PureVisionHD 1080 XMAS 2026\\Media\\MyFilms\\overlaywubg.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/PureVisionHD 1080 XMAS 2026/Media/MyFilms/trailer_led_green.png",
+      "dest": "%Skin%\\PureVisionHD 1080 XMAS 2026\\Media\\MyFilms\\trailer_led_green.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/PureVisionHD 1080 XMAS 2026/Media/MyFilms/trailer_led_red.png",
+      "dest": "%Skin%\\PureVisionHD 1080 XMAS 2026\\Media\\MyFilms\\trailer_led_red.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/PureVisionHD 1080 XMAS 2026/Media/MyFilms/trailer_led_yellow.png",
+      "dest": "%Skin%\\PureVisionHD 1080 XMAS 2026\\Media\\MyFilms\\trailer_led_yellow.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/PureVisionHD 1080 XMAS 2026/Media/MyFilms/UserRatingStarOff.png",
+      "dest": "%Skin%\\PureVisionHD 1080 XMAS 2026\\Media\\MyFilms\\UserRatingStarOff.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/PureVisionHD 1080 XMAS 2026/Media/MyFilms/UserRatingStarOn.png",
+      "dest": "%Skin%\\PureVisionHD 1080 XMAS 2026\\Media\\MyFilms\\UserRatingStarOn.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/PureVisionHD 1080 XMAS 2026/Media/MyFilms/LED-big/LED_big_Black.png",
+      "dest": "%Skin%\\PureVisionHD 1080 XMAS 2026\\Media\\MyFilms\\LED-big\\LED_big_Black.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/PureVisionHD 1080 XMAS 2026/Media/MyFilms/LED-big/LED_big_Blue.png",
+      "dest": "%Skin%\\PureVisionHD 1080 XMAS 2026\\Media\\MyFilms\\LED-big\\LED_big_Blue.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/PureVisionHD 1080 XMAS 2026/Media/MyFilms/LED-big/LED_big_Green.png",
+      "dest": "%Skin%\\PureVisionHD 1080 XMAS 2026\\Media\\MyFilms\\LED-big\\LED_big_Green.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/PureVisionHD 1080 XMAS 2026/Media/MyFilms/LED-big/LED_big_Red.png",
+      "dest": "%Skin%\\PureVisionHD 1080 XMAS 2026\\Media\\MyFilms\\LED-big\\LED_big_Red.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/PureVisionHD 1080 XMAS 2026/Media/MyFilms/LED-big/LED_big_Yellow.png",
+      "dest": "%Skin%\\PureVisionHD 1080 XMAS 2026\\Media\\MyFilms\\LED-big\\LED_big_Yellow.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/PureVisionHD 1080 XMAS 2026/Media/MyFilms/LED-Fidelity/led_frame_green.png",
+      "dest": "%Skin%\\PureVisionHD 1080 XMAS 2026\\Media\\MyFilms\\LED-Fidelity\\led_frame_green.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/PureVisionHD 1080 XMAS 2026/Media/MyFilms/LED-Fidelity/led_frame_red.png",
+      "dest": "%Skin%\\PureVisionHD 1080 XMAS 2026\\Media\\MyFilms\\LED-Fidelity\\led_frame_red.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/PureVisionHD 1080 XMAS 2026/Media/MyFilms/LED-Fidelity/led_frame_red_r.png",
+      "dest": "%Skin%\\PureVisionHD 1080 XMAS 2026\\Media\\MyFilms\\LED-Fidelity\\led_frame_red_r.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/PureVisionHD 1080 XMAS 2026/Media/MyFilms/LED-Fidelity/led_frame_yellow.png",
+      "dest": "%Skin%\\PureVisionHD 1080 XMAS 2026\\Media\\MyFilms\\LED-Fidelity\\led_frame_yellow.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/PureVisionHD 1080 XMAS 2026/Media/MyFilms/lED-small/led_small_blue.png",
+      "dest": "%Skin%\\PureVisionHD 1080 XMAS 2026\\Media\\MyFilms\\lED-small\\led_small_blue.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/PureVisionHD 1080 XMAS 2026/Media/MyFilms/lED-small/led_small_green.png",
+      "dest": "%Skin%\\PureVisionHD 1080 XMAS 2026\\Media\\MyFilms\\lED-small\\led_small_green.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/PureVisionHD 1080 XMAS 2026/Media/MyFilms/lED-small/led_small_red.png",
+      "dest": "%Skin%\\PureVisionHD 1080 XMAS 2026\\Media\\MyFilms\\lED-small\\led_small_red.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/PureVisionHD 1080 XMAS 2026/Media/MyFilms/lED-small/led_small_yellow.png",
+      "dest": "%Skin%\\PureVisionHD 1080 XMAS 2026\\Media\\MyFilms\\lED-small\\led_small_yellow.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/PureVisionHD 1080 XMAS 2026/Media/MyFilms/Others/trailer_is_available.png",
+      "dest": "%Skin%\\PureVisionHD 1080 XMAS 2026\\Media\\MyFilms\\Others\\trailer_is_available.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/PureVisionHD 1080 XMAS 2026/Media/MyFilms/Others/trailer_is_unavailable.png",
+      "dest": "%Skin%\\PureVisionHD 1080 XMAS 2026\\Media\\MyFilms\\Others\\trailer_is_unavailable.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/PureVisionHD 1080/MyFilms.xml",
+      "dest": "%Skin%\\PureVisionHD 1080\\MyFilms.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/PureVisionHD 1080/MyFilmsActors.xml",
+      "dest": "%Skin%\\PureVisionHD 1080\\MyFilmsActors.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/PureVisionHD 1080/MyFilmsActorsInfo.xml",
+      "dest": "%Skin%\\PureVisionHD 1080\\MyFilmsActorsInfo.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/PureVisionHD 1080/MyFilmsDetail.xml",
+      "dest": "%Skin%\\PureVisionHD 1080\\MyFilmsDetail.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/PureVisionHD 1080/MyFilmsDialogRating.xml",
+      "dest": "%Skin%\\PureVisionHD 1080\\MyFilmsDialogRating.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/PureVisionHD 1080/MyFilmsThumbs.xml",
+      "dest": "%Skin%\\PureVisionHD 1080\\MyFilmsThumbs.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/PureVisionHD 1080/Media/MyFilms/fanart_overlay_bottom.png",
+      "dest": "%Skin%\\PureVisionHD 1080\\Media\\MyFilms\\fanart_overlay_bottom.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/PureVisionHD 1080/Media/MyFilms/fanart_overlay_overall.png",
+      "dest": "%Skin%\\PureVisionHD 1080\\Media\\MyFilms\\fanart_overlay_overall.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/PureVisionHD 1080/Media/MyFilms/fanart_overlay_top.png",
+      "dest": "%Skin%\\PureVisionHD 1080\\Media\\MyFilms\\fanart_overlay_top.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/PureVisionHD 1080/Media/MyFilms/filmstrip.png",
+      "dest": "%Skin%\\PureVisionHD 1080\\Media\\MyFilms\\filmstrip.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/PureVisionHD 1080/Media/MyFilms/ledoff.png",
+      "dest": "%Skin%\\PureVisionHD 1080\\Media\\MyFilms\\ledoff.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/PureVisionHD 1080/Media/MyFilms/ledon.png",
+      "dest": "%Skin%\\PureVisionHD 1080\\Media\\MyFilms\\ledon.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/PureVisionHD 1080/Media/MyFilms/overlayunwatched.png",
+      "dest": "%Skin%\\PureVisionHD 1080\\Media\\MyFilms\\overlayunwatched.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/PureVisionHD 1080/Media/MyFilms/overlaywatched.png",
+      "dest": "%Skin%\\PureVisionHD 1080\\Media\\MyFilms\\overlaywatched.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/PureVisionHD 1080/Media/MyFilms/overlaywubg.png",
+      "dest": "%Skin%\\PureVisionHD 1080\\Media\\MyFilms\\overlaywubg.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/PureVisionHD 1080/Media/MyFilms/trailer_led_green.png",
+      "dest": "%Skin%\\PureVisionHD 1080\\Media\\MyFilms\\trailer_led_green.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/PureVisionHD 1080/Media/MyFilms/trailer_led_red.png",
+      "dest": "%Skin%\\PureVisionHD 1080\\Media\\MyFilms\\trailer_led_red.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/PureVisionHD 1080/Media/MyFilms/trailer_led_yellow.png",
+      "dest": "%Skin%\\PureVisionHD 1080\\Media\\MyFilms\\trailer_led_yellow.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/PureVisionHD 1080/Media/MyFilms/UserRatingStarOff.png",
+      "dest": "%Skin%\\PureVisionHD 1080\\Media\\MyFilms\\UserRatingStarOff.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/PureVisionHD 1080/Media/MyFilms/UserRatingStarOn.png",
+      "dest": "%Skin%\\PureVisionHD 1080\\Media\\MyFilms\\UserRatingStarOn.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/PureVisionHD 1080/Media/MyFilms/LED-big/LED_big_Black.png",
+      "dest": "%Skin%\\PureVisionHD 1080\\Media\\MyFilms\\LED-big\\LED_big_Black.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/PureVisionHD 1080/Media/MyFilms/LED-big/LED_big_Blue.png",
+      "dest": "%Skin%\\PureVisionHD 1080\\Media\\MyFilms\\LED-big\\LED_big_Blue.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/PureVisionHD 1080/Media/MyFilms/LED-big/LED_big_Green.png",
+      "dest": "%Skin%\\PureVisionHD 1080\\Media\\MyFilms\\LED-big\\LED_big_Green.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/PureVisionHD 1080/Media/MyFilms/LED-big/LED_big_Red.png",
+      "dest": "%Skin%\\PureVisionHD 1080\\Media\\MyFilms\\LED-big\\LED_big_Red.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/PureVisionHD 1080/Media/MyFilms/LED-big/LED_big_Yellow.png",
+      "dest": "%Skin%\\PureVisionHD 1080\\Media\\MyFilms\\LED-big\\LED_big_Yellow.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/PureVisionHD 1080/Media/MyFilms/LED-Fidelity/led_frame_green.png",
+      "dest": "%Skin%\\PureVisionHD 1080\\Media\\MyFilms\\LED-Fidelity\\led_frame_green.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/PureVisionHD 1080/Media/MyFilms/LED-Fidelity/led_frame_red.png",
+      "dest": "%Skin%\\PureVisionHD 1080\\Media\\MyFilms\\LED-Fidelity\\led_frame_red.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/PureVisionHD 1080/Media/MyFilms/LED-Fidelity/led_frame_red_r.png",
+      "dest": "%Skin%\\PureVisionHD 1080\\Media\\MyFilms\\LED-Fidelity\\led_frame_red_r.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/PureVisionHD 1080/Media/MyFilms/LED-Fidelity/led_frame_yellow.png",
+      "dest": "%Skin%\\PureVisionHD 1080\\Media\\MyFilms\\LED-Fidelity\\led_frame_yellow.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/PureVisionHD 1080/Media/MyFilms/lED-small/led_small_blue.png",
+      "dest": "%Skin%\\PureVisionHD 1080\\Media\\MyFilms\\lED-small\\led_small_blue.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/PureVisionHD 1080/Media/MyFilms/lED-small/led_small_green.png",
+      "dest": "%Skin%\\PureVisionHD 1080\\Media\\MyFilms\\lED-small\\led_small_green.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/PureVisionHD 1080/Media/MyFilms/lED-small/led_small_red.png",
+      "dest": "%Skin%\\PureVisionHD 1080\\Media\\MyFilms\\lED-small\\led_small_red.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/PureVisionHD 1080/Media/MyFilms/lED-small/led_small_yellow.png",
+      "dest": "%Skin%\\PureVisionHD 1080\\Media\\MyFilms\\lED-small\\led_small_yellow.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/PureVisionHD 1080/Media/MyFilms/Others/trailer_is_available.png",
+      "dest": "%Skin%\\PureVisionHD 1080\\Media\\MyFilms\\Others\\trailer_is_available.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/PureVisionHD 1080/Media/MyFilms/Others/trailer_is_unavailable.png",
+      "dest": "%Skin%\\PureVisionHD 1080\\Media\\MyFilms\\Others\\trailer_is_unavailable.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Reflex/MyFilms.xml",
+      "dest": "%Skin%\\Reflex\\MyFilms.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Reflex/MyFilmsActors.xml",
+      "dest": "%Skin%\\Reflex\\MyFilmsActors.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Reflex/MyFilmsActorsInfo.xml",
+      "dest": "%Skin%\\Reflex\\MyFilmsActorsInfo.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Reflex/MyFilmsDetail.xml",
+      "dest": "%Skin%\\Reflex\\MyFilmsDetail.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Reflex/MyFilmsDialogRating.xml",
+      "dest": "%Skin%\\Reflex\\MyFilmsDialogRating.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Reflex/MyFilmsThumbs.xml",
+      "dest": "%Skin%\\Reflex\\MyFilmsThumbs.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Reflex/Media/MyFilms/fanart_overlay_bottom.png",
+      "dest": "%Skin%\\Reflex\\Media\\MyFilms\\fanart_overlay_bottom.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Reflex/Media/MyFilms/fanart_overlay_overall.png",
+      "dest": "%Skin%\\Reflex\\Media\\MyFilms\\fanart_overlay_overall.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Reflex/Media/MyFilms/fanart_overlay_top.png",
+      "dest": "%Skin%\\Reflex\\Media\\MyFilms\\fanart_overlay_top.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Reflex/Media/MyFilms/filmstrip.png",
+      "dest": "%Skin%\\Reflex\\Media\\MyFilms\\filmstrip.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Reflex/Media/MyFilms/ledoff.png",
+      "dest": "%Skin%\\Reflex\\Media\\MyFilms\\ledoff.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Reflex/Media/MyFilms/ledon.png",
+      "dest": "%Skin%\\Reflex\\Media\\MyFilms\\ledon.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Reflex/Media/MyFilms/overlayunwatched.png",
+      "dest": "%Skin%\\Reflex\\Media\\MyFilms\\overlayunwatched.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Reflex/Media/MyFilms/overlaywatched.png",
+      "dest": "%Skin%\\Reflex\\Media\\MyFilms\\overlaywatched.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Reflex/Media/MyFilms/overlaywubg.png",
+      "dest": "%Skin%\\Reflex\\Media\\MyFilms\\overlaywubg.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Reflex/Media/MyFilms/trailer_led_green.png",
+      "dest": "%Skin%\\Reflex\\Media\\MyFilms\\trailer_led_green.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Reflex/Media/MyFilms/trailer_led_red.png",
+      "dest": "%Skin%\\Reflex\\Media\\MyFilms\\trailer_led_red.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Reflex/Media/MyFilms/trailer_led_yellow.png",
+      "dest": "%Skin%\\Reflex\\Media\\MyFilms\\trailer_led_yellow.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Reflex/Media/MyFilms/UserRatingStarOff.png",
+      "dest": "%Skin%\\Reflex\\Media\\MyFilms\\UserRatingStarOff.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Reflex/Media/MyFilms/UserRatingStarOn.png",
+      "dest": "%Skin%\\Reflex\\Media\\MyFilms\\UserRatingStarOn.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Reflex/Media/MyFilms/LED-big/LED_big_Black.png",
+      "dest": "%Skin%\\Reflex\\Media\\MyFilms\\LED-big\\LED_big_Black.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Reflex/Media/MyFilms/LED-big/LED_big_Blue.png",
+      "dest": "%Skin%\\Reflex\\Media\\MyFilms\\LED-big\\LED_big_Blue.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Reflex/Media/MyFilms/LED-big/LED_big_Green.png",
+      "dest": "%Skin%\\Reflex\\Media\\MyFilms\\LED-big\\LED_big_Green.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Reflex/Media/MyFilms/LED-big/LED_big_Red.png",
+      "dest": "%Skin%\\Reflex\\Media\\MyFilms\\LED-big\\LED_big_Red.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Reflex/Media/MyFilms/LED-big/LED_big_Yellow.png",
+      "dest": "%Skin%\\Reflex\\Media\\MyFilms\\LED-big\\LED_big_Yellow.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Reflex/Media/MyFilms/LED-Fidelity/led_frame_green.png",
+      "dest": "%Skin%\\Reflex\\Media\\MyFilms\\LED-Fidelity\\led_frame_green.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Reflex/Media/MyFilms/LED-Fidelity/led_frame_red.png",
+      "dest": "%Skin%\\Reflex\\Media\\MyFilms\\LED-Fidelity\\led_frame_red.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Reflex/Media/MyFilms/LED-Fidelity/led_frame_red_r.png",
+      "dest": "%Skin%\\Reflex\\Media\\MyFilms\\LED-Fidelity\\led_frame_red_r.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Reflex/Media/MyFilms/LED-Fidelity/led_frame_yellow.png",
+      "dest": "%Skin%\\Reflex\\Media\\MyFilms\\LED-Fidelity\\led_frame_yellow.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Reflex/Media/MyFilms/lED-small/led_small_blue.png",
+      "dest": "%Skin%\\Reflex\\Media\\MyFilms\\lED-small\\led_small_blue.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Reflex/Media/MyFilms/lED-small/led_small_green.png",
+      "dest": "%Skin%\\Reflex\\Media\\MyFilms\\lED-small\\led_small_green.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Reflex/Media/MyFilms/lED-small/led_small_red.png",
+      "dest": "%Skin%\\Reflex\\Media\\MyFilms\\lED-small\\led_small_red.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Reflex/Media/MyFilms/lED-small/led_small_yellow.png",
+      "dest": "%Skin%\\Reflex\\Media\\MyFilms\\lED-small\\led_small_yellow.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Reflex/Media/MyFilms/Others/trailer_is_available.png",
+      "dest": "%Skin%\\Reflex\\Media\\MyFilms\\Others\\trailer_is_available.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Reflex/Media/MyFilms/Others/trailer_is_unavailable.png",
+      "dest": "%Skin%\\Reflex\\Media\\MyFilms\\Others\\trailer_is_unavailable.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/StreamedMP/MyFilms.xml",
+      "dest": "%Skin%\\StreamedMP\\MyFilms.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/StreamedMP/MyFilmsActors.xml",
+      "dest": "%Skin%\\StreamedMP\\MyFilmsActors.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/StreamedMP/MyFilmsActorsInfo.xml",
+      "dest": "%Skin%\\StreamedMP\\MyFilmsActorsInfo.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/StreamedMP/MyFilmsDetail.xml",
+      "dest": "%Skin%\\StreamedMP\\MyFilmsDetail.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/StreamedMP/MyFilmsDialogRating.xml",
+      "dest": "%Skin%\\StreamedMP\\MyFilmsDialogRating.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/StreamedMP/MyFilmsThumbs.xml",
+      "dest": "%Skin%\\StreamedMP\\MyFilmsThumbs.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/StreamedMP/Media/MyFilms/fanart_overlay_bottom.png",
+      "dest": "%Skin%\\StreamedMP\\Media\\MyFilms\\fanart_overlay_bottom.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/StreamedMP/Media/MyFilms/fanart_overlay_overall.png",
+      "dest": "%Skin%\\StreamedMP\\Media\\MyFilms\\fanart_overlay_overall.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/StreamedMP/Media/MyFilms/fanart_overlay_top.png",
+      "dest": "%Skin%\\StreamedMP\\Media\\MyFilms\\fanart_overlay_top.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/StreamedMP/Media/MyFilms/filmstrip.png",
+      "dest": "%Skin%\\StreamedMP\\Media\\MyFilms\\filmstrip.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/StreamedMP/Media/MyFilms/ledoff.png",
+      "dest": "%Skin%\\StreamedMP\\Media\\MyFilms\\ledoff.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/StreamedMP/Media/MyFilms/ledon.png",
+      "dest": "%Skin%\\StreamedMP\\Media\\MyFilms\\ledon.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/StreamedMP/Media/MyFilms/overlayunwatched.png",
+      "dest": "%Skin%\\StreamedMP\\Media\\MyFilms\\overlayunwatched.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/StreamedMP/Media/MyFilms/overlaywatched.png",
+      "dest": "%Skin%\\StreamedMP\\Media\\MyFilms\\overlaywatched.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/StreamedMP/Media/MyFilms/overlaywubg.png",
+      "dest": "%Skin%\\StreamedMP\\Media\\MyFilms\\overlaywubg.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/StreamedMP/Media/MyFilms/trailer_led_green.png",
+      "dest": "%Skin%\\StreamedMP\\Media\\MyFilms\\trailer_led_green.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/StreamedMP/Media/MyFilms/trailer_led_red.png",
+      "dest": "%Skin%\\StreamedMP\\Media\\MyFilms\\trailer_led_red.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/StreamedMP/Media/MyFilms/trailer_led_yellow.png",
+      "dest": "%Skin%\\StreamedMP\\Media\\MyFilms\\trailer_led_yellow.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/StreamedMP/Media/MyFilms/UserRatingStarOff.png",
+      "dest": "%Skin%\\StreamedMP\\Media\\MyFilms\\UserRatingStarOff.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/StreamedMP/Media/MyFilms/UserRatingStarOn.png",
+      "dest": "%Skin%\\StreamedMP\\Media\\MyFilms\\UserRatingStarOn.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/StreamedMP/Media/MyFilms/LED-big/LED_big_Black.png",
+      "dest": "%Skin%\\StreamedMP\\Media\\MyFilms\\LED-big\\LED_big_Black.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/StreamedMP/Media/MyFilms/LED-big/LED_big_Blue.png",
+      "dest": "%Skin%\\StreamedMP\\Media\\MyFilms\\LED-big\\LED_big_Blue.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/StreamedMP/Media/MyFilms/LED-big/LED_big_Green.png",
+      "dest": "%Skin%\\StreamedMP\\Media\\MyFilms\\LED-big\\LED_big_Green.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/StreamedMP/Media/MyFilms/LED-big/LED_big_Red.png",
+      "dest": "%Skin%\\StreamedMP\\Media\\MyFilms\\LED-big\\LED_big_Red.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/StreamedMP/Media/MyFilms/LED-big/LED_big_Yellow.png",
+      "dest": "%Skin%\\StreamedMP\\Media\\MyFilms\\LED-big\\LED_big_Yellow.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/StreamedMP/Media/MyFilms/LED-Fidelity/led_frame_green.png",
+      "dest": "%Skin%\\StreamedMP\\Media\\MyFilms\\LED-Fidelity\\led_frame_green.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/StreamedMP/Media/MyFilms/LED-Fidelity/led_frame_red.png",
+      "dest": "%Skin%\\StreamedMP\\Media\\MyFilms\\LED-Fidelity\\led_frame_red.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/StreamedMP/Media/MyFilms/LED-Fidelity/led_frame_red_r.png",
+      "dest": "%Skin%\\StreamedMP\\Media\\MyFilms\\LED-Fidelity\\led_frame_red_r.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/StreamedMP/Media/MyFilms/LED-Fidelity/led_frame_yellow.png",
+      "dest": "%Skin%\\StreamedMP\\Media\\MyFilms\\LED-Fidelity\\led_frame_yellow.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/StreamedMP/Media/MyFilms/lED-small/led_small_blue.png",
+      "dest": "%Skin%\\StreamedMP\\Media\\MyFilms\\lED-small\\led_small_blue.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/StreamedMP/Media/MyFilms/lED-small/led_small_green.png",
+      "dest": "%Skin%\\StreamedMP\\Media\\MyFilms\\lED-small\\led_small_green.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/StreamedMP/Media/MyFilms/lED-small/led_small_red.png",
+      "dest": "%Skin%\\StreamedMP\\Media\\MyFilms\\lED-small\\led_small_red.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/StreamedMP/Media/MyFilms/lED-small/led_small_yellow.png",
+      "dest": "%Skin%\\StreamedMP\\Media\\MyFilms\\lED-small\\led_small_yellow.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/StreamedMP/Media/MyFilms/Others/trailer_is_available.png",
+      "dest": "%Skin%\\StreamedMP\\Media\\MyFilms\\Others\\trailer_is_available.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/StreamedMP/Media/MyFilms/Others/trailer_is_unavailable.png",
+      "dest": "%Skin%\\StreamedMP\\Media\\MyFilms\\Others\\trailer_is_unavailable.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Titan/MyFilms.xml",
+      "dest": "%Skin%\\Titan\\MyFilms.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Titan/MyFilmsActors.xml",
+      "dest": "%Skin%\\Titan\\MyFilmsActors.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Titan/MyFilmsActorsInfo.xml",
+      "dest": "%Skin%\\Titan\\MyFilmsActorsInfo.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Titan/MyFilmsDetail.xml",
+      "dest": "%Skin%\\Titan\\MyFilmsDetail.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Titan/MyFilmsDialogRating.xml",
+      "dest": "%Skin%\\Titan\\MyFilmsDialogRating.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Titan/MyFilmsThumbs.xml",
+      "dest": "%Skin%\\Titan\\MyFilmsThumbs.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Titan/Media/MyFilms/fanart_overlay_bottom.png",
+      "dest": "%Skin%\\Titan\\Media\\MyFilms\\fanart_overlay_bottom.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Titan/Media/MyFilms/fanart_overlay_overall.png",
+      "dest": "%Skin%\\Titan\\Media\\MyFilms\\fanart_overlay_overall.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Titan/Media/MyFilms/fanart_overlay_top.png",
+      "dest": "%Skin%\\Titan\\Media\\MyFilms\\fanart_overlay_top.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Titan/Media/MyFilms/filmstrip.png",
+      "dest": "%Skin%\\Titan\\Media\\MyFilms\\filmstrip.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Titan/Media/MyFilms/ledoff.png",
+      "dest": "%Skin%\\Titan\\Media\\MyFilms\\ledoff.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Titan/Media/MyFilms/ledon.png",
+      "dest": "%Skin%\\Titan\\Media\\MyFilms\\ledon.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Titan/Media/MyFilms/overlayunwatched.png",
+      "dest": "%Skin%\\Titan\\Media\\MyFilms\\overlayunwatched.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Titan/Media/MyFilms/overlaywatched.png",
+      "dest": "%Skin%\\Titan\\Media\\MyFilms\\overlaywatched.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Titan/Media/MyFilms/overlaywubg.png",
+      "dest": "%Skin%\\Titan\\Media\\MyFilms\\overlaywubg.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Titan/Media/MyFilms/trailer_led_green.png",
+      "dest": "%Skin%\\Titan\\Media\\MyFilms\\trailer_led_green.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Titan/Media/MyFilms/trailer_led_red.png",
+      "dest": "%Skin%\\Titan\\Media\\MyFilms\\trailer_led_red.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Titan/Media/MyFilms/trailer_led_yellow.png",
+      "dest": "%Skin%\\Titan\\Media\\MyFilms\\trailer_led_yellow.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Titan/Media/MyFilms/UserRatingStarOff.png",
+      "dest": "%Skin%\\Titan\\Media\\MyFilms\\UserRatingStarOff.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Titan/Media/MyFilms/UserRatingStarOn.png",
+      "dest": "%Skin%\\Titan\\Media\\MyFilms\\UserRatingStarOn.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Titan/Media/MyFilms/LED-big/LED_big_Black.png",
+      "dest": "%Skin%\\Titan\\Media\\MyFilms\\LED-big\\LED_big_Black.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Titan/Media/MyFilms/LED-big/LED_big_Blue.png",
+      "dest": "%Skin%\\Titan\\Media\\MyFilms\\LED-big\\LED_big_Blue.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Titan/Media/MyFilms/LED-big/LED_big_Green.png",
+      "dest": "%Skin%\\Titan\\Media\\MyFilms\\LED-big\\LED_big_Green.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Titan/Media/MyFilms/LED-big/LED_big_Red.png",
+      "dest": "%Skin%\\Titan\\Media\\MyFilms\\LED-big\\LED_big_Red.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Titan/Media/MyFilms/LED-big/LED_big_Yellow.png",
+      "dest": "%Skin%\\Titan\\Media\\MyFilms\\LED-big\\LED_big_Yellow.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Titan/Media/MyFilms/LED-Fidelity/led_frame_green.png",
+      "dest": "%Skin%\\Titan\\Media\\MyFilms\\LED-Fidelity\\led_frame_green.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Titan/Media/MyFilms/LED-Fidelity/led_frame_red.png",
+      "dest": "%Skin%\\Titan\\Media\\MyFilms\\LED-Fidelity\\led_frame_red.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Titan/Media/MyFilms/LED-Fidelity/led_frame_red_r.png",
+      "dest": "%Skin%\\Titan\\Media\\MyFilms\\LED-Fidelity\\led_frame_red_r.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Titan/Media/MyFilms/LED-Fidelity/led_frame_yellow.png",
+      "dest": "%Skin%\\Titan\\Media\\MyFilms\\LED-Fidelity\\led_frame_yellow.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Titan/Media/MyFilms/lED-small/led_small_blue.png",
+      "dest": "%Skin%\\Titan\\Media\\MyFilms\\lED-small\\led_small_blue.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Titan/Media/MyFilms/lED-small/led_small_green.png",
+      "dest": "%Skin%\\Titan\\Media\\MyFilms\\lED-small\\led_small_green.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Titan/Media/MyFilms/lED-small/led_small_red.png",
+      "dest": "%Skin%\\Titan\\Media\\MyFilms\\lED-small\\led_small_red.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Titan/Media/MyFilms/lED-small/led_small_yellow.png",
+      "dest": "%Skin%\\Titan\\Media\\MyFilms\\lED-small\\led_small_yellow.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Titan/Media/MyFilms/Others/trailer_is_available.png",
+      "dest": "%Skin%\\Titan\\Media\\MyFilms\\Others\\trailer_is_available.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Titan/Media/MyFilms/Others/trailer_is_unavailable.png",
+      "dest": "%Skin%\\Titan\\Media\\MyFilms\\Others\\trailer_is_unavailable.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/TITANIUS/MyFilms.xml",
+      "dest": "%Skin%\\TITANIUS\\MyFilms.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/TITANIUS/MyFilmsActors.xml",
+      "dest": "%Skin%\\TITANIUS\\MyFilmsActors.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/TITANIUS/MyFilmsActorsInfo.xml",
+      "dest": "%Skin%\\TITANIUS\\MyFilmsActorsInfo.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/TITANIUS/MyFilmsDetail.xml",
+      "dest": "%Skin%\\TITANIUS\\MyFilmsDetail.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/TITANIUS/MyFilmsDialogRating.xml",
+      "dest": "%Skin%\\TITANIUS\\MyFilmsDialogRating.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/TITANIUS/MyFilmsThumbs.xml",
+      "dest": "%Skin%\\TITANIUS\\MyFilmsThumbs.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/TITANIUS/Media/MyFilms/fanart_overlay_bottom.png",
+      "dest": "%Skin%\\TITANIUS\\Media\\MyFilms\\fanart_overlay_bottom.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/TITANIUS/Media/MyFilms/fanart_overlay_overall.png",
+      "dest": "%Skin%\\TITANIUS\\Media\\MyFilms\\fanart_overlay_overall.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/TITANIUS/Media/MyFilms/fanart_overlay_top.png",
+      "dest": "%Skin%\\TITANIUS\\Media\\MyFilms\\fanart_overlay_top.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/TITANIUS/Media/MyFilms/filmstrip.png",
+      "dest": "%Skin%\\TITANIUS\\Media\\MyFilms\\filmstrip.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/TITANIUS/Media/MyFilms/ledoff.png",
+      "dest": "%Skin%\\TITANIUS\\Media\\MyFilms\\ledoff.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/TITANIUS/Media/MyFilms/ledon.png",
+      "dest": "%Skin%\\TITANIUS\\Media\\MyFilms\\ledon.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/TITANIUS/Media/MyFilms/overlayunwatched.png",
+      "dest": "%Skin%\\TITANIUS\\Media\\MyFilms\\overlayunwatched.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/TITANIUS/Media/MyFilms/overlaywatched.png",
+      "dest": "%Skin%\\TITANIUS\\Media\\MyFilms\\overlaywatched.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/TITANIUS/Media/MyFilms/overlaywubg.png",
+      "dest": "%Skin%\\TITANIUS\\Media\\MyFilms\\overlaywubg.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/TITANIUS/Media/MyFilms/trailer_led_green.png",
+      "dest": "%Skin%\\TITANIUS\\Media\\MyFilms\\trailer_led_green.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/TITANIUS/Media/MyFilms/trailer_led_red.png",
+      "dest": "%Skin%\\TITANIUS\\Media\\MyFilms\\trailer_led_red.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/TITANIUS/Media/MyFilms/trailer_led_yellow.png",
+      "dest": "%Skin%\\TITANIUS\\Media\\MyFilms\\trailer_led_yellow.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/TITANIUS/Media/MyFilms/UserRatingStarOff.png",
+      "dest": "%Skin%\\TITANIUS\\Media\\MyFilms\\UserRatingStarOff.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/TITANIUS/Media/MyFilms/UserRatingStarOn.png",
+      "dest": "%Skin%\\TITANIUS\\Media\\MyFilms\\UserRatingStarOn.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/TITANIUS/Media/MyFilms/LED-big/LED_big_Black.png",
+      "dest": "%Skin%\\TITANIUS\\Media\\MyFilms\\LED-big\\LED_big_Black.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/TITANIUS/Media/MyFilms/LED-big/LED_big_Blue.png",
+      "dest": "%Skin%\\TITANIUS\\Media\\MyFilms\\LED-big\\LED_big_Blue.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/TITANIUS/Media/MyFilms/LED-big/LED_big_Green.png",
+      "dest": "%Skin%\\TITANIUS\\Media\\MyFilms\\LED-big\\LED_big_Green.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/TITANIUS/Media/MyFilms/LED-big/LED_big_Red.png",
+      "dest": "%Skin%\\TITANIUS\\Media\\MyFilms\\LED-big\\LED_big_Red.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/TITANIUS/Media/MyFilms/LED-big/LED_big_Yellow.png",
+      "dest": "%Skin%\\TITANIUS\\Media\\MyFilms\\LED-big\\LED_big_Yellow.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/TITANIUS/Media/MyFilms/LED-Fidelity/led_frame_green.png",
+      "dest": "%Skin%\\TITANIUS\\Media\\MyFilms\\LED-Fidelity\\led_frame_green.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/TITANIUS/Media/MyFilms/LED-Fidelity/led_frame_red.png",
+      "dest": "%Skin%\\TITANIUS\\Media\\MyFilms\\LED-Fidelity\\led_frame_red.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/TITANIUS/Media/MyFilms/LED-Fidelity/led_frame_red_r.png",
+      "dest": "%Skin%\\TITANIUS\\Media\\MyFilms\\LED-Fidelity\\led_frame_red_r.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/TITANIUS/Media/MyFilms/LED-Fidelity/led_frame_yellow.png",
+      "dest": "%Skin%\\TITANIUS\\Media\\MyFilms\\LED-Fidelity\\led_frame_yellow.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/TITANIUS/Media/MyFilms/lED-small/led_small_blue.png",
+      "dest": "%Skin%\\TITANIUS\\Media\\MyFilms\\lED-small\\led_small_blue.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/TITANIUS/Media/MyFilms/lED-small/led_small_green.png",
+      "dest": "%Skin%\\TITANIUS\\Media\\MyFilms\\lED-small\\led_small_green.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/TITANIUS/Media/MyFilms/lED-small/led_small_red.png",
+      "dest": "%Skin%\\TITANIUS\\Media\\MyFilms\\lED-small\\led_small_red.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/TITANIUS/Media/MyFilms/lED-small/led_small_yellow.png",
+      "dest": "%Skin%\\TITANIUS\\Media\\MyFilms\\lED-small\\led_small_yellow.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/TITANIUS/Media/MyFilms/Others/trailer_is_available.png",
+      "dest": "%Skin%\\TITANIUS\\Media\\MyFilms\\Others\\trailer_is_available.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/TITANIUS/Media/MyFilms/Others/trailer_is_unavailable.png",
+      "dest": "%Skin%\\TITANIUS\\Media\\MyFilms\\Others\\trailer_is_unavailable.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Xface/MyFilms.xml",
+      "dest": "%Skin%\\Xface\\MyFilms.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Xface/MyFilmsActors.xml",
+      "dest": "%Skin%\\Xface\\MyFilmsActors.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Xface/MyFilmsActorsInfo.xml",
+      "dest": "%Skin%\\Xface\\MyFilmsActorsInfo.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Xface/MyFilmsDetail.xml",
+      "dest": "%Skin%\\Xface\\MyFilmsDetail.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Xface/MyFilmsDialogRating.xml",
+      "dest": "%Skin%\\Xface\\MyFilmsDialogRating.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Xface/MyFilmsThumbs.xml",
+      "dest": "%Skin%\\Xface\\MyFilmsThumbs.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Xface/Media/MyFilms/fanart_overlay_bottom.png",
+      "dest": "%Skin%\\Xface\\Media\\MyFilms\\fanart_overlay_bottom.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Xface/Media/MyFilms/fanart_overlay_overall.png",
+      "dest": "%Skin%\\Xface\\Media\\MyFilms\\fanart_overlay_overall.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Xface/Media/MyFilms/fanart_overlay_top.png",
+      "dest": "%Skin%\\Xface\\Media\\MyFilms\\fanart_overlay_top.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Xface/Media/MyFilms/filmstrip.png",
+      "dest": "%Skin%\\Xface\\Media\\MyFilms\\filmstrip.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Xface/Media/MyFilms/ledoff.png",
+      "dest": "%Skin%\\Xface\\Media\\MyFilms\\ledoff.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Xface/Media/MyFilms/ledon.png",
+      "dest": "%Skin%\\Xface\\Media\\MyFilms\\ledon.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Xface/Media/MyFilms/overlayunwatched.png",
+      "dest": "%Skin%\\Xface\\Media\\MyFilms\\overlayunwatched.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Xface/Media/MyFilms/overlaywatched.png",
+      "dest": "%Skin%\\Xface\\Media\\MyFilms\\overlaywatched.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Xface/Media/MyFilms/overlaywubg.png",
+      "dest": "%Skin%\\Xface\\Media\\MyFilms\\overlaywubg.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Xface/Media/MyFilms/trailer_led_green.png",
+      "dest": "%Skin%\\Xface\\Media\\MyFilms\\trailer_led_green.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Xface/Media/MyFilms/trailer_led_red.png",
+      "dest": "%Skin%\\Xface\\Media\\MyFilms\\trailer_led_red.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Xface/Media/MyFilms/trailer_led_yellow.png",
+      "dest": "%Skin%\\Xface\\Media\\MyFilms\\trailer_led_yellow.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Xface/Media/MyFilms/UserRatingStarOff.png",
+      "dest": "%Skin%\\Xface\\Media\\MyFilms\\UserRatingStarOff.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Xface/Media/MyFilms/UserRatingStarOn.png",
+      "dest": "%Skin%\\Xface\\Media\\MyFilms\\UserRatingStarOn.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Xface/Media/MyFilms/LED-big/LED_big_Black.png",
+      "dest": "%Skin%\\Xface\\Media\\MyFilms\\LED-big\\LED_big_Black.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Xface/Media/MyFilms/LED-big/LED_big_Blue.png",
+      "dest": "%Skin%\\Xface\\Media\\MyFilms\\LED-big\\LED_big_Blue.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Xface/Media/MyFilms/LED-big/LED_big_Green.png",
+      "dest": "%Skin%\\Xface\\Media\\MyFilms\\LED-big\\LED_big_Green.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Xface/Media/MyFilms/LED-big/LED_big_Red.png",
+      "dest": "%Skin%\\Xface\\Media\\MyFilms\\LED-big\\LED_big_Red.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Xface/Media/MyFilms/LED-big/LED_big_Yellow.png",
+      "dest": "%Skin%\\Xface\\Media\\MyFilms\\LED-big\\LED_big_Yellow.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Xface/Media/MyFilms/LED-Fidelity/led_frame_green.png",
+      "dest": "%Skin%\\Xface\\Media\\MyFilms\\LED-Fidelity\\led_frame_green.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Xface/Media/MyFilms/LED-Fidelity/led_frame_red.png",
+      "dest": "%Skin%\\Xface\\Media\\MyFilms\\LED-Fidelity\\led_frame_red.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Xface/Media/MyFilms/LED-Fidelity/led_frame_red_r.png",
+      "dest": "%Skin%\\Xface\\Media\\MyFilms\\LED-Fidelity\\led_frame_red_r.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Xface/Media/MyFilms/LED-Fidelity/led_frame_yellow.png",
+      "dest": "%Skin%\\Xface\\Media\\MyFilms\\LED-Fidelity\\led_frame_yellow.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Xface/Media/MyFilms/lED-small/led_small_blue.png",
+      "dest": "%Skin%\\Xface\\Media\\MyFilms\\lED-small\\led_small_blue.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Xface/Media/MyFilms/lED-small/led_small_green.png",
+      "dest": "%Skin%\\Xface\\Media\\MyFilms\\lED-small\\led_small_green.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Xface/Media/MyFilms/lED-small/led_small_red.png",
+      "dest": "%Skin%\\Xface\\Media\\MyFilms\\lED-small\\led_small_red.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Xface/Media/MyFilms/lED-small/led_small_yellow.png",
+      "dest": "%Skin%\\Xface\\Media\\MyFilms\\lED-small\\led_small_yellow.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Xface/Media/MyFilms/Others/trailer_is_available.png",
+      "dest": "%Skin%\\Xface\\Media\\MyFilms\\Others\\trailer_is_available.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Xface/Media/MyFilms/Others/trailer_is_unavailable.png",
+      "dest": "%Skin%\\Xface\\Media\\MyFilms\\Others\\trailer_is_unavailable.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/XFactor/MyFilms.xml",
+      "dest": "%Skin%\\XFactor\\MyFilms.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/XFactor/MyFilmsActors.xml",
+      "dest": "%Skin%\\XFactor\\MyFilmsActors.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/XFactor/MyFilmsActorsInfo.xml",
+      "dest": "%Skin%\\XFactor\\MyFilmsActorsInfo.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/XFactor/MyFilmsDetail.xml",
+      "dest": "%Skin%\\XFactor\\MyFilmsDetail.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/XFactor/MyFilmsDialogRating.xml",
+      "dest": "%Skin%\\XFactor\\MyFilmsDialogRating.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/XFactor/MyFilmsThumbs.xml",
+      "dest": "%Skin%\\XFactor\\MyFilmsThumbs.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/XFactor/Media/MyFilms/fanart_overlay_bottom.png",
+      "dest": "%Skin%\\XFactor\\Media\\MyFilms\\fanart_overlay_bottom.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/XFactor/Media/MyFilms/fanart_overlay_overall.png",
+      "dest": "%Skin%\\XFactor\\Media\\MyFilms\\fanart_overlay_overall.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/XFactor/Media/MyFilms/fanart_overlay_top.png",
+      "dest": "%Skin%\\XFactor\\Media\\MyFilms\\fanart_overlay_top.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/XFactor/Media/MyFilms/filmstrip.png",
+      "dest": "%Skin%\\XFactor\\Media\\MyFilms\\filmstrip.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/XFactor/Media/MyFilms/ledoff.png",
+      "dest": "%Skin%\\XFactor\\Media\\MyFilms\\ledoff.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/XFactor/Media/MyFilms/ledon.png",
+      "dest": "%Skin%\\XFactor\\Media\\MyFilms\\ledon.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/XFactor/Media/MyFilms/overlayunwatched.png",
+      "dest": "%Skin%\\XFactor\\Media\\MyFilms\\overlayunwatched.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/XFactor/Media/MyFilms/overlaywatched.png",
+      "dest": "%Skin%\\XFactor\\Media\\MyFilms\\overlaywatched.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/XFactor/Media/MyFilms/overlaywubg.png",
+      "dest": "%Skin%\\XFactor\\Media\\MyFilms\\overlaywubg.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/XFactor/Media/MyFilms/trailer_led_green.png",
+      "dest": "%Skin%\\XFactor\\Media\\MyFilms\\trailer_led_green.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/XFactor/Media/MyFilms/trailer_led_red.png",
+      "dest": "%Skin%\\XFactor\\Media\\MyFilms\\trailer_led_red.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/XFactor/Media/MyFilms/trailer_led_yellow.png",
+      "dest": "%Skin%\\XFactor\\Media\\MyFilms\\trailer_led_yellow.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/XFactor/Media/MyFilms/UserRatingStarOff.png",
+      "dest": "%Skin%\\XFactor\\Media\\MyFilms\\UserRatingStarOff.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/XFactor/Media/MyFilms/UserRatingStarOn.png",
+      "dest": "%Skin%\\XFactor\\Media\\MyFilms\\UserRatingStarOn.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/XFactor/Media/MyFilms/LED-big/LED_big_Black.png",
+      "dest": "%Skin%\\XFactor\\Media\\MyFilms\\LED-big\\LED_big_Black.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/XFactor/Media/MyFilms/LED-big/LED_big_Blue.png",
+      "dest": "%Skin%\\XFactor\\Media\\MyFilms\\LED-big\\LED_big_Blue.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/XFactor/Media/MyFilms/LED-big/LED_big_Green.png",
+      "dest": "%Skin%\\XFactor\\Media\\MyFilms\\LED-big\\LED_big_Green.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/XFactor/Media/MyFilms/LED-big/LED_big_Red.png",
+      "dest": "%Skin%\\XFactor\\Media\\MyFilms\\LED-big\\LED_big_Red.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/XFactor/Media/MyFilms/LED-big/LED_big_Yellow.png",
+      "dest": "%Skin%\\XFactor\\Media\\MyFilms\\LED-big\\LED_big_Yellow.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/XFactor/Media/MyFilms/LED-Fidelity/led_frame_green.png",
+      "dest": "%Skin%\\XFactor\\Media\\MyFilms\\LED-Fidelity\\led_frame_green.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/XFactor/Media/MyFilms/LED-Fidelity/led_frame_red.png",
+      "dest": "%Skin%\\XFactor\\Media\\MyFilms\\LED-Fidelity\\led_frame_red.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/XFactor/Media/MyFilms/LED-Fidelity/led_frame_red_r.png",
+      "dest": "%Skin%\\XFactor\\Media\\MyFilms\\LED-Fidelity\\led_frame_red_r.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/XFactor/Media/MyFilms/LED-Fidelity/led_frame_yellow.png",
+      "dest": "%Skin%\\XFactor\\Media\\MyFilms\\LED-Fidelity\\led_frame_yellow.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/XFactor/Media/MyFilms/lED-small/led_small_blue.png",
+      "dest": "%Skin%\\XFactor\\Media\\MyFilms\\lED-small\\led_small_blue.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/XFactor/Media/MyFilms/lED-small/led_small_green.png",
+      "dest": "%Skin%\\XFactor\\Media\\MyFilms\\lED-small\\led_small_green.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/XFactor/Media/MyFilms/lED-small/led_small_red.png",
+      "dest": "%Skin%\\XFactor\\Media\\MyFilms\\lED-small\\led_small_red.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/XFactor/Media/MyFilms/lED-small/led_small_yellow.png",
+      "dest": "%Skin%\\XFactor\\Media\\MyFilms\\lED-small\\led_small_yellow.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/XFactor/Media/MyFilms/Others/trailer_is_available.png",
+      "dest": "%Skin%\\XFactor\\Media\\MyFilms\\Others\\trailer_is_available.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/XFactor/Media/MyFilms/Others/trailer_is_unavailable.png",
+      "dest": "%Skin%\\XFactor\\Media\\MyFilms\\Others\\trailer_is_unavailable.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Xtreme/MyFilms.xml",
+      "dest": "%Skin%\\Xtreme\\MyFilms.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Xtreme/MyFilmsActors.xml",
+      "dest": "%Skin%\\Xtreme\\MyFilmsActors.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Xtreme/MyFilmsActorsInfo.xml",
+      "dest": "%Skin%\\Xtreme\\MyFilmsActorsInfo.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Xtreme/MyFilmsDetail.xml",
+      "dest": "%Skin%\\Xtreme\\MyFilmsDetail.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Xtreme/MyFilmsDialogRating.xml",
+      "dest": "%Skin%\\Xtreme\\MyFilmsDialogRating.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Xtreme/MyFilmsThumbs.xml",
+      "dest": "%Skin%\\Xtreme\\MyFilmsThumbs.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Xtreme/Media/MyFilms/fanart_overlay_bottom.png",
+      "dest": "%Skin%\\Xtreme\\Media\\MyFilms\\fanart_overlay_bottom.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Xtreme/Media/MyFilms/fanart_overlay_overall.png",
+      "dest": "%Skin%\\Xtreme\\Media\\MyFilms\\fanart_overlay_overall.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Xtreme/Media/MyFilms/fanart_overlay_top.png",
+      "dest": "%Skin%\\Xtreme\\Media\\MyFilms\\fanart_overlay_top.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Xtreme/Media/MyFilms/filmstrip.png",
+      "dest": "%Skin%\\Xtreme\\Media\\MyFilms\\filmstrip.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Xtreme/Media/MyFilms/ledoff.png",
+      "dest": "%Skin%\\Xtreme\\Media\\MyFilms\\ledoff.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Xtreme/Media/MyFilms/ledon.png",
+      "dest": "%Skin%\\Xtreme\\Media\\MyFilms\\ledon.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Xtreme/Media/MyFilms/overlayunwatched.png",
+      "dest": "%Skin%\\Xtreme\\Media\\MyFilms\\overlayunwatched.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Xtreme/Media/MyFilms/overlaywatched.png",
+      "dest": "%Skin%\\Xtreme\\Media\\MyFilms\\overlaywatched.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Xtreme/Media/MyFilms/overlaywubg.png",
+      "dest": "%Skin%\\Xtreme\\Media\\MyFilms\\overlaywubg.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Xtreme/Media/MyFilms/trailer_led_green.png",
+      "dest": "%Skin%\\Xtreme\\Media\\MyFilms\\trailer_led_green.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Xtreme/Media/MyFilms/trailer_led_red.png",
+      "dest": "%Skin%\\Xtreme\\Media\\MyFilms\\trailer_led_red.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Xtreme/Media/MyFilms/trailer_led_yellow.png",
+      "dest": "%Skin%\\Xtreme\\Media\\MyFilms\\trailer_led_yellow.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Xtreme/Media/MyFilms/UserRatingStarOff.png",
+      "dest": "%Skin%\\Xtreme\\Media\\MyFilms\\UserRatingStarOff.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Xtreme/Media/MyFilms/UserRatingStarOn.png",
+      "dest": "%Skin%\\Xtreme\\Media\\MyFilms\\UserRatingStarOn.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Xtreme/Media/MyFilms/LED-big/LED_big_Black.png",
+      "dest": "%Skin%\\Xtreme\\Media\\MyFilms\\LED-big\\LED_big_Black.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Xtreme/Media/MyFilms/LED-big/LED_big_Blue.png",
+      "dest": "%Skin%\\Xtreme\\Media\\MyFilms\\LED-big\\LED_big_Blue.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Xtreme/Media/MyFilms/LED-big/LED_big_Green.png",
+      "dest": "%Skin%\\Xtreme\\Media\\MyFilms\\LED-big\\LED_big_Green.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Xtreme/Media/MyFilms/LED-big/LED_big_Red.png",
+      "dest": "%Skin%\\Xtreme\\Media\\MyFilms\\LED-big\\LED_big_Red.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Xtreme/Media/MyFilms/LED-big/LED_big_Yellow.png",
+      "dest": "%Skin%\\Xtreme\\Media\\MyFilms\\LED-big\\LED_big_Yellow.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Xtreme/Media/MyFilms/LED-Fidelity/led_frame_green.png",
+      "dest": "%Skin%\\Xtreme\\Media\\MyFilms\\LED-Fidelity\\led_frame_green.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Xtreme/Media/MyFilms/LED-Fidelity/led_frame_red.png",
+      "dest": "%Skin%\\Xtreme\\Media\\MyFilms\\LED-Fidelity\\led_frame_red.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Xtreme/Media/MyFilms/LED-Fidelity/led_frame_red_r.png",
+      "dest": "%Skin%\\Xtreme\\Media\\MyFilms\\LED-Fidelity\\led_frame_red_r.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Xtreme/Media/MyFilms/LED-Fidelity/led_frame_yellow.png",
+      "dest": "%Skin%\\Xtreme\\Media\\MyFilms\\LED-Fidelity\\led_frame_yellow.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Xtreme/Media/MyFilms/lED-small/led_small_blue.png",
+      "dest": "%Skin%\\Xtreme\\Media\\MyFilms\\lED-small\\led_small_blue.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Xtreme/Media/MyFilms/lED-small/led_small_green.png",
+      "dest": "%Skin%\\Xtreme\\Media\\MyFilms\\lED-small\\led_small_green.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Xtreme/Media/MyFilms/lED-small/led_small_red.png",
+      "dest": "%Skin%\\Xtreme\\Media\\MyFilms\\lED-small\\led_small_red.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Xtreme/Media/MyFilms/lED-small/led_small_yellow.png",
+      "dest": "%Skin%\\Xtreme\\Media\\MyFilms\\lED-small\\led_small_yellow.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Xtreme/Media/MyFilms/Others/trailer_is_available.png",
+      "dest": "%Skin%\\Xtreme\\Media\\MyFilms\\Others\\trailer_is_available.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Xtreme/Media/MyFilms/Others/trailer_is_unavailable.png",
+      "dest": "%Skin%\\Xtreme\\Media\\MyFilms\\Others\\trailer_is_unavailable.png",
+      "update": "NeverOverwrite"
+    }
+  ]
+}
