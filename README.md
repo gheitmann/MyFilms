@@ -1,7 +1,6 @@
 # My Films for MediaPortal 1.39
 
 
-Per-skin MyFilms layouts (MyFilms.xml, MyFilmsActors.xml, MyFilmsActorsInfo.xml, MyFilmsDetail.xml, MyFilmsDialogRating.xml, MyFilmsThumbs.xml) for all 26 selectable MediaPortal 1.39 skins are included; package 6.1.5.0.
 My Films (MyFilms) is a movie catalog plugin for MediaPortal: it manages a movie
 database (Ant Movie Catalog XML / AMCUpdater), shows details, covers, fanart,
 trailers and subtitles, and integrates with Trakt, OnlineVideos and SubCentral.
@@ -44,6 +43,8 @@ This repository is an **unofficial MediaPortal 1.39 port** of My Films 6.1.2
 - 6.1.4.0: `GetUserOnlineStatus` reads the Trakt account state via reflection,
   so MyFilms initializes with the Trakt 6.x plugin (its `ConnectionState` enum
   lives in `TraktAPI.Enums` instead of the old `TraktPlugin.TraktAPI.Enums`).
+
+- 6.1.5.1: package no longer ships `%Skin%` files. The per-skin MyFilms layouts and media (MyFilms.xml, MyFilmsActors.xml, MyFilmsActorsInfo.xml, MyFilmsDetail.xml, MyFilmsDialogRating.xml, MyFilmsThumbs.xml, Media/MyFilms/*) are owned by the 1.39 skin packages (Titan and DefaultWideHD in the MediaPortal-1 `titan-overhaul` branch); the generated `Skins/` tree and `tools/generate_skins.py` were removed. The package ships the 15 plugin files (7 under `%Plugins%\Windows`, 8 language files under `%Language%\MyFilms`).
 
 ## Verification
 
