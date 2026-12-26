@@ -71,3 +71,15 @@ Notes:
   packages from the upstream installer are not included.
 
 Origin and licence: see `NOTICE.md`.
+
+<!-- final-verification-screenshots -->
+## Screenshots
+
+Curated screenshots from the MediaPortal 1.39 end-to-end verification (MyFilms, x64, seeded test data):
+
+| Skin | View | Screenshot |
+| --- | --- | --- |
+| Apollo | Main window | ![MyFilms – Apollo – Main window](docs/screenshots/x64-Apollo-main-01.png) |
+| Apollo | Interaction state | ![MyFilms – Apollo – Interaction state](docs/screenshots/x64-Apollo-interact-02.png) |
+| Athena | Main window | ![MyFilms – Athena – Main window](docs/screenshots/x64-Athena-main-01.png) |
+| Athena | Interaction state | ![MyFilms – Athena – Interaction state](docs/screenshots/x64-Athena-interact-02.png) |
