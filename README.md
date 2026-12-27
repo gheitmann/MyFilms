@@ -46,6 +46,18 @@ This repository is an **unofficial MediaPortal 1.39 port** of My Films 6.1.2
 
 - 6.1.5.1: package no longer ships `%Skin%` files. The per-skin MyFilms layouts and media (MyFilms.xml, MyFilmsActors.xml, MyFilmsActorsInfo.xml, MyFilmsDetail.xml, MyFilmsDialogRating.xml, MyFilmsThumbs.xml, Media/MyFilms/*) are owned by the 1.39 skin packages (Titan and DefaultWideHD in the MediaPortal-1 `titan-overhaul` branch); the generated `Skins/` tree and `tools/generate_skins.py` were removed. The package ships the 15 plugin files (7 under `%Plugins%\Windows`, 8 language files under `%Language%\MyFilms`).
 
+- 6.1.5.2: `TraktSettings.UserLogins` (Trakt 5.x API) wrapped in a
+  `MissingMethodException` guard - not sufficient, because the CLR resolves the
+  missing member while compiling the method, so the exception is raised before
+  the guard can run. Superseded by 6.1.5.3.
+
+- 6.1.5.3: `Helper.GetTraktUserList()` and `Helper.ChangeTraktUser()` read
+  `TraktSettings.UserLogins` (and the login list) late-bound via reflection and
+  return an empty list / false when the member does not exist. With the
+  MediaPortal 1.39 TraktPlugin 6.0.x `Load_Config()`/`OnPageLoad()` no longer
+  abort with a `MissingMethodException`, so the movie list is built and the
+  MyFilms facade is filled again.
+
 ## Verification
 
 | Check | Result |
@@ -71,3 +83,15 @@ Notes:
   packages from the upstream installer are not included.
 
 Origin and licence: see `NOTICE.md`.
+
+<!-- final-verification-screenshots -->
+## Screenshots
+
+Curated fullscreen screenshots from the MediaPortal 1.39 end-to-end verification (MyFilms, x64, 1920x1080, seeded test data):
+
+| Skin | View | Screenshot |
+| --- | --- | --- |
+| Apollo | Interaction state | ![MyFilms - Apollo - Interaction state](docs/screenshots/x64-Apollo-interact-02.png) |
+| Apollo | Main window | ![MyFilms - Apollo - Main window](docs/screenshots/x64-Apollo-main-01.png) |
+| Ares | Interaction state | ![MyFilms - Ares - Interaction state](docs/screenshots/x64-Ares-interact-02.png) |
+| Ares | Main window | ![MyFilms - Ares - Main window](docs/screenshots/x64-Ares-main-01.png) |
