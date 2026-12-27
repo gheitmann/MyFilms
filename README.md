@@ -87,11 +87,9 @@ Origin and licence: see `NOTICE.md`.
 <!-- final-verification-screenshots -->
 ## Screenshots
 
-Curated fullscreen screenshots from the MediaPortal 1.39 end-to-end verification (MyFilms, x64, 1920x1080, seeded test data):
+Curated fullscreen screenshots from the MediaPortal 1.39 end-to-end verification (MyFilms, x64, 1920x1080, neutral demo data):
 
 | Skin | View | Screenshot |
 | --- | --- | --- |
-| Apollo | Interaction state | ![MyFilms - Apollo - Interaction state](docs/screenshots/x64-Apollo-interact-02.png) |
 | Apollo | Main window | ![MyFilms - Apollo - Main window](docs/screenshots/x64-Apollo-main-01.png) |
-| Ares | Interaction state | ![MyFilms - Ares - Interaction state](docs/screenshots/x64-Ares-interact-02.png) |
 | Ares | Main window | ![MyFilms - Ares - Main window](docs/screenshots/x64-Ares-main-01.png) |
