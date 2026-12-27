@@ -955,29 +955,96 @@ namespace MyFilmsPlugin.Utils
 
     internal static List<string> GetTraktUserList() // only available with Trakt 1.3.1+
     {
-      // List<global::TraktPlugin.TraktAPI.DataStructures.TraktAuthentication> userlist = new List<TraktAuthentication>();
+      // TraktSettings.UserLogins (List<TraktAuthentication>) exists up to the
+      // Trakt 5.x API only. The MediaPortal 1.39 TraktPlugin 6.0.x no longer
+      // ships it, and a compile-time call would make the JIT throw a
+      // MissingMethodException at Load_Config()/OnPageLoad() before the facade
+      // is filled. Read the member late-bound instead.
       var userlist = new List<string>();
-      if (IsTraktAvailableAndEnabled)
+      if (!IsTraktAvailableAndEnabled)
+        return null;
+      try
       {
-        if (ExternalPlugins::TraktPlugin.TraktSettings.UserLogins.Count > 0) userlist.AddRange(ExternalPlugins::TraktPlugin.TraktSettings.UserLogins.Select(user => user.Username));
+        object logins = GetTraktStaticMember("UserLogins");
+        var enumerable = logins as System.Collections.IEnumerable;
+        if (enumerable == null)
+          return userlist;
+        foreach (object login in enumerable)
+        {
+          if (login == null) continue;
+          PropertyInfo nameProperty = login.GetType().GetProperty("Username");
+          if (nameProperty != null)
+          {
+            object name = nameProperty.GetValue(login, null);
+            if (name != null) userlist.Add(name.ToString());
+          }
+        }
         return userlist;
       }
-      return null;
+      catch (Exception)
+      {
+        return userlist;
+      }
     }
 
     internal static bool ChangeTraktUser(string newUserName)
     {
-      if (ExternalPlugins::TraktPlugin.TraktSettings.UserLogins.Count == 0) return false;
-
-      foreach (var userlogin in ExternalPlugins::TraktPlugin.TraktSettings.UserLogins.Where(userlogin => userlogin.Username == newUserName))
+      // Trakt 6.0.x (MediaPortal 1.39) has no multi-login support any more:
+      // without the UserLogins/Password members there is nothing to switch.
+      try
       {
-        ExternalPlugins::TraktPlugin.TraktSettings.AccountStatus = ConnectionState.Pending;
-        ExternalPlugins::TraktPlugin.TraktSettings.Username = userlogin.Username;
-        ExternalPlugins::TraktPlugin.TraktSettings.Password = userlogin.Password;
-        if (ExternalPlugins::TraktPlugin.TraktSettings.AccountStatus == ConnectionState.Connected)
-          return true;
+        var logins = GetTraktStaticMember("UserLogins") as System.Collections.IEnumerable;
+        if (logins == null) return false;
+        foreach (object login in logins)
+        {
+          if (login == null) continue;
+          PropertyInfo nameProperty = login.GetType().GetProperty("Username");
+          PropertyInfo passwordProperty = login.GetType().GetProperty("Password");
+          if (nameProperty == null || passwordProperty == null) continue;
+          object name = nameProperty.GetValue(login, null);
+          if (name == null || name.ToString() != newUserName) continue;
+          if (!SetTraktStaticMember("AccountStatus", Enum.Parse(GetTraktSettingsType().GetProperty("AccountStatus").PropertyType, "Pending"))) return false;
+          if (!SetTraktStaticMember("Username", name.ToString())) return false;
+          if (!SetTraktStaticMember("Password", passwordProperty.GetValue(login, null))) return false;
+          object status = GetTraktStaticMember("AccountStatus");
+          return status != null && status.ToString() == "Connected";
+        }
+      }
+      catch (Exception)
+      {
+        return false;
       }
       return false;
+    }
+
+    private static Type GetTraktSettingsType()
+    {
+      Assembly traktAssembly = AppDomain.CurrentDomain.GetAssemblies()
+        .FirstOrDefault(a => a.GetName().Name == "TraktPlugin");
+      if (traktAssembly == null)
+      {
+        try { traktAssembly = Assembly.Load("TraktPlugin"); }
+        catch (Exception) { traktAssembly = null; }
+      }
+      return traktAssembly == null ? null : traktAssembly.GetType("TraktPlugin.TraktSettings");
+    }
+
+    private static object GetTraktStaticMember(string memberName)
+    {
+      Type settingsType = GetTraktSettingsType();
+      if (settingsType == null) return null;
+      PropertyInfo property = settingsType.GetProperty(memberName, BindingFlags.Public | BindingFlags.Static);
+      return property == null ? null : property.GetValue(null, null);
+    }
+
+    private static bool SetTraktStaticMember(string memberName, object value)
+    {
+      Type settingsType = GetTraktSettingsType();
+      if (settingsType == null) return false;
+      PropertyInfo property = settingsType.GetProperty(memberName, BindingFlags.Public | BindingFlags.Static);
+      if (property == null || !property.CanWrite) return false;
+      property.SetValue(null, value, null);
+      return true;
     }
 
     private static string GetTraktSetting(string propertyName)

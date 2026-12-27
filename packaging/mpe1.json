@@ -1,92 +1,92 @@
 {
-  "name": "MyFilms",
-  "id": "c4f1a7d2-5b3e-4a9c-8d6f-2e1b0a9c8d7e",
-  "version": [
-    6,
-    1,
-    5,
-    1
-  ],
-  "author": "Guzzi; 1.39 port by gheitmann",
-  "homepage": "https://github.com/gheitmann/MyFilms",
-  "forum_page": "https://github.com/gheitmann/MyFilms",
-  "description": "My Films movie catalog plugin for MediaPortal 1.39.",
-  "release_date": "2026-12-25T00:00:00",
-  "files": [
-    {
-      "local": "_other/%Language%/MyFilms/strings_cs.xml",
-      "dest": "%Language%\\MyFilms\\strings_cs.xml",
-      "update": "AlwaysOverwrite"
-    },
-    {
-      "local": "_other/%Language%/MyFilms/strings_de.xml",
-      "dest": "%Language%\\MyFilms\\strings_de.xml",
-      "update": "AlwaysOverwrite"
-    },
-    {
-      "local": "_other/%Language%/MyFilms/strings_en.xml",
-      "dest": "%Language%\\MyFilms\\strings_en.xml",
-      "update": "AlwaysOverwrite"
-    },
-    {
-      "local": "_other/%Language%/MyFilms/strings_es.xml",
-      "dest": "%Language%\\MyFilms\\strings_es.xml",
-      "update": "AlwaysOverwrite"
-    },
-    {
-      "local": "_other/%Language%/MyFilms/strings_fr.xml",
-      "dest": "%Language%\\MyFilms\\strings_fr.xml",
-      "update": "AlwaysOverwrite"
-    },
-    {
-      "local": "_other/%Language%/MyFilms/strings_hu.xml",
-      "dest": "%Language%\\MyFilms\\strings_hu.xml",
-      "update": "AlwaysOverwrite"
-    },
-    {
-      "local": "_other/%Language%/MyFilms/strings_it.xml",
-      "dest": "%Language%\\MyFilms\\strings_it.xml",
-      "update": "AlwaysOverwrite"
-    },
-    {
-      "local": "_other/%Language%/MyFilms/strings_sk.xml",
-      "dest": "%Language%\\MyFilms\\strings_sk.xml",
-      "update": "AlwaysOverwrite"
-    },
-    {
-      "local": "_other/%Plugins%/Windows/GoogleTranslateAPI.dll",
-      "dest": "%Plugins%\\Windows\\GoogleTranslateAPI.dll",
-      "update": "AlwaysOverwrite"
-    },
-    {
-      "local": "_other/%Plugins%/Windows/Grabber.dll",
-      "dest": "%Plugins%\\Windows\\Grabber.dll",
-      "update": "AlwaysOverwrite"
-    },
-    {
-      "local": "_other/%Plugins%/Windows/Grabber.dll.config",
-      "dest": "%Plugins%\\Windows\\Grabber.dll.config",
-      "update": "AlwaysOverwrite"
-    },
-    {
-      "local": "_other/%Plugins%/Windows/MyFilms.dll",
-      "dest": "%Plugins%\\Windows\\MyFilms.dll",
-      "update": "AlwaysOverwrite"
-    },
-    {
-      "local": "_other/%Plugins%/Windows/MyFilms.dll.config",
-      "dest": "%Plugins%\\Windows\\MyFilms.dll.config",
-      "update": "AlwaysOverwrite"
-    },
-    {
-      "local": "_other/%Plugins%/Windows/RestSharp.dll",
-      "dest": "%Plugins%\\Windows\\RestSharp.dll",
-      "update": "AlwaysOverwrite"
-    },
-    {
-      "local": "_other/%Plugins%/Windows/TaskScheduler.dll",
-      "dest": "%Plugins%\\Windows\\TaskScheduler.dll",
-      "update": "AlwaysOverwrite"
-    }
-  ]
+ "name": "MyFilms",
+ "id": "c4f1a7d2-5b3e-4a9c-8d6f-2e1b0a9c8d7e",
+ "version": [
+  6,
+  1,
+  5,
+  3
+ ],
+ "author": "Guzzi; 1.39 port by gheitmann",
+ "homepage": "https://github.com/gheitmann/MyFilms",
+ "forum_page": "https://github.com/gheitmann/MyFilms",
+ "description": "My Films movie catalog plugin for MediaPortal 1.39.",
+ "release_date": "2026-12-27T00:00:00",
+ "files": [
+  {
+   "local": "_other/%Language%/MyFilms/strings_cs.xml",
+   "dest": "%Language%\\MyFilms\\strings_cs.xml",
+   "update": "AlwaysOverwrite"
+  },
+  {
+   "local": "_other/%Language%/MyFilms/strings_de.xml",
+   "dest": "%Language%\\MyFilms\\strings_de.xml",
+   "update": "AlwaysOverwrite"
+  },
+  {
+   "local": "_other/%Language%/MyFilms/strings_en.xml",
+   "dest": "%Language%\\MyFilms\\strings_en.xml",
+   "update": "AlwaysOverwrite"
+  },
+  {
+   "local": "_other/%Language%/MyFilms/strings_es.xml",
+   "dest": "%Language%\\MyFilms\\strings_es.xml",
+   "update": "AlwaysOverwrite"
+  },
+  {
+   "local": "_other/%Language%/MyFilms/strings_fr.xml",
+   "dest": "%Language%\\MyFilms\\strings_fr.xml",
+   "update": "AlwaysOverwrite"
+  },
+  {
+   "local": "_other/%Language%/MyFilms/strings_hu.xml",
+   "dest": "%Language%\\MyFilms\\strings_hu.xml",
+   "update": "AlwaysOverwrite"
+  },
+  {
+   "local": "_other/%Language%/MyFilms/strings_it.xml",
+   "dest": "%Language%\\MyFilms\\strings_it.xml",
+   "update": "AlwaysOverwrite"
+  },
+  {
+   "local": "_other/%Language%/MyFilms/strings_sk.xml",
+   "dest": "%Language%\\MyFilms\\strings_sk.xml",
+   "update": "AlwaysOverwrite"
+  },
+  {
+   "local": "_other/%Plugins%/Windows/GoogleTranslateAPI.dll",
+   "dest": "%Plugins%\\Windows\\GoogleTranslateAPI.dll",
+   "update": "AlwaysOverwrite"
+  },
+  {
+   "local": "_other/%Plugins%/Windows/Grabber.dll",
+   "dest": "%Plugins%\\Windows\\Grabber.dll",
+   "update": "AlwaysOverwrite"
+  },
+  {
+   "local": "_other/%Plugins%/Windows/Grabber.dll.config",
+   "dest": "%Plugins%\\Windows\\Grabber.dll.config",
+   "update": "AlwaysOverwrite"
+  },
+  {
+   "local": "_other/%Plugins%/Windows/MyFilms.dll",
+   "dest": "%Plugins%\\Windows\\MyFilms.dll",
+   "update": "AlwaysOverwrite"
+  },
+  {
+   "local": "_other/%Plugins%/Windows/MyFilms.dll.config",
+   "dest": "%Plugins%\\Windows\\MyFilms.dll.config",
+   "update": "AlwaysOverwrite"
+  },
+  {
+   "local": "_other/%Plugins%/Windows/RestSharp.dll",
+   "dest": "%Plugins%\\Windows\\RestSharp.dll",
+   "update": "AlwaysOverwrite"
+  },
+  {
+   "local": "_other/%Plugins%/Windows/TaskScheduler.dll",
+   "dest": "%Plugins%\\Windows\\TaskScheduler.dll",
+   "update": "AlwaysOverwrite"
+  }
+ ]
 }
