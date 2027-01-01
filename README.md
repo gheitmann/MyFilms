@@ -20,9 +20,9 @@ This repository is an **unofficial MediaPortal 1.39 port** of My Films 6.1.2
 
 | Item | Value |
 |---|---|
-| Version | **6.1.4.0** |
-| Package | `dist/MyFilms-6.1.4.0-MP139.mpe1` - 15 payload files, 1,046,269 B |
-| Plugin | `%Plugins%\Windows\MyFilms.dll` - AnyCPU, 1.845.248 B, .NET 4.7.2 (+ `Grabber.dll` 423.936 B) |
+| Version | **6.1.5.3** |
+| Package | `dist/MyFilms-6.1.5.3-MP139.mpe1` - 15 payload files, 1,045,918 B |
+| Plugin | `%Plugins%\Windows\MyFilms.dll` - AnyCPU, 1.845.760 B, .NET 4.7.2 (+ `Grabber.dll` 423.936 B) |
 | More | `%Plugins%\Windows\RestSharp.dll`, `TaskScheduler.dll`, `GoogleTranslateAPI.dll` (0.3.0.100), `MyFilms.dll.config`, `Grabber.dll.config` |
 | Languages | `%Language%\MyFilms\strings_{cs,de,en,es,...}.xml` (8 files) |
 
