@@ -1,5 +1,12 @@
 # My Films for MediaPortal 1.39
 
+## Original project
+
+- Original repository: https://github.com/GuzziMP/my-films
+- Original author(s): Guzzi
+- Licence: See LICENSE in the original repository (unchanged).
+- This repository is an unofficial MediaPortal 1.39 port maintained by the
+  Mediaportal-Plugin-Team. All credit for the original work remains with its authors.
 
 My Films (MyFilms) is a movie catalog plugin for MediaPortal: it manages a movie
 database (Ant Movie Catalog XML / AMCUpdater), shows details, covers, fanart,
